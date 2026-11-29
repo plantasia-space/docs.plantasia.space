@@ -68,6 +68,9 @@ export default async function createConfig() {
 
     // The site's address: the public docs, or the dev docs for a `DOCS_SITE=dev` build.
     url: DEV_SITE ? 'https://xplorer-docs.plantasia.space' : 'https://docs.plantasia.space',
+    // The dev docs stay out of search engines (meta robots noindex on every page). DO static hosting
+    // can't send the X-Robots-Tag header the Workers sent (PLA-775).
+    noIndex: DEV_SITE,
     // Base URL pathname
     baseUrl: '/',
 
