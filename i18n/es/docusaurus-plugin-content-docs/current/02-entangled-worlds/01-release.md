@@ -203,6 +203,21 @@ Las tarjetas del cajón dan forma a lo que ves: **Campo Estelar**, **Estrella**,
 
 En la tarjeta **Superficie**, genera la textura del planeta. Elige el modelo de IA y guíalo con su estilo: medio artístico, técnica, y color y luz. Luego selecciona la textura que lleva el mundo. Un mundo necesita una textura seleccionada para publicarse.
 
+También puedes subir tu propia imagen como textura (por ahora, para quienes están en el programa Beta). En **La tuya**, confirma que tienes los derechos de la imagen y selecciona **Subir textura**. La imagen se revisa y luego el mundo la lleva como una textura creada. Subirla no gasta créditos.
+
+#### Requisitos de la textura {#texture-specs}
+
+El planeta usa la imagen como toda su superficie. Sirven dos formas:
+
+| Forma | Tamaño | Cómo envuelve |
+| --- | --- | --- |
+| **Planeta entero, 2:1** (lo mejor) | 2048 × 1024 px; como mínimo 1024 × 512 | Los bordes izquierdo y derecho se unen alrededor del planeta; los bordes de arriba y abajo son los polos. |
+| **Cuadrada, 1:1** | Como mínimo 1024 × 1024 px | Se refleja alrededor del planeta; el cuadrado forma también los polos. |
+
+- Formatos: PNG, JPEG o WebP, hasta 8 MB.
+- Una imagen más grande se reduce a 2048 × 1024. Otras formas no se aceptan.
+- Sube solo imágenes de las que tengas los derechos. Cada imagen se revisa antes de guardarla.
+
 ### 9. Fija las imágenes {#pictures}
 
 <ModulePicture

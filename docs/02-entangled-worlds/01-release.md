@@ -201,6 +201,21 @@ The drawer's cards shape what you see: **Starfield**, **Star**, **Light**, **She
 
 In the **Surface** card, generate the planet's texture. Choose the AI model and guide it with its style: art medium, technique, and color and light. Then select the texture the world wears. A world needs a selected texture to be released.
 
+You can also upload your own picture as the texture (for Beta program members for now). In **Your own**, confirm you own the rights to the picture, then select **Upload texture**. The picture is checked, then the world wears it like a made texture. Uploading costs no credits.
+
+#### Texture specs {#texture-specs}
+
+The planet wears the picture as its whole surface. Two shapes work:
+
+| Shape | Size | How it wraps |
+| --- | --- | --- |
+| **Whole planet, 2:1** (best) | 2048 × 1024 px; at least 1024 × 512 | The left and right edges meet around the planet; the top and bottom edges are the poles. |
+| **Square, 1:1** | At least 1024 × 1024 px | Mirrored around the planet; the square also makes the poles. |
+
+- Formats: PNG, JPEG or WebP, up to 8 MB.
+- A bigger picture is scaled down to 2048 × 1024. Other shapes are refused.
+- Only upload pictures you own the rights to. Every picture is checked before it is kept.
+
 ### 9. Pin the pictures {#pictures}
 
 <ModulePicture
