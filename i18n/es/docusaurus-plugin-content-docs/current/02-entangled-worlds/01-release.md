@@ -216,7 +216,7 @@ El planeta usa la imagen como toda su superficie. Sirven dos formas:
 
 - Formatos: PNG, JPEG o WebP, hasta 8 MB.
 - Una imagen más grande se reduce a 2048 × 1024. Otras formas no se aceptan.
-- **Corregir los polos** (activado al principio): cerca de cada polo una imagen se junta en un punto, así que ahí se pone un trozo plano de ella, fundido. Desactívalo si tu imagen ya es un mapa esférico con sus propios polos.
+- **Fundir los polos** (activado al principio): cerca de cada polo una imagen se junta en un punto, así que sobre cada polo se funde un trozo plano de ella. Con tu textura en el planeta, desactívalo si la imagen ya es un mapa esférico con sus propios polos; el planeta cambia al momento.
 - Sube solo imágenes de las que tengas los derechos. Cada imagen se revisa por si tiene contenido dañino antes de guardarla. Si se marca, te decimos por qué; si crees que es un error, escríbenos a support@plantasia.space.
 
 Para el mejor resultado:
