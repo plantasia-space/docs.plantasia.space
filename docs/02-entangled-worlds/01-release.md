@@ -209,12 +209,19 @@ The planet wears the picture as its whole surface. Two shapes work:
 
 | Shape | Size | How it wraps |
 | --- | --- | --- |
-| **Whole planet, 2:1** (best) | 2048 × 1024 px; at least 1024 × 512 | The left and right edges meet around the planet; the top and bottom edges are the poles. |
-| **Square, 1:1** | At least 1024 × 1024 px | Mirrored around the planet; the square also makes the poles. |
+| **Whole planet, 2:1** (best) | 2048 × 1024 px; at least 1024 × 512 | The left edge meets the right edge around the planet; the top row is the north pole, the bottom row the south pole. |
+| **Square, 1:1** | At least 1024 × 1024 px | Mirrored around the planet. |
 
 - Formats: PNG, JPEG or WebP, up to 8 MB.
 - A bigger picture is scaled down to 2048 × 1024. Other shapes are refused.
-- Only upload pictures you own the rights to. Every picture is checked before it is kept.
+- **Fix the poles** (on at first): near each pole a picture pinches into a point, so a flat patch of it is laid there, faded in. Turn it off when your picture is already a sphere map with its own poles.
+- Only upload pictures you own the rights to. Every picture is checked for harmful content before it is kept. If it is flagged, you are told why; if you think that is a mistake, write to support@plantasia.space.
+
+For the best result:
+
+- **Make it seamless.** The left and right edges should match, or a line shows where they meet.
+- **Keep the top and bottom calm.** An even colour or soft pattern there hides the pinch at the poles.
+- **Keep text and faces near the middle.** Toward the poles they stretch.
 
 ### 9. Pin the pictures {#pictures}
 
