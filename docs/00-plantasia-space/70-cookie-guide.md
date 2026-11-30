@@ -22,7 +22,7 @@ Across the wider Plantasia Space platform, the strictly necessary services are:
 
 *   **Authentication** — Firebase securely manages your account and login state
 *   **Payments** — Stripe handles billing and payment flows
-*   **Security** — Cloudflare Turnstile prevents bot abuse and keeps the platform safe
+*   **Security** — a captcha that runs on our own servers (ALTCHA) prevents bot abuse and keeps the platform safe. It sets no cookie.
 
 ## What We Don't Use
 
