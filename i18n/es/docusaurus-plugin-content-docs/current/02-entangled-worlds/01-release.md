@@ -203,6 +203,28 @@ Las tarjetas del cajón dan forma a lo que ves: **Campo Estelar**, **Estrella**,
 
 En la tarjeta **Superficie**, genera la textura del planeta. Elige el modelo de IA y guíalo con su estilo: medio artístico, técnica, y color y luz. Luego selecciona la textura que lleva el mundo. Un mundo necesita una textura seleccionada para publicarse.
 
+También puedes subir tu propia imagen como textura (por ahora, para quienes están en el programa Beta). En **La tuya**, confirma que tienes los derechos de la imagen y selecciona **Subir textura**. La imagen se revisa y luego el mundo la lleva como una textura creada. Subirla no gasta créditos.
+
+#### Requisitos de la textura {#texture-specs}
+
+El planeta usa la imagen como toda su superficie. Sirven dos formas:
+
+| Forma | Tamaño | Cómo envuelve |
+| --- | --- | --- |
+| **Planeta entero, 2:1** (lo mejor) | 2048 × 1024 px; como mínimo 1024 × 512 | El borde izquierdo se une con el derecho alrededor del planeta; la fila de arriba es el polo norte y la de abajo el polo sur. |
+| **Cuadrada, 1:1** | Como mínimo 1024 × 1024 px | Se refleja alrededor del planeta. |
+
+- Formatos: PNG, JPEG o WebP, hasta 8 MB.
+- Una imagen más grande se reduce a 2048 × 1024. Otras formas no se aceptan.
+- **Fundir los polos** (activado al principio): cerca de cada polo una imagen se junta en un punto, así que sobre cada polo se funde un trozo plano de ella. Con tu textura en el planeta, desactívalo si la imagen ya es un mapa esférico con sus propios polos; el planeta cambia al momento.
+- Sube solo imágenes de las que tengas los derechos. Cada imagen se revisa por si tiene contenido dañino antes de guardarla. Si se marca, te decimos por qué; si crees que es un error, escríbenos a support@plantasia.space.
+
+Para el mejor resultado:
+
+- **Que no tenga costuras.** Los bordes izquierdo y derecho deben coincidir, o se verá una línea donde se unen.
+- **Arriba y abajo, algo tranquilo.** Un color uniforme o un patrón suave ahí disimula el punto de los polos.
+- **Textos y caras, cerca del centro.** Hacia los polos se estiran.
+
 ### 9. Fija las imágenes {#pictures}
 
 <ModulePicture

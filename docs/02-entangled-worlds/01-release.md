@@ -201,6 +201,28 @@ The drawer's cards shape what you see: **Starfield**, **Star**, **Light**, **She
 
 In the **Surface** card, generate the planet's texture. Choose the AI model and guide it with its style: art medium, technique, and color and light. Then select the texture the world wears. A world needs a selected texture to be released.
 
+You can also upload your own picture as the texture (for Beta program members for now). In **Your own**, confirm you own the rights to the picture, then select **Upload texture**. The picture is checked, then the world wears it like a made texture. Uploading costs no credits.
+
+#### Texture specs {#texture-specs}
+
+The planet wears the picture as its whole surface. Two shapes work:
+
+| Shape | Size | How it wraps |
+| --- | --- | --- |
+| **Whole planet, 2:1** (best) | 2048 × 1024 px; at least 1024 × 512 | The left edge meets the right edge around the planet; the top row is the north pole, the bottom row the south pole. |
+| **Square, 1:1** | At least 1024 × 1024 px | Mirrored around the planet. |
+
+- Formats: PNG, JPEG or WebP, up to 8 MB.
+- A bigger picture is scaled down to 2048 × 1024. Other shapes are refused.
+- **Blend the poles** (on at first): near each pole a picture pinches into a point, so a flat patch of it is blended over each pole. While your texture is on the planet, turn it off when the picture is already a sphere map with its own poles; the planet updates at once.
+- Only upload pictures you own the rights to. Every picture is checked for harmful content before it is kept. If it is flagged, you are told why; if you think that is a mistake, write to support@plantasia.space.
+
+For the best result:
+
+- **Make it seamless.** The left and right edges should match, or a line shows where they meet.
+- **Keep the top and bottom calm.** An even colour or soft pattern there hides the pinch at the poles.
+- **Keep text and faces near the middle.** Toward the poles they stretch.
+
 ### 9. Pin the pictures {#pictures}
 
 <ModulePicture

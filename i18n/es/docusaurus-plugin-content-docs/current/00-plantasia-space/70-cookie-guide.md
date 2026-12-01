@@ -28,7 +28,7 @@ En la plataforma general de Plantasia Space, los servicios estrictamente necesar
 
 *   **Autenticación** — Firebase gestiona de forma segura tu cuenta y tu estado de sesión
 *   **Pagos** — Stripe se encarga de la facturación y los flujos de pago
-*   **Seguridad** — Cloudflare Turnstile previene el abuso de bots y mantiene la plataforma segura
+*   **Seguridad** — un captcha que funciona en nuestros propios servidores (ALTCHA) previene el abuso de bots y mantiene la plataforma segura. No guarda ninguna cookie.
 
 ## Lo Que No Usamos
 

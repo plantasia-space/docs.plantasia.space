@@ -1,18 +1,15 @@
 # Where the docs are deployed
 
-Two sites from this repo, both on Cloudflare Workers (static assets), built by Workers Builds from
-GitHub on every push. Config: `wrangler.jsonc`. PLA-747.
+Two sites from this repo, both DigitalOcean App Platform static sites, built by DO from GitHub on
+every push. Specs: `.do/dev.yaml` and `.do/prod.yaml`, applied with `.do/apply.sh dev|prod`. PLA-775.
 
-| Branch | Site | Cloudflare Worker | Build command | Paired with |
+| Branch | Site | DO app | Build command | Paired with |
 | --- | --- | --- | --- | --- |
-| `dev` | xplorer-docs.plantasia.space | `ps-xplorer-docs-dev` | `DOCS_SITE=dev npm run build:cf` | dev-root.plantasia.space, dev-events.plantasia.space |
-| `main` | docs.plantasia.space | `ps-xplorer-docs` (moves from the DO app `ps-docs` at the next promotion) | `npm run build:cf` | plantasia.space, events.plantasia.space |
-
-Deploy command for the dev Worker: `npx wrangler@4.166.0 deploy --env dev`.
+| `dev` | xplorer-docs.plantasia.space | `xplorer-docs-dev` | `DOCS_SITE=dev npm run build` | dev-root.plantasia.space, dev-events.plantasia.space |
+| `main` | docs.plantasia.space | `ps-docs` | `npm run build` | plantasia.space, events.plantasia.space |
 
 `DOCS_SITE=dev` is what makes a build the dev site (`docusaurus.config.ts`: its `url`, `rootBase`,
-`eventsBase`). `scripts/cf-headers.mjs` writes `build/_headers`: the dev site gets
-`X-Robots-Tag: noindex, nofollow` and `X-Environment: Development`, as its nginx used to send.
+`eventsBase`, and `noIndex`, which puts a robots noindex meta tag on every page).
 
 The dev site is open, like the public docs: dev-root's Orchidea links to it, and mycelium reads its
 `/_raw/docs/` pages server-side.
@@ -21,3 +18,6 @@ Not to confuse with **dev-docs.plantasia.space**, the internal dashboard (anothe
 
 History: until 23 Nov 2026 the dev docs were built on the dev droplet (GitHub Action → be-deploy →
 `deploy/dev-site.sh`, served by nginx). That path is retired.
+
+After that, for a few days in late Nov 2026, both sites ran on Cloudflare Workers (PLA-747). That path
+is retired too (PLA-779).

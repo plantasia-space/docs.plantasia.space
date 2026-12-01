@@ -1,13 +1,12 @@
 {
   "name": "docs-plantasia-space",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "private": true,
   "scripts": {
     "docusaurus": "docusaurus",
     "start": "caddy run --config ./Caddyfile & docusaurus start --host 127.0.0.1 --port 3014 --no-open",
     "start:no-proxy": "docusaurus start --host 127.0.0.1 --port 3014",
     "build": "docusaurus build",
-    "build:cf": "docusaurus build && node scripts/cf-headers.mjs",
     "swizzle": "docusaurus swizzle",
     "deploy": "docusaurus deploy",
     "clear": "docusaurus clear",
