@@ -112,6 +112,40 @@ La imagen que compartes desde una sala del [playground](93-playground.md) lleva 
 playground. La invitación conserva su enlace completo con el código de la sala, porque un código
 corto para ella se podría adivinar.
 
+## Licencias {#licences}
+
+Los permisos deciden quién puede abrir una obra **dentro** de Plantasia Space. Una **licencia
+Creative Commons** decide qué puede hacer cualquiera con ella también **fuera**. Cada obra que
+publicas lleva una: un Audio, un Orbitador, un Mundo Entrelazado o una colección.
+
+- **CC BY 4.0**: cualquiera puede usar y adaptar la obra, también con fines comerciales, si te
+  menciona.
+- **CC BY-NC 4.0**: lo mismo, pero sin uso comercial. Activa **No Comercial** en el recuadro
+  **Licencias y derechos** para elegirla.
+
+Conservas tus derechos de autor en ambos casos. Solo quien es dueño de la obra elige la licencia.
+
+### Obras hechas a partir de otras obras
+
+- **Gana la licencia más estricta.** Si una obra adapta la obra no comercial de otra persona,
+  también es no comercial. Poner música a una imagen en movimiento, como hace un Clip, siempre
+  cuenta como adaptarla. Siempre puedes ser más estricto que las obras que usas, nunca menos.
+- **Menciona a cada autor.** Los créditos de un Clip te nombran a ti, a su Mundo Entrelazado y a su
+  Audio, cada uno con su autor y la licencia con la que se usó.
+- **Los Clips** toman la licencia de su Mundo Entrelazado, y pasan a ser no comerciales si usan el
+  Audio no comercial de otra persona.
+- **Colecciones**: la licencia cubre tu curaduría (título, portada, texto y orden). Cada elemento
+  conserva su propia licencia. Coleccionar no es adaptar: una colección nunca pasa a ser no
+  comercial por lo que contiene.
+- **El Orbitador de otra persona** con el que tocas o grabas es una obra que usas: menciona a su
+  autor y respeta su licencia.
+- La obra de otra persona **sin licencia todavía** no se puede usar en un Clip hasta que su autor
+  elija una. Tus propias obras nunca te bloquean.
+
+Una licencia no se puede retirar. Si la cambias más adelante, quien haya usado una publicación
+anterior con la licencia anterior puede seguir haciéndolo. Cada publicación conserva la licencia con
+la que se publicó.
+
 ## Descargar contenido
 
 Algunos audios se pueden descargar directamente. Las descargas las habilita cada creador por publicación: al publicar o editar un audio, la opción **Habilitar descargas directas** permite que los oyentes lo descarguen.
