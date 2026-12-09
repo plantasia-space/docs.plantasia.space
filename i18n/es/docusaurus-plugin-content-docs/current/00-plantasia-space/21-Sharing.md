@@ -94,6 +94,24 @@ Audio = switch maestro de visibilidad
 Entidades = capa de colaboracion y contribucion
 :::
 
+## Enlaces cortos {#short-links}
+
+Cuando abres **Compartir** en una obra, **Copiar enlace** te da un enlace corto como
+`plantasia.space/s/k7q2mx`. La imagen para tu historia lleva su propio enlace corto, así que una
+visita desde la historia y otra desde el enlace copiado se cuentan por separado.
+
+- Un enlace corto es solo una puerta. La página conserva su dirección y sus permisos: quien lo abre
+  ve únicamente lo que le permiten la [visibilidad del audio](#visibilidad-del-audio-audiencia) o los
+  [permisos de la entidad](#permisos-de-mundo-entrelazado-orbiter-y-coleccion).
+- La página se abre en el idioma de cada persona, así que el mismo enlace sirve para todo el mundo.
+- Si la obra ya no existe o el código está mal escrito, se abre la página de inicio.
+- Si no se puede crear el enlace corto (la obra todavía no está publicada, o no tienes conexión),
+  **Copiar enlace** copia la dirección completa.
+
+La imagen que compartes desde una sala del [playground](93-playground.md) lleva un enlace corto al
+playground. La invitación conserva su enlace completo con el código de la sala, porque un código
+corto para ella se podría adivinar.
+
 ## Descargar contenido
 
 Algunos audios se pueden descargar directamente. Las descargas las habilita cada creador por publicación: al publicar o editar un audio, la opción **Habilitar descargas directas** permite que los oyentes lo descarguen.

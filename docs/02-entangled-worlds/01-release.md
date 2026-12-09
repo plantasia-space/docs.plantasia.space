@@ -199,7 +199,7 @@ The drawer's cards shape what you see: **Starfield**, **Star**, **Light**, **She
   dots={[[8, 97, 70.9]]}
 />
 
-In the **Surface** card, generate the planet's texture. Choose the AI model and guide it with its style: art medium, technique, and color and light. Then select the texture the world wears. A world needs a selected texture to be released.
+In the **Surface** card, generate the planet's texture. Choose the AI model and guide it with its style: art medium, technique, and color and light. The model draws the whole planet as one picture, 2048 × 1024, so it wraps around the globe with no seam and no pinch at the poles. Then select the texture the world wears. A world needs a selected texture to be released.
 
 You can also upload your own picture as the texture (for Beta program members for now). In **Your own**, confirm you own the rights to the picture, then select **Upload texture**. The picture is checked, then the world wears it like a made texture. Uploading costs no credits.
 

@@ -95,6 +95,24 @@ Others will not be able to open, edit, or publish inside that World unless you i
 	Entities = collaboration & contribution layer
 :::
 
+## Short links {#short-links}
+
+When you open **Share** on a work, **Copy link** gives you a short link such as
+`plantasia.space/s/k7q2mx`. The picture for your story carries its own short link, so a visit from
+the story and a visit from the copied link are counted apart.
+
+- A short link is only a way in. The page keeps its own address and its own permissions: whoever
+  opens the link still sees only what [Audio visibility](#audio-visibility-audience) or the
+  [entity permissions](#entangled-world-orbiter-and-collection-permissions) let them see.
+- The page opens in each reader's own language, so one link works for everyone.
+- A link to something that no longer exists, or a mistyped code, opens the home page.
+- If the short link can't be made (the work isn't released yet, or you're offline), **Copy link**
+  copies the full address instead.
+
+The picture you share from a room in the [playground](93-playground.md) carries a short link to the
+playground. The invitation keeps its full link with the room's code, since a short code for it could
+be guessed.
+
 ## Licences {#licences}
 
 Permissions decide who can open a work **inside** Plantasia Space. A **Creative Commons licence**

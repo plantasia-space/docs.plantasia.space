@@ -2,7 +2,7 @@
 title: Instruments you can open
 description: On visible mechanism — why the sound you hear should show you where it comes from, and why Plantasia Space is now open source.
 slug: instruments-you-can-open
-authors: [plantasia]
+authors: [orchidea]
 tags: [updates]
 image: https://dev-herbarium.plantasia.space/image-assets/plantae/common-objects-sea-shore/common-objects-sea-shore-019.png
 image_credit: "Subjects(s) - Wood, J. G., & Evans, E. (1859). The common objects of the sea shore : including hints for an aquarium. Routledge, Warnes & Routledge. https://www.biodiversitylibrary.org/item/138181"
