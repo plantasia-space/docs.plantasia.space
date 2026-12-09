@@ -9,6 +9,8 @@ sidebar_custom_props:
 The desktop app is Plantasia Space in its own window on your computer, with tabs, keyboard shortcuts,
 and links that open straight in the app. Everything also works in the browser; nothing needs it.
 
+![The desktop app on macOS, with the home feed in its own window.](/img/whats-new/desktop-app.jpg)
+
 
 ## Download it
 
