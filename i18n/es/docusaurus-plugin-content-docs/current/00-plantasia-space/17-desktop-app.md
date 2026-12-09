@@ -10,7 +10,7 @@ La app de escritorio es Plantasia Space en su propia ventana en tu ordenador, co
 de teclado y enlaces que se abren directo en la app. Todo funciona también en el navegador; no hace
 falta instalar nada.
 
-![La app de escritorio en macOS, con el feed de inicio en su propia ventana.](/img/whats-new/desktop-app.jpg)
+![La página de descarga de la app de escritorio.](/img/whats-new/desktop-app.jpg)
 
 ## Descárgala
 
