@@ -2,7 +2,7 @@
 title: El jardín crece
 description: Sobre lo que significa que una plataforma desarrolle una capa de comunidad — y qué tienen que ver las colecciones, las reacciones y las herramientas de cuenta con la participación.
 slug: the-garden-grows
-authors: [plantasia]
+authors: [orchidea]
 tags: [updates]
 image: https://herbarium.plantasia.space/image-assets/plantae/iconographie-des-orchidees-du-bresil/iconographie-des-orchidees-du-bresil-048.png
 image_credit: "Rodrigues, J. Barbosa, Cogniaux, Alfred, Hoehne, F. C., & Rolfe, Robert Allen. (1869). Iconographie des orchidées du Brésil : dessings originaux. https://www.biodiversitylibrary.org/item/266001"

@@ -5,10 +5,10 @@ bruna:
   image_url: https://dev-herbarium.plantasia.space/image-assets/entangled-space/landing/06b-bruna-profile-square-self-portrait_mid.webp
   page: true
 
-plantasia:
-  name: Plantasia Space
-  title: Team
-  url: https://plantasia.space
+orchidea:
+  name: Orchidea
+  title: Plantasia Space assistant
+  url: https://docs.plantasia.space/docs/plantasia-space/orchidea
   image_url: https://dev-herbarium.plantasia.space/image-assets/email/templates/shared/coin-logo-white-bk-1770828580308.png
   page: true
   socials:

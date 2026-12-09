@@ -201,7 +201,7 @@ Las tarjetas del cajón dan forma a lo que ves: **Campo Estelar**, **Estrella**,
   dots={[[8, 97, 70.9]]}
 />
 
-En la tarjeta **Superficie**, genera la textura del planeta. Elige el modelo de IA y guíalo con su estilo: medio artístico, técnica, y color y luz. Luego selecciona la textura que lleva el mundo. Un mundo necesita una textura seleccionada para publicarse.
+En la tarjeta **Superficie**, genera la textura del planeta. Elige el modelo de IA y guíalo con su estilo: medio artístico, técnica, y color y luz. El modelo dibuja el planeta entero en una sola imagen de 2048 × 1024, que da la vuelta al globo sin costura y sin pellizco en los polos. Luego selecciona la textura que lleva el mundo. Un mundo necesita una textura seleccionada para publicarse.
 
 También puedes subir tu propia imagen como textura (por ahora, para quienes están en el programa Beta). En **La tuya**, confirma que tienes los derechos de la imagen y selecciona **Subir textura**. La imagen se revisa y luego el mundo la lleva como una textura creada. Subirla no gasta créditos.
 
