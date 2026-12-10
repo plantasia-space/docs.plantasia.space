@@ -970,3 +970,14 @@ button[class*='toggleButton']::before {
   mask-image: url('/img/sun.svg');
   -webkit-mask-image: url('/img/sun.svg');
 }
+
+/* What's new entry icons (sidebar list + entry titles). */
+.wn-titled {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+}
+.wn-icon {
+  flex: none;
+  opacity: 0.85;
+}
