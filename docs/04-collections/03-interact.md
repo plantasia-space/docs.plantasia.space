@@ -91,4 +91,4 @@ Leaving the collection or reloading the page stops what the stages are playing.
 
 ## Reactions and comments
 
-Like any other content, collections can be hearted, starred, and commented on. See [About Stats](/docs/plantasia-space/stats) for how these counts work and [Safety & Moderation](/docs/plantasia-space/safety) for community guidelines.
+Like any other content, collections can be hearted, starred, and commented on. See [Stats](/docs/plantasia-space/stats) for how these counts work and [Safety & Moderation](/docs/plantasia-space/safety) for community guidelines.

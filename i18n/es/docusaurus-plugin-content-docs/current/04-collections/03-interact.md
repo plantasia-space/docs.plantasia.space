@@ -94,4 +94,4 @@ Salir de la colección o recargar la página detiene lo que suena en los escenar
 
 ## Reacciones y comentarios
 
-Como cualquier otro contenido, las colecciones pueden recibir corazones, estrellas y comentarios. Consulta [Acerca de las estadísticas](/docs/plantasia-space/stats) para saber cómo funcionan estos contadores y [Seguridad y moderación](/docs/plantasia-space/safety) para las normas de la comunidad.
+Como cualquier otro contenido, las colecciones pueden recibir corazones, estrellas y comentarios. Consulta [Estadísticas](/docs/plantasia-space/stats) para saber cómo funcionan estos contadores y [Seguridad y moderación](/docs/plantasia-space/safety) para las normas de la comunidad.
