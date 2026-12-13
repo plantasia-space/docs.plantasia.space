@@ -215,7 +215,7 @@ The planet wears the picture as its whole surface. Two shapes work:
 - Formats: PNG, JPEG or WebP, up to 8 MB.
 - A bigger picture is scaled down to 2048 × 1024. Other shapes are refused.
 - **Blend the poles** (on at first): near each pole a picture pinches into a point, so a flat patch of it is blended over each pole. While your texture is on the planet, turn it off when the picture is already a sphere map with its own poles; the planet updates at once.
-- Only upload pictures you own the rights to. Every picture is checked for harmful content before it is kept. If it is flagged, you are told why; if you think that is a mistake, write to support@plantasia.space.
+- Only upload pictures you own the rights to. Every picture is checked for harmful content before it is kept. If it is flagged, you are told why; if you think that is a mistake, write to <SupportEmail />.
 
 For the best result:
 

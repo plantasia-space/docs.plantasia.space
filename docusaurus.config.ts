@@ -38,6 +38,10 @@ async function readEntity() {
 
 const escapeHtml = (v) => String(v).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 
+/** One part of an address as the main site encodes it, so the HTML holds no readable word of it. */
+const hideEmailPart = (text) =>
+  Array.from(text).reverse().map((c) => c.codePointAt(0).toString(36)).join('.');
+
 /** Who we are, last in the Contact column (the main site's page). */
 const ABOUT_ITEM = { label: 'About us', href: `${ROOT_BASE}/about`, target: '_self' };
 
@@ -48,11 +52,12 @@ function contactColumn(entity) {
     .filter(Boolean)
     .map(escapeHtml);
   const items = [{ html: `<span class="footer__contact">${lines.join('<br>')}</span>` }];
-  // The email in two parts: src/clientModules/protectedEmail.js joins it in the browser.
+  // The email in two encoded parts (the main site's splitEmail: each character's code in base 36,
+  // reversed): src/clientModules/protectedEmail.js decodes and joins it in the browser.
   const at = entity.email ? entity.email.indexOf('@') : -1;
   if (at > 0) {
-    const user = escapeHtml(entity.email.slice(0, at));
-    const domain = escapeHtml(entity.email.slice(at + 1));
+    const user = hideEmailPart(entity.email.slice(0, at));
+    const domain = hideEmailPart(entity.email.slice(at + 1));
     items.push({ html: `<a class="footer__link-item" data-email-user="${user}" data-email-domain="${domain}"></a>` });
   }
   items.push(ABOUT_ITEM);
