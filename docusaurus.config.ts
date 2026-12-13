@@ -38,9 +38,12 @@ async function readEntity() {
 
 const escapeHtml = (v) => String(v).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 
-/** The Contact column: name, NIF and address as known, then the email. A null fact is left out. */
+/** Who we are, last in the Contact column (the main site's page). */
+const ABOUT_ITEM = { label: 'About us', href: `${ROOT_BASE}/about`, target: '_self' };
+
+/** The Contact column: name, NIF and address as known, then the email, then About us. A null fact is left out. */
 function contactColumn(entity) {
-  if (!entity) return [];
+  if (!entity) return [{ title: 'Contact', items: [ABOUT_ITEM] }];
   const lines = [entity.legalName || entity.tradeName, entity.taxId && `NIF ${entity.taxId}`, entity.address]
     .filter(Boolean)
     .map(escapeHtml);
@@ -52,6 +55,7 @@ function contactColumn(entity) {
     const domain = escapeHtml(entity.email.slice(at + 1));
     items.push({ html: `<a class="footer__link-item" data-email-user="${user}" data-email-domain="${domain}"></a>` });
   }
+  items.push(ABOUT_ITEM);
   return [{ title: 'Contact', items }];
 }
 

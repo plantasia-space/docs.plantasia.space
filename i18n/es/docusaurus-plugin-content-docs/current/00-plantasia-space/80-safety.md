@@ -17,7 +17,7 @@ El contenido público de Plantasia Space — audios, Mundos Entrelazados, Orbite
 
 - **Comentar** — abre la página del contenido y usa el campo **Añade un comentario…**. Necesitas haber iniciado sesión para comentar. Puedes responder a otros comentarios, y en los audios un comentario puede llevar una marca de tiempo (**Marcar**) que lo vincula a un momento específico de la pista.
 - **Editar y eliminar** — usa **Editar** en tu propio comentario para cambiarlo (mostrará la marca *editado*), o **Eliminar** para quitarlo de forma permanente.
-- **Reaccionar** — toca el corazón para dar **Me gusta**, o la estrella para guardarlo para más tarde. Mira [Sobre las estadísticas](80-stats.mdx) para saber exactamente cómo funcionan estos conteos.
+- **Reaccionar** — toca el corazón para dar **Me gusta**, o la estrella para guardarlo para más tarde. Mira [Estadísticas](80-stats.mdx) para saber exactamente cómo funcionan estos conteos.
 
 ![Comentarios en la página de una pista](https://herbarium.plantasia.space/docs/2026-01-01_to_2026-06-09/track-page-comments.png)
 

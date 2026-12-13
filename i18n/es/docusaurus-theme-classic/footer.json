@@ -11,6 +11,10 @@
     "message": "Contacto",
     "description": "Footer (PLA-724)"
   },
+  "link.item.label.About us": {
+    "message": "Sobre nosotrxs",
+    "description": "Footer: link to the main site's About us page"
+  },
   "link.item.label.Pricing": {
     "message": "Precios",
     "description": "Footer (PLA-724)"

@@ -17,7 +17,7 @@ Public content on Plantasia Space — audios, Entangled Worlds, Orbiters, collec
 
 - **Commenting** — open the content page and use the **Add a comment…** field. You need to be signed in to comment. You can reply to other comments, and on audios a comment can carry a timestamp (**Stamp**) that links it to a specific moment of the track.
 - **Editing and deleting** — use **Edit** on your own comment to change it (it will show an *edited* mark), or **Delete** to remove it permanently.
-- **Reacting** — tap the heart to **Like** content, or the star to save it for later. See [About Stats](80-stats.mdx) for exactly how these counts work.
+- **Reacting** — tap the heart to **Like** content, or the star to save it for later. See [Stats](80-stats.mdx) for exactly how these counts work.
 
 ![Comments on a track page](https://herbarium.plantasia.space/docs/2026-01-01_to_2026-06-09/track-page-comments.png)
 
