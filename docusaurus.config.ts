@@ -256,6 +256,7 @@ export default async function createConfig() {
             {
               title: 'Help',
               items: [
+                { label: 'About us', href: `${ROOT_BASE}/about`, target: '_self' },
                 { label: 'Pricing', href: `${ROOT_BASE}/pricing`, target: '_self' },
                 { label: 'Desktop app', href: `${ROOT_BASE}/download`, target: '_self' },
                 { label: 'Documentation', to: '/docs/index' },
