@@ -17,7 +17,7 @@ type Summary = {
     plan: string;
     free: boolean;
     price: { monthly: string | null; yearly: string | null } | null;
-    limits: { tracks: Amount; fileSizeMB: Amount; entangledWorlds: Amount; orbiters: Amount };
+    limits: { tracks: Amount; fileSizeMB: Amount; entangledWorlds: Amount; orbiters: Amount; audioMinutes?: Amount; maxSampleRateHz?: Amount; maxBitDepth?: Amount };
     monthlyAiCredits: Amount;
     orbiterStudio: boolean;
     orchideaIn: string[];
@@ -30,7 +30,7 @@ type Summary = {
 const WORDS = {
   en: {
     locale: 'en',
-    plan: 'Plan', monthly: 'Monthly', yearly: 'Yearly', free: 'Free', tracks: 'Tracks', fileSize: 'File size',
+    plan: 'Plan', monthly: 'Monthly', yearly: 'Yearly', free: 'Free', audioTime: 'Audio time', quality: 'Upload quality', fileSize: 'File size',
     worlds: 'Entangled Worlds', orbiters: 'Orbiters', aiCredits: 'Credits each month',
     orchidea: 'Orchidea', studio: 'Orbiter Studio', yes: 'Yes', unlimited: 'Unlimited', pack: 'Pack', credits: 'Credits', price: 'Price',
     where: 'Where', fromPlan: 'From plan', model: 'Model', perRequest: 'Credits per request, at most',
@@ -42,7 +42,7 @@ const WORDS = {
   },
   es: {
     locale: 'es',
-    plan: 'Plan', monthly: 'Mensual', yearly: 'Anual', free: 'Gratis', tracks: 'Pistas', fileSize: 'Tamaño de archivo',
+    plan: 'Plan', monthly: 'Mensual', yearly: 'Anual', free: 'Gratis', audioTime: 'Tiempo de audio', quality: 'Calidad de subida', fileSize: 'Tamaño de archivo',
     worlds: 'Entangled Worlds', orbiters: 'Orbiters', aiCredits: 'Créditos al mes',
     orchidea: 'Orchidea', studio: 'Orbiter Studio', yes: 'Sí', unlimited: 'Ilimitado', pack: 'Paquete', credits: 'Créditos', price: 'Precio',
     where: 'Dónde', fromPlan: 'Desde el plan', model: 'Modelo', perRequest: 'Créditos por petición, como máximo',
@@ -93,6 +93,18 @@ function Status({ failed, words, pricing }: { failed: boolean; words: Words; pri
 const show = (n: Amount, words: Words, unit = '') =>
   n === 'unlimited' ? words.unlimited : typeof n === 'number' ? `${n.toLocaleString(words.locale)}${unit}` : '—';
 
+// Every stored version counts toward the audio time; shown in hours, or minutes under an hour.
+function hours(minutes: Amount | undefined, words: Words): string {
+  if (minutes === 'unlimited') return words.unlimited;
+  if (!minutes) return '—';
+  return minutes % 60 === 0 ? `${minutes / 60} h` : `${minutes} min`;
+}
+
+function quality(rate: Amount | undefined, bits: Amount | undefined): string {
+  if (typeof rate !== 'number' || !rate) return '—';
+  return `${rate / 1000} kHz / ${typeof bits === 'number' && bits ? `${bits}-bit` : ''}`.replace(/ \/ $/, '');
+}
+
 export function PlansTable() {
   const { summary, failed, words, pricing } = useSummary();
   if (!summary) return <Status failed={failed} words={words} pricing={pricing} />;
@@ -102,7 +114,8 @@ export function PlansTable() {
   const rows: Array<[string, (p: Plan) => string]> = [
     [words.monthly, (p) => price(p, 'monthly')],
     [words.yearly, (p) => price(p, 'yearly')],
-    [words.tracks, (p) => show(p.limits.tracks, words)],
+    [words.audioTime, (p) => hours(p.limits.audioMinutes, words)],
+    [words.quality, (p) => quality(p.limits.maxSampleRateHz, p.limits.maxBitDepth)],
     [words.fileSize, (p) => show(p.limits.fileSizeMB, words, ' MB')],
     [words.worlds, (p) => show(p.limits.entangledWorlds, words)],
     [words.orbiters, (p) => show(p.limits.orbiters, words)],
