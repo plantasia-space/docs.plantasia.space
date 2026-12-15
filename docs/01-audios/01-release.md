@@ -5,6 +5,8 @@ sidebar_custom_props:
   icon: ReleaseIcon
 ---
 
+import { UploadQuality } from '@site/src/components/docs/PlanFacts';
+
 ## Where to start
 
 In the side bar or bottom bar, go to **Release → New Audio**.
@@ -32,6 +34,12 @@ in, so you can leave and come back.
 
 Choose an audio file in **WAV**, **AIFF**, **FLAC**, **OGG** or **MP3**. When it has been uploaded
 and processed, the box says the audio is ready and you can play it there.
+
+Files are taken up to **<UploadQuality />**: export a higher-resolution file at that quality or
+lower first. Each plan includes an amount of **audio time**: every version you keep counts, the
+released one, the draft, older versions and archived audios. Once it is used up, delete audios or
+older versions, or change plan, to upload more. **Settings → Plan & credits → Audio time** shows
+where your time goes, audio by audio.
 
 Every file is converted into a WAV (16-bit, 44.1 kHz) and an MP3, and those are what plays. An AIFF
 can be heard once that conversion is done, because most browsers can't play AIFF directly.

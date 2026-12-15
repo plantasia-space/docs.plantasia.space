@@ -5,6 +5,8 @@ sidebar_custom_props:
   icon: ReleaseIcon
 ---
 
+import { UploadQuality } from '@site/src/components/docs/PlanFacts';
+
 ## Dónde empezar
 
 En la barra lateral o la barra inferior, ve a **Publicar → Nuevo Audio**.
@@ -32,6 +34,12 @@ mientras lo completas, así que puedes irte y volver.
 
 Elige un archivo **WAV**, **AIFF**, **FLAC**, **OGG** o **MP3**. Cuando termina de subirse y
 procesarse, el recuadro avisa de que el audio está listo y puedes escucharlo ahí mismo.
+
+Se aceptan archivos de hasta **<UploadQuality />**: exporta antes un archivo de mayor resolución a
+esa calidad o menos. Cada plan incluye una cantidad de **tiempo de audio**: cuenta cada versión
+que guardas, la publicada, el borrador, las versiones anteriores y los audios archivados. Cuando lo
+agotas, borra audios o versiones anteriores, o cambia de plan, para subir más. **Configuración → Plan y
+créditos → Tiempo de audio** muestra en qué se usa tu tiempo, audio por audio.
 
 Cada archivo se convierte en un WAV (16 bits, 44,1 kHz) y un MP3, y eso es lo que se reproduce. Un
 AIFF se puede escuchar cuando termina esa conversión, porque la mayoría de los navegadores no
