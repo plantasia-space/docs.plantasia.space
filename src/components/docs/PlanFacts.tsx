@@ -30,7 +30,7 @@ type Summary = {
 const WORDS = {
   en: {
     locale: 'en',
-    plan: 'Plan', monthly: 'Monthly', yearly: 'Yearly', free: 'Free', audioTime: 'Audio time', quality: 'Upload quality', fileSize: 'File size',
+    plan: 'Plan', monthly: 'Monthly', yearly: 'Yearly', free: 'Free', audioTime: 'Audio time', qualityFallback: 'the quality your plan takes', bits: '-bit', fileSize: 'File size',
     worlds: 'Entangled Worlds', orbiters: 'Orbiters', aiCredits: 'Credits each month',
     orchidea: 'Orchidea', studio: 'Orbiter Studio', yes: 'Yes', unlimited: 'Unlimited', pack: 'Pack', credits: 'Credits', price: 'Price',
     where: 'Where', fromPlan: 'From plan', model: 'Model', perRequest: 'Credits per request, at most',
@@ -42,7 +42,7 @@ const WORDS = {
   },
   es: {
     locale: 'es',
-    plan: 'Plan', monthly: 'Mensual', yearly: 'Anual', free: 'Gratis', audioTime: 'Tiempo de audio', quality: 'Calidad de subida', fileSize: 'Tamaño de archivo',
+    plan: 'Plan', monthly: 'Mensual', yearly: 'Anual', free: 'Gratis', audioTime: 'Tiempo de audio', qualityFallback: 'la calidad que admite tu plan', bits: ' bits', fileSize: 'Tamaño de archivo',
     worlds: 'Entangled Worlds', orbiters: 'Orbiters', aiCredits: 'Créditos al mes',
     orchidea: 'Orchidea', studio: 'Orbiter Studio', yes: 'Sí', unlimited: 'Ilimitado', pack: 'Paquete', credits: 'Créditos', price: 'Precio',
     where: 'Dónde', fromPlan: 'Desde el plan', model: 'Modelo', perRequest: 'Créditos por petición, como máximo',
@@ -100,9 +100,20 @@ function hours(minutes: Amount | undefined, words: Words): string {
   return minutes % 60 === 0 ? `${minutes / 60} h` : `${minutes} min`;
 }
 
-function quality(rate: Amount | undefined, bits: Amount | undefined): string {
-  if (typeof rate !== 'number' || !rate) return '—';
-  return `${rate / 1000} kHz / ${typeof bits === 'number' && bits ? `${bits}-bit` : ''}`.replace(/ \/ $/, '');
+/**
+ * Inline, in a sentence: the highest upload quality, from the plans summary (the plan config), so
+ * the docs never carry a number of their own. The same on every plan; the highest one is shown.
+ */
+export function UploadQuality() {
+  const { summary, words } = useSummary();
+  const top = (summary?.plans ?? [])
+    .map((p) => p.limits)
+    .filter((l) => typeof l.maxSampleRateHz === 'number' && l.maxSampleRateHz > 0)
+    .sort((a, b) => Number(b.maxSampleRateHz) - Number(a.maxSampleRateHz))[0];
+  if (!top) return <>{words.qualityFallback}</>;
+  const rate = (Number(top.maxSampleRateHz) / 1000).toLocaleString(words.locale);
+  const bits = typeof top.maxBitDepth === 'number' && top.maxBitDepth > 0 ? ` / ${top.maxBitDepth}${words.bits}` : '';
+  return <>{`${rate} kHz${bits}`}</>;
 }
 
 export function PlansTable() {
@@ -115,7 +126,6 @@ export function PlansTable() {
     [words.monthly, (p) => price(p, 'monthly')],
     [words.yearly, (p) => price(p, 'yearly')],
     [words.audioTime, (p) => hours(p.limits.audioMinutes, words)],
-    [words.quality, (p) => quality(p.limits.maxSampleRateHz, p.limits.maxBitDepth)],
     [words.fileSize, (p) => show(p.limits.fileSizeMB, words, ' MB')],
     [words.worlds, (p) => show(p.limits.entangledWorlds, words)],
     [words.orbiters, (p) => show(p.limits.orbiters, words)],
