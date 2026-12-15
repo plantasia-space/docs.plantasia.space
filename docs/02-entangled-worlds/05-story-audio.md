@@ -5,7 +5,7 @@ sidebar_custom_props:
   icon: AudioLines
 ---
 
-Once your world's chapters have a voice, you can release the story as one Audio. The chapters you pick are joined in your order, with the world's cover, name and people. The Audio plays in Orbiters like any other, and counts toward your plan's number of Audios.
+Once your world's chapters have a voice, you can release the story as one Audio. The chapters you pick are joined in your order, with the world's cover, name and people. The Audio plays in Orbiters like any other, and its length counts toward your plan's audio time.
 
 A chapter can be picked once its voice matches its text and its recording is ready. If you changed the text after the voice was made, the chapter shows **voice older than its text** (in World Studio's Story step it shows **Older than the text**). Make its speech again in World Studio to use it.
 

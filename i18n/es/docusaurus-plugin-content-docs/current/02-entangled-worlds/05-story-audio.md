@@ -5,7 +5,7 @@ sidebar_custom_props:
   icon: AudioLines
 ---
 
-Cuando los capítulos de tu mundo tienen voz, puedes publicar la historia como un solo Audio. Los capítulos que eliges se unen en tu orden, con la portada, el nombre y las personas del mundo. El Audio suena en los Orbitadores como cualquier otro, y cuenta para el número de Audios de tu plan.
+Cuando los capítulos de tu mundo tienen voz, puedes publicar la historia como un solo Audio. Los capítulos que eliges se unen en tu orden, con la portada, el nombre y las personas del mundo. El Audio suena en los Orbitadores como cualquier otro, y su duración cuenta para el tiempo de audio de tu plan.
 
 Un capítulo se puede elegir cuando su voz coincide con su texto y su grabación está lista. Si cambiaste el texto después de hacer la voz, el capítulo muestra **voz anterior a su texto** (en el paso Historia de World Studio muestra **Más antigua que el texto**). Vuelve a crear su voz en World Studio para usarlo.
 
