@@ -19,7 +19,7 @@ const FeatureList = [
   {
     title: 'Audios',
     titleId: 'homepage.features.audios',
-    description: 'Release, edit, and interact with your tracks and soundscapes.',
+    description: 'Release, edit, and interact with your music, sound effects and soundscapes.',
     descriptionId: 'homepage.features.audios.description',
     image: 'https://herbarium.plantasia.space/assets/symbols/current/track.svg',
     link: '/docs/audios',
@@ -43,7 +43,7 @@ const FeatureList = [
   {
     title: 'Collections',
     titleId: 'homepage.features.collections',
-    description: 'Group your tracks, worlds, and orbiters into curated collections.',
+    description: 'Group your audios, worlds, and orbiters into curated collections.',
     descriptionId: 'homepage.features.collections.description',
     image: 'https://herbarium.plantasia.space/assets/symbols/current/collection.svg',
     link: '/docs/collections',

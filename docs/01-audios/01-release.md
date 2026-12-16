@@ -62,15 +62,15 @@ Space; people who are not can be credited in step 7.
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/audios/release/release-world-and-orbiter.jpg"
-  alt="The Entangled World Seamless with its narration section, and the Audio Orbiter sky-sounds-1."
+  alt="The Entangled World Seamless with its section, and the Audio Orbiter sky-sounds-1."
   wide
   dots={[[4, 58.5, 6.7], [5, 55.5, 60.6]]}
 />
 
 ### 4. Entangled World
 
-Choose the Entangled World the Audio plays in by default. **Narration section** links the Audio to
-one part of the World's narration (Introduction, Geography, Flora…), or keeps it tied to the whole
+Choose the Entangled World the Audio plays in by default. **Section** links the Audio to
+one part of the World's story (Introduction, Geography, Flora…), or keeps it tied to the whole
 World.
 
 ### 5. Orbiter
@@ -95,7 +95,7 @@ it is optional.
 
 ### 6. Audio Metadata
 
-Choose what the Audio mainly is (**Music**, **Spoken**, **Soundscape** or **Other**) and add a
+Choose what the Audio mainly is (**Music**, **Sound effect**, **Spoken**, **Soundscape** or **Other**) and add a
 **Genre**, a **Mood** and **Additional Tags**. Most of this shows on the Audio's card and helps
 others understand the release.
 

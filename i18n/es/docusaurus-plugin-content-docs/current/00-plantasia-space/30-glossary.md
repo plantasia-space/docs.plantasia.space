@@ -8,6 +8,19 @@ sidebar_custom_props:
 
 Las palabras que usamos en Plantasia Space, de la A a la Z.
 
+## A
+
+### Archivo {#file}
+El archivo de sonido del borrador de un audio o de una de sus versiones: el que subiste, y el WAV y el MP3 que se hacen a partir de él para reproducirlo. [Publicar un audio](/docs/audios/release)
+
+### Audio {#audio}
+Lo que una persona hace, tiene y publica en Plantasia Space: música, efectos de sonido, palabra hablada, un paisaje sonoro o cualquier otra cosa que suene. Un audio tiene un **borrador**, las **versiones** que publicaste y sus **archivos**. Suena en un Mundo Entrelazado y, si eliges una, en una de sus **secciones**. [Audios](/docs/audios)
+
+## B
+
+### Borrador {#draft}
+La copia de un audio en la que estás trabajando. Se guarda mientras trabajas, y nadie más la escucha hasta que la publicas como **versión**.
+
 ## C
 
 ### Cajón {#drawer}
@@ -35,6 +48,9 @@ Una de las tres cadenas de Mundo de un Orbiter, **I**, **II** y **III**, cada un
 
 ## E
 
+### Efecto de sonido {#sound-effect}
+Un tipo de audio: sonidos breves como golpes, foley y señales. Mira **Música** para los demás tipos.
+
 ### Eje {#axis}
 Uno de los tres controles de interpretación de un Orbiter: **X**, **Y** y **Z**. Al mover un eje se mueven todos los controles mapeados a él, cada uno entre su propio mínimo, equilibrio y máximo. Se mueven en pantalla, inclinando un teléfono o con un LFO. [Mapear un control a un eje](/docs/orbiters/quickstart#map)
 
@@ -60,6 +76,9 @@ Un cuerpo del Orbiter que funciona como **envío y retorno**: el Mundo se envía
 ### Mundos ENT {#ent-worlds}
 Una red de planetas y objetos sonoros conectados, entre el mundo digital y el físico.
 
+### Música {#music}
+Un tipo de audio: canciones, piezas instrumentales y composiciones. Los demás tipos son **Efecto de sonido**, **Palabra hablada**, **Paisaje Sonoro** y **Otro**; eliges uno al publicar un audio.
+
 ### Música regenerativa {#regenerative-music}
 Música publicada para que quienes la escuchan puedan tocarla de nuevo en otras formas. Se nutre de los ciclos y frecuencias del paisaje. Cualquier cosa que suene, publicada con intención, puede ser música.
 
@@ -71,7 +90,7 @@ Una conexión inalámbrica de corto alcance entre dispositivos. Las Cartas ENT l
 ## O
 
 ### Orbiter {#orbiter}
-Una nave espacial que también es un instrumento musical: toca una pista o notas a través de sus módulos, y la tocas con sus ejes, tu teléfono o un controlador MIDI. [Orbiters](/docs/orbiters)
+Una nave espacial que también es un instrumento musical: toca un audio o notas a través de sus módulos, y la tocas con sus ejes, tu teléfono o un controlador MIDI. [Orbiters](/docs/orbiters)
 
 ## P
 
@@ -79,10 +98,10 @@ Una nave espacial que también es un instrumento musical: toca una pista o notas
 La palabra que usamos en lugar de «naturaleza». En muchas culturas, naturaleza es todo lo que no es humano; un paisaje incluye a las personas que están en él.
 
 ### Paisaje sonoro {#soundscape}
-El sonido de un lugar tal como las personas lo escuchan y lo entienden. Puede ser un lugar real o uno imaginado, como una composición. Fuente: <a href="https://www.sfu.ca/sonic-studio-webdav/handbook/Soundscape.html" target="_blank" rel="noopener noreferrer">Truax, Handbook for Acoustic Ecology</a>.
+El sonido de un lugar tal como las personas lo escuchan y lo entienden. Puede ser un lugar real o uno imaginado, como una composición. Fuente: <a href="https://www.sfu.ca/sonic-studio-webdav/handbook/Soundscape.html" target="_blank" rel="noopener noreferrer">Truax, Handbook for Acoustic Ecology</a>. En Plantasia Space también es un tipo de audio, junto a **Música**, **Efecto de sonido** y **Palabra hablada**: una grabación del sonido de un lugar.
 
 ### Plantasia Space {#plantasia-space}
-Una plataforma de música regenerativa. Publicas sonidos, los colocas en Mundos Entrelazados y los tocas con Orbiters para explorarlos y rehacerlos.
+Una plataforma de música regenerativa. Publicas audios, los colocas en Mundos Entrelazados y los tocas con Orbiters para explorarlos y rehacerlos.
 
 ## R
 
@@ -94,5 +113,13 @@ La rejilla que esperan los inicios, saltos y cambios de un Orbiter para caer en 
 ### Sala {#room}
 Una sesión a la que varias personas se unen para tocar juntas los mismos Orbiters, cada una en su dispositivo. Todas comparten un tempo y escuchan las mismas notas. [Sync](/docs/orbiters/sync)
 
+### Sección {#section}
+Una de las siete partes de la historia de un Mundo Entrelazado: Introducción, Geografía, Flora, Fauna, Sociedad, Historia y Coda Narrativa. Cada una tiene su texto, y un audio puede pertenecer a una de ellas.
+
 ### Superficie de juego {#play-surface}
 El lugar donde se toca a mano un Orbiter de notas, en el panel Playback: el piano roll y una pestaña por cada generador de la cadena (las teclas del Arpegiador, los pasos del Secuenciador de pasos, los pads del Secuenciador de batería). Sigue la dimensión en foco.
+
+## V
+
+### Versión {#version}
+Una copia publicada de un audio. Publicar tus cambios como **Nueva versión** añade una; **Actualizar actual** cambia la que está publicada sin un número nuevo. Cada versión guarda su propio archivo.

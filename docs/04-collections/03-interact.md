@@ -27,7 +27,7 @@ depends on its category:
 <CollectionViews />
 
 - **Audios**, **Worlds** and **Orbiters** collections open as a page on Plantasia Space.
-- An **Audios** collection can also open in the **multi-Orbiter view**, where you play its tracks on
+- An **Audios** collection can also open in the **multi-Orbiter view**, where you play its audios on
   several Orbiters at once.
 - A **Mixed** collection has no page: it opens straight in the multi-Orbiter view.
 
@@ -35,16 +35,16 @@ depends on its category:
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/collections/interact/audio-collection-tracklist.jpg"
-  alt="The Tracklist of Sky Sounds Deck: the five buttons under the title, 5 audios, and the first track, Skysounds 1 VIII."
+  alt="The Audio list of Sky Sounds Deck: the five buttons under the title, 5 audios, and the first audio, Skysounds 1 VIII."
   width={420}
 />
 
-Under **Tracklist** sit five buttons, from left to right:
+Under **Audio list** sit five buttons, from left to right:
 
-1. **Detailed**: each track as a full card.
-2. **Compact**: the tracks as mini cards.
+1. **Detailed**: each audio as a full card.
+2. **Compact**: the audios as mini cards.
 3. **Studio**: opens the collection in the multi-Orbiter view (it asks first).
-4. **Download for offline**: saves the tracks to play without a connection, as compressed MP3
+4. **Download for offline**: saves the audios to play without a connection, as compressed MP3
    (320 kbps) or lossless WAV (16-bit, 44.1 kHz). It only shows when the collection allows downloads.
 5. **Start room**: opens a jam with this collection in the [playground](/docs/plantasia-space/playground).
 
@@ -71,7 +71,7 @@ its **Studio** button. Each stage is an Orbiter playing one card of the collecti
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/collections/interact/multi-orbiter-view.jpg"
-  alt="The collection mixed stage in the multi-Orbiter view: two stages, an Audio Orbiter and a drum Orbiter, the card drawer with Skysounds tracks, and the bar with Prev, Next, Cards and Options."
+  alt="The collection mixed stage in the multi-Orbiter view: two stages, an Audio Orbiter and a drum Orbiter, the card drawer with Skysounds audios, and the bar with Prev, Next, Cards and Options."
   width={640}
   dots={[[1, 2.5, 4], [2, 75.5, 98.3], [3, 19.5, 74.5], [4, 9.2, 70.7], [5, 35, 98.3], [6, 95.5, 98.3]]}
 />
@@ -80,7 +80,7 @@ its **Studio** button. Each stage is an Orbiter playing one card of the collecti
    one to load**.
 2. **Cards** opens and closes the card drawer.
 3. **The cards**: the collection's items. Drag a card onto a stage, or double-tap it, to load it.
-   Only a track can start an empty stage; a World card changes the World of a stage that is already
+   Only an audio can start an empty stage; a World card changes the World of a stage that is already
    playing.
 4. **The filters** show only the Audio, Orbiter or World cards.
 5. **Prev** and **Next** move from one stage to the next.

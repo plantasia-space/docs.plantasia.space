@@ -8,7 +8,7 @@ sidebar_custom_props:
 Two choruses make a sound wider and thicker without making it louder, darker or out of tune: the
 **Chorus**, with every control in reach, and the **One Chorus**, one knob with a slow sway one way and
 a fast shimmer the other. Both go in any effects rack, most often as an **insert** on a pad, a synth
-voice or a guitar-like track. The Chorus works on a **<Term id="moon">Moon</Term>** too.
+voice or a guitar-like part. The Chorus works on a **<Term id="moon">Moon</Term>** too.
 
 A chorus plays a few copies of the sound, each one a few milliseconds late, and keeps moving how late
 they are. The moving copies drift a little out of tune against the original, and that drift is what

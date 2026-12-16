@@ -16,14 +16,14 @@ Ve a **Publicar → Nuevo Orbitador**.
 />
 
 Se abre el Orbiter Studio con un Orbitador nuevo, con un nombre generado que puedes cambiar después.
-El Studio tiene tres pasos, arriba: **Sonido**, **Visuales** y **Publicar**. El Orbitador se
-construye en **Sonido** y **Visuales**: [Primeros pasos](/docs/orbiters/quickstart) los recorre, y
+El Studio tiene tres pasos, arriba: **Audio**, **Visuales** y **Publicar**. El Orbitador se
+construye en **Audio** y **Visuales**: [Primeros pasos](/docs/orbiters/quickstart) los recorre, y
 [Editar](/docs/orbiters/edit) explica cómo mapear un control a un eje. Lo primero que pregunta un
 Orbitador nuevo es qué toca: un **Audio** o **Notas**.
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/orbiters/release/new-orbiter-what-does-it-play.jpg"
-  alt="Un Orbitador nuevo en el Studio, en el paso Sonido: el Orbitador en su escenario y, debajo, la pregunta ¿Qué toca este Orbiter?, con Audio y Notas."
+  alt="Un Orbitador nuevo en el Studio, en el paso Audio: el Orbitador en su escenario y, debajo, la pregunta ¿Qué toca este Orbiter?, con Audio y Notas."
   width={640}
 />
 

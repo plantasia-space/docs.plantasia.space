@@ -16,14 +16,14 @@ Go to **Release → New Orbiter**.
 />
 
 The Orbiter Studio opens with a new Orbiter, under a generated name you can change later. The
-Studio has three steps, at the top: **Sound**, **Visuals** and **Release**. You build the Orbiter in
-**Sound** and **Visuals**: the [Quickstart](/docs/orbiters/quickstart) goes through them, and
+Studio has three steps, at the top: **Audio**, **Visuals** and **Release**. You build the Orbiter in
+**Audio** and **Visuals**: the [Quickstart](/docs/orbiters/quickstart) goes through them, and
 [Edit](/docs/orbiters/edit) explains how to map a control to an axis. A new Orbiter first asks what
 it plays: an **Audio**, or **Notes**.
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/orbiters/release/new-orbiter-what-does-it-play.jpg"
-  alt="A new Orbiter in the Studio on the Sound step: the Orbiter on its stage, and below it the question What does this Orbiter play?, with Audio and Notes."
+  alt="A new Orbiter in the Studio on the Audio step: the Orbiter on its stage, and below it the question What does this Orbiter play?, with Audio and Notes."
   width={640}
 />
 

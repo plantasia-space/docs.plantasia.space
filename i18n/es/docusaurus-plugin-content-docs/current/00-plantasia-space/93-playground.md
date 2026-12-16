@@ -40,7 +40,7 @@ para unirte a alguien, o **Crear una jam** para abrir tu propia sala.
 1. Elige **Crear una jam**.
 2. Elige una **duración**.
 3. Elige una **colección**: búscala o toma una de las sugeridas. Solo las colecciones de audios o
-   mixtas con 5 o más pistas publicadas pueden abrir una sala, y la sala muestra lo que ves tú, que
+   mixtas con 5 o más audios publicados pueden abrir una sala, y la sala muestra lo que ves tú, que
    la abres.
 4. Elige una **partitura** con las flechas de los lados: decide cómo se organiza la jam, por ejemplo
    quién toca cuándo. Debajo se describen sus secciones.
@@ -57,7 +57,7 @@ para unirte a alguien, o **Crear una jam** para abrir tu propia sala.
 6. Pulsa **Abrir una jam privada**. La línea de encima resume lo que elegiste, y el botón sigue gris
    hasta que eliges una colección.
 
-También puedes pulsar **Crear sala** en la lista de pistas de una colección de audios: abre **Crear
+También puedes pulsar **Crear sala** en la lista de audios de una colección de audios: abre **Crear
 una jam** con esa colección ya elegida.
 
 ## Salas

@@ -30,23 +30,23 @@ cura. Dónde se abre depende de su categoría:
 - Las colecciones de **Audios**, **Mundos** y **Orbitadores** se abren como una página de Plantasia
   Space.
 - Una colección de **Audios** también se puede abrir en la **vista multi-Orbitador**, donde tocas sus
-  pistas en varios Orbitadores a la vez.
+  audios en varios Orbitadores a la vez.
 - Una colección **Mixta** no tiene página: se abre directamente en la vista multi-Orbitador.
 
 ## Colecciones de Audios {#audios}
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/collections/interact/audio-collection-tracklist.jpg"
-  alt="La lista de audios de Sky Sounds Deck: los cinco botones bajo el título, 5 audios y la primera pista, Skysounds 1 VIII."
+  alt="La lista de audios de Sky Sounds Deck: los cinco botones bajo el título, 5 audios y el primer audio, Skysounds 1 VIII."
   width={420}
 />
 
 Bajo **Lista de audios** hay cinco botones, de izquierda a derecha:
 
-1. **Detallado**: cada pista como una tarjeta completa.
-2. **Compacto**: las pistas como mini tarjetas.
+1. **Detallado**: cada audio como una tarjeta completa.
+2. **Compacto**: los audios como mini tarjetas.
 3. **Estudio**: abre la colección en la vista multi-Orbitador (antes te lo pregunta).
-4. **Descargar para usar sin conexión**: guarda las pistas para tocarlas sin conexión, en MP3
+4. **Descargar para usar sin conexión**: guarda los audios para tocarlos sin conexión, en MP3
    comprimido (320 kbps) o WAV sin pérdida (16 bits, 44,1 kHz). Solo aparece si la colección permite
    descargas.
 5. **Crear sala**: abre una jam con esta colección en el [playground](/docs/plantasia-space/playground).
@@ -74,7 +74,7 @@ ahí con su botón **Estudio**. Cada escenario es un Orbitador que toca una cart
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/collections/interact/multi-orbiter-view.jpg"
-  alt="La colección mixed stage en la vista multi-Orbitador: dos escenarios, un Orbitador de Audio y uno de batería, el cajón de cartas con pistas Skysounds, y la barra con Ant., Sig., Cartas y Opciones."
+  alt="La colección mixed stage en la vista multi-Orbitador: dos escenarios, un Orbitador de Audio y uno de batería, el cajón de cartas con audios Skysounds, y la barra con Ant., Sig., Cartas y Opciones."
   width={640}
   dots={[[1, 2.5, 4], [2, 75.5, 98.3], [3, 19.5, 74.5], [4, 9.2, 70.7], [5, 35, 98.3], [6, 95.5, 98.3]]}
 />
@@ -83,7 +83,7 @@ ahí con su botón **Estudio**. Cada escenario es un Orbitador que toca una cart
    o tócala dos veces para cargarla**.
 2. **Cartas** abre y cierra el cajón de cartas.
 3. **Las cartas**: los elementos de la colección. Arrastra una carta a un escenario, o tócala dos
-   veces, para cargarla. Solo una pista puede arrancar un escenario vacío; una carta de Mundo cambia
+   veces, para cargarla. Solo un audio puede arrancar un escenario vacío; una carta de Mundo cambia
    el Mundo de un escenario que ya está sonando.
 4. **Los filtros** muestran solo las cartas de Audio, de Orbitador o de Mundo.
 5. **Ant.** y **Sig.** pasan de un escenario al siguiente.

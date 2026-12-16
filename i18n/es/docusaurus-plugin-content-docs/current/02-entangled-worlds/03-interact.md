@@ -19,7 +19,7 @@ Un mundo publicado tiene su propia página. La página principal muestra el plan
 
 ## Mundos y Audios
 
-Cada Audio suena dentro de un Mundo Entrelazado. Al publicar un Audio, quien lo hace elige su mundo y, si quiere, el capítulo al que pertenece (su **sección de narración**). Mira [Audios › Publicar](/docs/audios/release).
+Cada Audio suena dentro de un Mundo Entrelazado. Al publicar un Audio, quien lo hace elige su mundo y, si quiere, el capítulo al que pertenece (su **sección**). Mira [Audios › Publicar](/docs/audios/release).
 
 El mundo es solo el predeterminado del Audio: quien escucha igual puede ponerlo en otro mundo.
 

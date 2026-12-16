@@ -1,6 +1,6 @@
 ---
 title: Estrellas
-description: Guarda pistas, mundos, Orbiters y colecciones, y encuéntralos en Mis Estrellas.
+description: Guarda audios, mundos, Orbiters y colecciones, y encuéntralos en Mis Estrellas.
 sidebar_position: 92
 sidebar_custom_props:
   icon: Star
@@ -8,7 +8,7 @@ sidebar_custom_props:
 
 ## Guardar algo
 
-Pulsa **Guardar** (la estrella) en una pista, un Entangled World, un Orbiter o una colección. El botón pasa a **Guardada**; púlsalo otra vez para quitar la estrella.
+Pulsa **Guardar** (la estrella) en un audio, un Entangled World, un Orbiter o una colección. El botón pasa a **Guardada**; púlsalo otra vez para quitar la estrella.
 
 ## Mis Estrellas
 
@@ -23,18 +23,18 @@ Estrellas** (o ve a `plantasia.space/<tu usuario>/stars`).
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/plantasia-space/stars/my-stars-detailed.jpg"
-  alt="Mis Estrellas en la vista detallada: los filtros Todos, Pistas, Mundos, Orbitadores y Colecciones, los dos botones de vista, y una pista guardada."
+  alt="Mis Estrellas en la vista detallada: los filtros Todos, Audios, Mundos, Orbitadores y Colecciones, los dos botones de vista, y un audio guardado."
   width={560}
   dots={[[1, 19.5, 7.5], [2, 78, 7.5]]}
 />
 
-<Dot>1</Dot>Filtra tus estrellas por **Todos**, **Pistas**, **Mundos**, **Orbitadores** o **Colecciones**.
+<Dot>1</Dot>Filtra tus estrellas por **Todos**, **Audios**, **Mundos**, **Orbitadores** o **Colecciones**.
 
 <Dot>2</Dot>Cambia entre la vista detallada, de a un elemento, y las mini tarjetas, que muestran muchos a la vez:
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/plantasia-space/stars/my-stars-mini-cards-v2.jpg"
-  alt="Las mismas estrellas como mini tarjetas: dos pistas y dos mundos, cada uno con sus números y su artista."
+  alt="Las mismas estrellas como mini tarjetas: dos audios y dos mundos, cada uno con sus números y su artista."
   width={560}
 />
 

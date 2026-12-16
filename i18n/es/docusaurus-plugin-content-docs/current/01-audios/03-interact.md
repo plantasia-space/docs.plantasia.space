@@ -22,7 +22,7 @@ Puedes:
 
 - Reproducir, pausar y detener
 - Buscar una posición
-- Repetir toda la pista o una región seleccionada
+- Repetir todo el audio o una región seleccionada
 
 El looping permite una escucha enfocada y prepara el Audio para transformaciones.
 

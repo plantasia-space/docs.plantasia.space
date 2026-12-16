@@ -26,7 +26,7 @@ You can:
 
 - Play, pause, and stop
 - Seek to a position
-- Loop the entire track or a selected region
+- Loop the entire audio or a selected region
 
 Looping allows focused listening and prepares the Audio for transformation.
 

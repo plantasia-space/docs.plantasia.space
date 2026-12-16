@@ -56,7 +56,7 @@ The <Dot>2</Dot>switch decides what Speed does to the pitch:
 
 ## The screen
 
-<Dot>10</Dot>The screen is a small picture of how the track is playing: a plant growing on moving ground.
+<Dot>10</Dot>The screen is a small picture of how the audio is playing: a plant growing on moving ground.
 
 The screen also plays. In **Stretch**, drag the plant across to change **Speed** and up or down to
 change **Pitch**. In **Tape** speed and pitch are one: across changes **Speed & pitch** together, and
@@ -64,13 +64,13 @@ up or down changes **Level**. The corners are controls too: Speed on the number,
 meter at the bottom left, **Formant** at the top right, and the **Tape / Stretch** switch at the
 bottom right.
 
-- **The ground runs at Speed.** Grass and seeds drift past as the track plays, the other way in
+- **The ground runs at Speed.** Grass and seeds drift past as the audio plays, the other way in
   reverse, and they stand still at a stop.
-- **The plant's height is the pitch you hear**, against a dashed line at the track's own pitch,
+- **The plant's height is the pitch you hear**, against a dashed line at the audio's own pitch,
   up to an octave each way. Beyond that the plant waits at the edge, and the small dial bottom
   left carries on (±24 st).
 - **The head says the mode.** In **Tape** it is a small cassette, its hubs turning at Speed: speed
-  up and it climbs. In **Stretch** it is a seed pod with the track's own waveform inside, its
+  up and it climbs. In **Stretch** it is a seed pod with the audio's own waveform inside, its
   waves as tight as the pitch you hear: the ground races and the pod stays, and only Pitch moves it.
 - **Quantize on:** the dashed line narrows and a comb of semitones stands beside the head, with the
   step it sits on lit and the octaves marked longer.
@@ -83,19 +83,19 @@ with Warp on) in words. The picture moves only while sound plays; at rest, and w
 reduced-motion setting, it is a still picture of the current values. Speed is set by its knob or a
 mapping, not by dragging the screen.
 
-## Streamed tracks
+## Streamed audios
 
-A track that is **streamed** (played as it downloads, not loaded whole) plays as tape only: Pitch, Quantize, the Character
+An audio that is **streamed** (played as it downloads, not loaded whole) plays as tape only: Pitch, Quantize, the Character
 controls and Stretch are locked (their stored values are kept), and Speed plays forward only. On a
 phone Speed stays at 100 %. **Load full track** in the module unlocks everything. The screen follows
-what plays: a streamed track always shows the cassette.
+what plays: a streamed audio always shows the cassette.
 
 ## Try it
 
-- **Half speed, same key.** **Stretch**, Speed **50 %**: the track plays at half the tempo and the pitch stays where it was.
-- **A tape stop on an axis.** **Tape**, then map **Speed & pitch** to an axis from 100 % down to 0 %: the track slows and drops like a turntable switched off.
+- **Half speed, same key.** **Stretch**, Speed **50 %**: the audio plays at half the tempo and the pitch stays where it was.
+- **A tape stop on an axis.** **Tape**, then map **Speed & pitch** to an axis from 100 % down to 0 %: the audio slows and drops like a turntable switched off.
 - **A song in another key.** **Stretch**, **Quantize** on, Pitch **+2 st**, **Keep formants** on: the voice goes up a tone and still sounds like itself.
-- **Backwards.** Speed below 0: at **−100 %** the track plays in reverse at its own tempo.
+- **Backwards.** Speed below 0: at **−100 %** the audio plays in reverse at its own tempo.
 
 ## Mapping
 

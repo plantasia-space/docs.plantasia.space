@@ -63,15 +63,15 @@ Space; a quienes no estén puedes acreditarles en el paso 7.
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/audios/release/release-world-and-orbiter.jpg"
-  alt="El Mundo Entrelazado Seamless con su sección de narración, y el Orbitador de audio sky-sounds-1."
+  alt="El Mundo Entrelazado Seamless con su sección, y el Orbitador de audio sky-sounds-1."
   wide
   dots={[[4, 58.5, 6.7], [5, 55.5, 60.6]]}
 />
 
 ### 4. Mundo Entrelazado
 
-Elige el Mundo Entrelazado donde suena el Audio por defecto. **Sección de narración** vincula el
-Audio a una parte de la narración del Mundo (Introducción, Geografía, Flora…) o lo deja ligado al
+Elige el Mundo Entrelazado donde suena el Audio por defecto. **Sección** vincula el
+Audio a una parte de la historia del Mundo (Introducción, Geografía, Flora…) o lo deja ligado al
 Mundo entero.
 
 ### 5. Orbitador
@@ -97,7 +97,7 @@ Audio; todo lo que hay dentro es opcional.
 
 ### 6. Metadatos del Audio
 
-Elige qué es principalmente el Audio (**Música**, **Palabra hablada**, **Paisaje Sonoro** u
+Elige qué es principalmente el Audio (**Música**, **Efecto de sonido**, **Palabra hablada**, **Paisaje Sonoro** u
 **Otro**) y agrega un **Género**, un **Estado de Ánimo** y **Etiquetas Adicionales**. Casi todo esto
 se muestra en la tarjeta del Audio y ayuda a que otrxs entiendan el lanzamiento.
 
