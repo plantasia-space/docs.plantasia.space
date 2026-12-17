@@ -40,7 +40,7 @@ someone, or **Create a jam** to open your own room.
 1. Choose **Create a jam**.
 2. Pick a **length**.
 3. Pick a **collection**: search for one, or choose a suggested one. Only audio and mixed
-   collections with 5 or more released tracks can open a room, and the room shows what you, the
+   collections with 5 or more released audios can open a room, and the room shows what you, the
    host, can see.
 4. Pick a **score** with the arrows on either side: it sets how the jam is shaped, for example who
    plays when. Its sections are described under it.
@@ -57,7 +57,7 @@ someone, or **Create a jam** to open your own room.
 6. Press **Open a private jam**. The line above it sums up your choices, and the button stays grey
    until you have picked a collection.
 
-You can also press **Start room** on an audio collection's track list: it opens **Create a jam** with
+You can also press **Start room** on an audio collection's list of audios: it opens **Create a jam** with
 that collection already picked.
 
 ## Rooms

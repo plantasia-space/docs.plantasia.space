@@ -37,7 +37,7 @@ export default function HomeFigure() {
     orrery: translate({
       id: 'homepage.figure.orrery',
       message:
-        'A machine that stands for Plantasia Space. A planet with a ring, an Entangled World, turns at the centre, and a small craft, an Orbiter, circles it and sends it a beam. Round them, balls, the Audios, run on a ring track. As each ball passes, it sets off the parts round the edge in turn: a cabinet of drawers, the Collection; a console with headphones, the xPlorer; a row of tuned bars, an instrument; a sprout, a Release; and an orchid, Plantasia Space itself.',
+        'A machine that stands for Plantasia Space. A planet with a ring, an Entangled World, turns at the centre, and a small craft, an Orbiter, circles it and sends it a beam. Round them, balls, the Audios, run round a ring rail. As each ball passes, it sets off the parts round the edge in turn: a cabinet of drawers, the Collection; a console with headphones, the xPlorer; a row of tuned bars, an instrument; a sprout, a Release; and an orchid, Plantasia Space itself.',
       description: 'What the home page figure shows, wide arrangement (read by screen readers)',
     }),
     tower: translate({

@@ -49,7 +49,7 @@ character.
 
 ## Try it
 
-- **The DJ sweep.** On the Star, or on a loop: map **Position** to an axis that rests in the centre. One way the track sinks under water, the other way it thins out to its hats.
+- **The DJ sweep.** On the Star, or on a loop: map **Position** to an axis that rests in the centre. One way the sound sinks under water, the other way it thins out to its hats.
 - **A build-up.** Position right of centre at about **400 Hz**, Resonance **50 %**, on the drums: the kick's weight is gone. Bring Position back to the centre on the drop.
 - **A darker pad.** Position left to **2 kHz**, Slope **12**, Character **Analog**: the top is rounded off and a little warmer.
 

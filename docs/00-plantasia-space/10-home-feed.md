@@ -13,7 +13,7 @@ Your home feed is where you find new releases, worlds, orbiters, collections, an
 across Plantasia Space. You can choose **how the feed is ordered** with the **feed-mode
 switcher** — the icon button in the **top-right corner of the feed**. Tap it to pick a mode.
 
-The mode is separate from the row of content tabs (Tracks, Worlds, Orbiters, Collections,
+The mode is separate from the row of content tabs (Audios, Worlds, Orbiters, Collections,
 Clips). The tabs choose *what kind* of thing you see; the mode chooses *the order* it comes in.
 
 ### The four modes

@@ -21,10 +21,10 @@ Las imágenes muestran la app en inglés; el texto nombra los botones como se ve
   groups={[
     { label: 'Crear clip', steps: [{ n: 1, label: 'Elige el mundo', href: '#start' }] },
     { label: 'Clip Studio', steps: [
-      { n: 2, label: 'Seleccionar audio', href: '#audio' },
-      { n: 3, label: 'Configurar animaciones', href: '#animations' },
+      { n: 2, label: 'Audio', href: '#audio' },
+      { n: 3, label: 'Visuales', href: '#animations' },
       { n: 4, label: 'Exportar', href: '#export' },
-      { n: 5, label: 'Publicar Clip', href: '#release' },
+      { n: 5, label: 'Publicar', href: '#release' },
     ] },
   ]}
 />
@@ -42,11 +42,11 @@ Ve a **Publicar → Nuevo Clip**, o abre el menú **Publicar** en la página de 
 
 Según tu plan, puedes hacer un número limitado de Clips por mundo. Mira [Planes y créditos](/docs/plantasia-space/plans-and-credits).
 
-## 2. Seleccionar audio {#audio}
+## 2. Audio {#audio}
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/worlds/studio/select-audio.jpg"
-  alt="Seleccionar audio: el buscador con Exraña Señal Luminosa elegido."
+  alt="El paso Audio: el buscador con Exraña Señal Luminosa elegido."
   width={480}
   dots={[[2, 49.6, 25.6]]}
 />
@@ -55,11 +55,11 @@ Busca el Audio que suena de fondo en el Clip, o elige uno sugerido. Cuando la se
 
 Al elegir un Audio pasas al siguiente paso. Qué parte del Audio suena se elige en la línea de tiempo.
 
-## 3. Configurar animaciones {#animations}
+## 3. Visuales {#animations}
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/worlds/studio/set-animations.jpg"
-  alt="Configurar animaciones: el mundo en el lienzo, la barra de elementos y la línea de tiempo con la pista de música, y los ajustes de la escena en el inspector."
+  alt="El paso Visuales: el mundo en el lienzo, la barra de elementos y la línea de tiempo con la pista de música, y los ajustes de la escena en el inspector."
   dots={[['A', 43.9, 58], ['B', 39.8, 28.5], ['C', 44.2, 80], ['D', 84.5, 27.2]]}
 />
 
@@ -117,11 +117,11 @@ Selecciona **Capturar video** para grabarlo. Se abre una ventana de captura: ace
 
 La captura funciona en Chrome, Edge y Firefox de escritorio. En Safari y en un teléfono no hay paso Exportar: el Clip se publica sin video.
 
-## 5. Publicar Clip {#release}
+## 5. Publicar {#release}
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/worlds/studio/release-bar.jpg"
-  alt="La barra de abajo del paso Publicar Clip: Back, Thumbnail y Release Clip."
+  alt="La barra de abajo del paso Publicar: Back, Thumbnail y Release Clip."
   wide
   dots={[[5, 81.9, 58]]}
 />

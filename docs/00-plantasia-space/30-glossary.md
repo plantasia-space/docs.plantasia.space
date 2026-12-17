@@ -13,6 +13,9 @@ The words used across Plantasia Space, from A to Z.
 ### Acoustic community {#acoustic-community}
 The species of a place that make sound, and together form the living part of its soundscape. Each community has its own signature in pitch and loudness, and it can be a sign of how rich a habitat is. Source: <a href="https://usir.salford.ac.uk/id/eprint/39080/13/BIO-D-15-00183R2%20cropped%20(3).pdf" target="_blank" rel="noopener noreferrer">Farina & James</a>.
 
+### Audio {#audio}
+What a person makes, owns and releases on Plantasia Space: music, sound effects, spoken word, a soundscape, or anything else that sounds. An audio has a **draft**, the **versions** you released and their **files**. It plays in one Entangled World, and in one of its **sections** if you choose one. [Audios](/docs/audios)
+
 ### Aural community {#aural-community}
 A community built around the listener as a creator: music and sound that keep changing, made between artists, listeners and the platform, so that each listen is its own. Source: <a href="https://archive.org/details/comunidad-aural-independent-v-1/mode/2up" target="_blank" rel="noopener noreferrer">Comunidad Aural, Maar</a>.
 
@@ -31,6 +34,9 @@ A document that proves a work is genuine. For a digital work, it proves the copy
 
 ## D
 
+### Draft {#draft}
+The copy of an audio you are working on. It is saved as you go, and nobody else hears it until you release it as a **version**.
+
 ### Drawer {#drawer}
 The panel in the Studio that shows a module's controls and its screen. It comes in several sizes; in the smallest, some screens hide and the knobs stay.
 
@@ -48,6 +54,11 @@ A network of connected sound planets and objects, between the digital and the ph
 ### Equilibrium {#equilibrium}
 The value a mapped control takes while its axis rests in the middle, between its **minimum** and its **maximum**. Set it to the module's neutral value (Dry/wet 0 %, Amount 0) and a resting axis changes nothing.
 
+## F
+
+### File {#file}
+The sound file of an audio's draft or of one of its versions: the one you uploaded, and the WAV and MP3 made from it to play. [Release an audio](/docs/audios/release)
+
 ## L
 
 ### Landscape {#landscape}
@@ -64,6 +75,9 @@ One of an Orbiter's slow waves that move things by themselves, three per dimensi
 ### Moon {#moon}
 An Orbiter body that works as a **send and return**: the World is sent to it, and it returns only its effect, which the Main mix adds to the dry sound. A reverb or a delay shared by the whole Orbiter lives here. [Three places for an effect](/docs/orbiters/audio-effects)
 
+### Music {#music}
+A kind of audio: songs, instrumental pieces and compositions. The other kinds are **Sound effect**, **Spoken**, **Soundscape** and **Other**; you choose one when you release an audio.
+
 ## N
 
 ### NFC {#nfc}
@@ -72,12 +86,12 @@ A short-range wireless link between devices. ENT Cards use it to store and read 
 ## O
 
 ### Orbiter {#orbiter}
-A spaceship that is also a musical instrument: it plays a track or notes through its modules, and you play it with its axes, your phone or a MIDI controller. [Orbiters](/docs/orbiters)
+A spaceship that is also a musical instrument: it plays an audio or notes through its modules, and you play it with its axes, your phone or a MIDI controller. [Orbiters](/docs/orbiters)
 
 ## P
 
 ### Plantasia Space {#plantasia-space}
-A platform for regenerative music. You publish sounds, place them in Entangled Worlds, and play them through Orbiters to explore and remake them.
+A platform for regenerative music. You publish audios, place them in Entangled Worlds, and play them through Orbiters to explore and remake them.
 
 ### Play surface {#play-surface}
 Where you play a Notes Orbiter by hand, in the Playback panel: the piano roll, and a tab for each generator in the chain (the Arpeggiator's keys, the Step sequencer's steps, the Drum sequencer's pads). It follows the dimension in focus.
@@ -92,11 +106,22 @@ A session that several people join to play the same Orbiters together, each on t
 
 ## S
 
+### Section {#section}
+One of the seven parts of an Entangled World's story: World Intro, Geography, Flora, Fauna, Society, History and Narrative Coda. Each has its own text, and an audio can belong to one of them.
+
+### Sound effect {#sound-effect}
+A kind of audio: short sounds such as hits, foley and signals. See **Music** for the other kinds.
+
 ### Soundscape {#soundscape}
-The sound of a place as people hear and understand it. It can be a real place or an imagined one, like a composition. Source: <a href="https://www.sfu.ca/sonic-studio-webdav/handbook/Soundscape.html" target="_blank" rel="noopener noreferrer">Truax, Handbook for Acoustic Ecology</a>.
+The sound of a place as people hear and understand it. It can be a real place or an imagined one, like a composition. Source: <a href="https://www.sfu.ca/sonic-studio-webdav/handbook/Soundscape.html" target="_blank" rel="noopener noreferrer">Truax, Handbook for Acoustic Ecology</a>. On Plantasia Space it is also a kind of audio, next to **Music**, **Sound effect** and **Spoken**: a recording of the sound of a place.
 
 ### Star {#star}
 The Orbiter body on the main bus: after the **Main mix** blends the World and the Moon's return, the Star's effects play over everything. [Three places for an effect](/docs/orbiters/audio-effects)
+
+## V
+
+### Version {#version}
+A released copy of an audio. Releasing your edits as a **New version** adds one; **Update current** changes the live one without a new number. Each version keeps its own file.
 
 ## W
 

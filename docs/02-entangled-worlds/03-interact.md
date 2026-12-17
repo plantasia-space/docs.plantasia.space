@@ -19,7 +19,7 @@ A released world has its own page. The main page shows the planet and its moons;
 
 ## Worlds and Audios
 
-Every Audio plays inside an Entangled World. When an Audio is released, its maker chooses its world and, if they like, the chapter it belongs to (its **Narration section**). See [Audios › Release](/docs/audios/release).
+Every Audio plays inside an Entangled World. When an Audio is released, its maker chooses its world and, if they like, the chapter it belongs to (its **section**). See [Audios › Release](/docs/audios/release).
 
 The world is only the Audio's default: listeners can still play it in another world.
 

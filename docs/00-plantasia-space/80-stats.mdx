@@ -26,23 +26,23 @@ export const EI = ({ children }) => (
 
 # Stats
 
-Every number you see on a track, world, orbiter, or collection in Plantasia Space has a specific meaning. This page explains what each stat counts, when it goes up, and how it stays accurate.
+Every number you see on an audio, world, orbiter, or collection in Plantasia Space has a specific meaning. This page explains what each stat counts, when it goes up, and how it stays accurate.
 
-## <EI><TrackIcon style={{width: 22, height: 22, fill: 'currentColor'}} /></EI> Track stats
+## <EI><TrackIcon style={{width: 22, height: 22, fill: 'currentColor'}} /></EI> Audio stats
 
 ### <EI><Play size={18} /></EI> Plays
 
-The number of times this track has been genuinely listened to.
+The number of times this audio has been genuinely listened to.
 
-**When it goes up:** After about 30 seconds of listening. For tracks shorter than 30 seconds, the full track must play through to the end.
+**When it goes up:** After about 30 seconds of listening. For audios shorter than 30 seconds, the full audio must play through to the end.
 
 **When it does not go up:** Opening the audio page, skipping past in a feed, pausing before the threshold, or the audio buffering without playing.
 
-**How it stays honest:** Each listening session counts once per track, even if you replay it in the same session.
+**How it stays honest:** Each listening session counts once per audio, even if you replay it in the same session.
 
 ### <EI><AlarmClockCheck size={18} /></EI> Time played
 
-Total listening time across everyone who has played this track.
+Total listening time across everyone who has played this audio.
 
 **When it goes up:** Each time a qualifying play finishes, its listening duration is added to the total.
 
@@ -66,7 +66,7 @@ The number of times this world's page has been intentionally opened.
 
 The number of sessions that actively spent time listening inside this world through an orbiter.
 
-**When it goes up:** When a listening session accumulates at least 30 seconds of listening to tracks inside this world through an orbiter. A single session counts as at most one visit, no matter how long it runs.
+**When it goes up:** When a listening session accumulates at least 30 seconds of listening to audios inside this world through an orbiter. A single session counts as at most one visit, no matter how long it runs.
 
 **When it does not go up:** Opening the world page (that's a View), loading the world without playing anything, or sessions that total less than 30 seconds inside the world.
 
@@ -118,11 +118,11 @@ The number of times this collection's page has been intentionally opened.
 
 ### <EI><Layers size={18} /></EI> Items
 
-The current number of tracks visible in this collection.
+The current number of audios visible in this collection.
 
-**When it goes up:** When new tracks are added to the collection.
+**When it goes up:** When new audios are added to the collection.
 
-**When it does not go up:** Tracks that are hidden, removed, or pending moderation are not counted.
+**When it does not go up:** Audios that are hidden, removed, or pending moderation are not counted.
 
 **How it stays honest:** Reflects the current visible state, not historical additions.
 

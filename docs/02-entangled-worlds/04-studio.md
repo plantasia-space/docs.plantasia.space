@@ -19,10 +19,10 @@ Released Clips show on the world's page, in the **Clips** tab of the home feed, 
   groups={[
     { label: 'Create clip', steps: [{ n: 1, label: 'Choose the world', href: '#start' }] },
     { label: 'Clip Studio', steps: [
-      { n: 2, label: 'Select audio', href: '#audio' },
-      { n: 3, label: 'Set animations', href: '#animations' },
+      { n: 2, label: 'Audio', href: '#audio' },
+      { n: 3, label: 'Visuals', href: '#animations' },
       { n: 4, label: 'Export', href: '#export' },
-      { n: 5, label: 'Release Clip', href: '#release' },
+      { n: 5, label: 'Release', href: '#release' },
     ] },
   ]}
 />
@@ -40,11 +40,11 @@ Go to **Release → New Clip**, or open the **Release** menu on a world's page. 
 
 Depending on your plan, you can make a limited number of Clips per world. See [Plans and credits](/docs/plantasia-space/plans-and-credits).
 
-## 2. Select audio {#audio}
+## 2. Audio {#audio}
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/worlds/studio/select-audio.jpg"
-  alt="Select audio: the audio search with Exraña Señal Luminosa chosen."
+  alt="The Audio step: the audio search with Exraña Señal Luminosa chosen."
   width={480}
   dots={[[2, 49.6, 25.6]]}
 />
@@ -53,11 +53,11 @@ Search for the Audio that plays under the Clip, or pick a suggested one. When th
 
 Picking an Audio takes you to the next step. On the timeline, you choose which part of it plays.
 
-## 3. Set animations {#animations}
+## 3. Visuals {#animations}
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/worlds/studio/set-animations.jpg"
-  alt="Set animations: the world on the canvas, the elements bar and the timeline with the Music track below it, and the Scene settings in the inspector."
+  alt="The Visuals step: the world on the canvas, the elements bar and the timeline with the Music track below it, and the Scene settings in the inspector."
   dots={[['A', 43.9, 58], ['B', 39.8, 28.5], ['C', 44.2, 80], ['D', 84.5, 27.2]]}
 />
 
@@ -115,11 +115,11 @@ Select **Capture video** to record it. A capture window opens: accept the share 
 
 Capturing works in desktop Chrome, Edge and Firefox. In Safari and on a phone there is no Export step: the Clip is released without a video.
 
-## 5. Release Clip {#release}
+## 5. Release {#release}
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/worlds/studio/release-bar.jpg"
-  alt="The bar at the bottom of the Release Clip step: Back, Thumbnail and Release Clip."
+  alt="The bar at the bottom of the Release step: Back, Thumbnail and Release Clip."
   wide
   dots={[[5, 81.9, 58]]}
 />

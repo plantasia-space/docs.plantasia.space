@@ -15,7 +15,7 @@ Algunos nombres del Studio (módulos, **Map**, **Mappings**) aparecen en inglés
 <StepFlow
   groups={[
     { label: 'Menú Publicar', steps: [{ n: 1, label: 'Nuevo Orbitador', href: '#start' }] },
-    { label: 'Paso Sonido', steps: [
+    { label: 'Paso Audio', steps: [
       { n: 2, label: 'Elige qué toca', href: '#instrument' },
       { n: 3, label: 'Añade un efecto', href: '#effect' },
       { n: 4, label: 'Mapéalo a un eje', href: '#map' },
@@ -30,9 +30,9 @@ Algunos nombres del Studio (módulos, **Map**, **Mappings**) aparecen en inglés
 
 ## 1. Empieza un Orbitador nuevo {#start}
 
-Abre **Publicar → Nuevo Orbitador**. El Orbiter Studio se abre en su primer paso, **Sonido**: el Orbitador en su escenario arriba y, debajo, el rack donde lo construyes. Los otros dos pasos, **Visuales** y **Publicar**, vienen después.
+Abre **Publicar → Nuevo Orbitador**. El Orbiter Studio se abre en su primer paso, **Audio**: el Orbitador en su escenario arriba y, debajo, el rack donde lo construyes. Los otros dos pasos, **Visuales** y **Publicar**, vienen después.
 
-Un Orbitador nuevo empieza solo con el **Mundo**, tus pistas: todo lo de este inicio rápido pasa en el Mundo I. La **Luna** (pistas de retorno) y la **Estrella** (el bus principal) solo están cuando las añades, con **Añadir Luna** o **Añadir Estrella**. Si conoces un DAW, [Orbitadores para quien usa un DAW](/docs/orbiters/for-daw-users) traduce cada cuerpo.
+Un Orbitador nuevo empieza solo con el **Mundo**: todo lo de este inicio rápido pasa en el Mundo I. La **Luna** (pistas de retorno) y la **Estrella** (el bus principal) solo están cuando las añades, con **Añadir Luna** o **Añadir Estrella**. Si conoces un DAW, [Orbitadores para quien usa un DAW](/docs/orbiters/for-daw-users) traduce cada cuerpo.
 
 ![El menú Publicar con Nuevo Orbitador.](/img/orbiters/release/new.es.png)
 
