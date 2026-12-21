@@ -62,19 +62,19 @@ Depending on your plan, you can have a limited number of worlds, released or dra
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/worlds/release/studio-top-bar.jpg"
-  alt="The bar at the top of World Studio: Toggle modules, Toggle inspector, Undo, Redo, the four steps, the save dot, Ask Orchidea and Exit studio."
+  alt="The bar at the top of World Studio: Exit studio, Toggle modules, Toggle inspector, Undo, Redo, the four steps, the save dot and Ask Orchidea."
   wide
 />
 
 The bar at the top, from left to right:
 
+- **Exit studio** takes you back to Plantasia Space
 - **Toggle modules** and **Toggle inspector** show or hide the drawer and the inspector
 - **Undo** and **Redo**
 - The four steps
 - **Presets** and **Random**, on the Story step only (see [4](#elementals))
 - A dot that shows whether your last change is saved
 - **Ask Orchidea**, the flower, opens [Orchidea](/docs/plantasia-space/orchidea), the assistant
-- **Exit studio** takes you back to Plantasia Space
 
 ### On a phone
 
@@ -153,7 +153,7 @@ Set each card by hand, or use **Presets** and **Random** at the top of the page.
 
 The stage shows the story as the world page will show it, in seven chapters: World Intro, Geography, Flora, Fauna, Society, History and Narrative Coda. Each one becomes a part of the [world page](./index.mdx#the-world-page).
 
-In the inspector, under **Text**, choose the tone, format, point of view and language, and the AI model (its price in credits is on the button). Generate the whole story, or open one chapter to make only that one again. You can also write or change any chapter yourself, up to 2000 characters.
+In the inspector, under **Text**, choose the tone, format, point of view and language, and the AI model (its price in credits is beside it). Generate the whole story, or open one chapter to make only that one again. You can also write or change any chapter yourself, up to 2000 characters.
 
 ### 6. Give it a voice {#voice}
 
@@ -201,7 +201,7 @@ The drawer's cards shape what you see: **Starfield**, **Star**, **Light**, **She
 
 In the **Surface** card, generate the planet's texture. Choose the AI model and guide it with its style: art medium, technique, and color and light. The model draws the whole planet as one picture, 2048 × 1024, so it wraps around the globe with no seam and no pinch at the poles. Then select the texture the world wears. A world needs a selected texture to be released.
 
-You can also upload your own picture as the texture (for Beta program members for now). In **Your own**, confirm you own the rights to the picture, then select **Upload texture**. The picture is checked, then the world wears it like a made texture. Uploading costs no credits.
+You can also upload your own picture as the texture (for Beta program members for now). Choose **Upload**, confirm you own the rights to the picture, then select **Upload texture**. The picture is checked, then the world wears it like a made texture. Uploading costs no credits.
 
 #### Texture specs {#texture-specs}
 

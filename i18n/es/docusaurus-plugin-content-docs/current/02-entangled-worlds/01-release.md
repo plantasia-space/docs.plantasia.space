@@ -64,19 +64,19 @@ Según tu plan, puedes tener un número limitado de mundos, publicados o en borr
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/worlds/release/studio-top-bar.jpg"
-  alt="La barra de arriba de World Studio: Alternar módulos, Alternar inspector, Deshacer, Rehacer, los cuatro pasos, el punto de guardado, Pregunta a Orchidea y Salir del estudio."
+  alt="La barra de arriba de World Studio: Salir del estudio, Alternar módulos, Alternar inspector, Deshacer, Rehacer, los cuatro pasos, el punto de guardado y Pregunta a Orchidea."
   wide
 />
 
 La barra de arriba, de izquierda a derecha:
 
+- **Salir del estudio** te lleva de vuelta a Plantasia Space
 - **Alternar módulos** y **Alternar inspector** muestran u ocultan el cajón y el inspector
 - **Deshacer** y **Rehacer**
 - Los cuatro pasos
 - **Presets** y **Aleatorio**, solo en el paso Historia (mira [4](#elementals))
 - Un punto que muestra si tu último cambio está guardado
 - **Pregunta a Orchidea**, la flor, abre a [Orchidea](/docs/plantasia-space/orchidea), la asistente
-- **Salir del estudio** te lleva de vuelta a Plantasia Space
 
 ### En un teléfono
 
@@ -155,7 +155,7 @@ Ajusta cada tarjeta a mano, o usa **Presets** y **Aleatorio**, arriba en la pág
 
 El escenario muestra la historia como la mostrará la página del mundo, en siete capítulos: Introducción, Geografía, Flora, Fauna, Sociedad, Historia y Coda Narrativa. Cada uno se convierte en una parte de la [página del mundo](./index.mdx#la-página-del-mundo).
 
-En el inspector, en **Texto**, elige el tono, el formato, el punto de vista y el idioma, y el modelo de IA (su precio en créditos está en el botón). Genera toda la historia, o abre un capítulo para rehacer solo ese. También puedes escribir o cambiar cualquier capítulo por tu cuenta, hasta 2000 caracteres.
+En el inspector, en **Texto**, elige el tono, el formato, el punto de vista y el idioma, y el modelo de IA (su precio en créditos está junto a él). Genera toda la historia, o abre un capítulo para rehacer solo ese. También puedes escribir o cambiar cualquier capítulo por tu cuenta, hasta 2000 caracteres.
 
 ### 6. Dale una voz {#voice}
 
@@ -203,7 +203,7 @@ Las tarjetas del cajón dan forma a lo que ves: **Campo Estelar**, **Estrella**,
 
 En la tarjeta **Superficie**, genera la textura del planeta. Elige el modelo de IA y guíalo con su estilo: medio artístico, técnica, y color y luz. El modelo dibuja el planeta entero en una sola imagen de 2048 × 1024, que da la vuelta al globo sin costura y sin pellizco en los polos. Luego selecciona la textura que lleva el mundo. Un mundo necesita una textura seleccionada para publicarse.
 
-También puedes subir tu propia imagen como textura (por ahora, para quienes están en el programa Beta). En **La tuya**, confirma que tienes los derechos de la imagen y selecciona **Subir textura**. La imagen se revisa y luego el mundo la lleva como una textura creada. Subirla no gasta créditos.
+También puedes subir tu propia imagen como textura (por ahora, para quienes están en el programa Beta). Elige **Subir**, confirma que tienes los derechos de la imagen y selecciona **Subir textura**. La imagen se revisa y luego el mundo la lleva como una textura creada. Subirla no gasta créditos.
 
 #### Requisitos de la textura {#texture-specs}
 

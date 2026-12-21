@@ -7,7 +7,7 @@ sidebar_custom_props:
   icon: Rocket
 ---
 
-En diez minutos haces un Mundo Entrelazado pequeño: un exoplaneta real, un nombre, una historia escrita con IA y una textura para el planeta. Después lo publicas. Necesitas haber iniciado sesión en Plantasia Space, y la historia y la textura usan algunos créditos (el precio está en cada botón).
+En diez minutos haces un Mundo Entrelazado pequeño: un exoplaneta real, un nombre, una historia escrita con IA y una textura para el planeta. Después lo publicas. Necesitas haber iniciado sesión en Plantasia Space, y la historia y la textura usan algunos créditos (el precio está junto a cada modelo de IA).
 
 Las imágenes muestran la app en inglés; el texto nombra los botones como se ven en español.
 
@@ -84,7 +84,7 @@ Abre el paso **Historia**. El cajón tiene los elementales del mundo: su geograf
 
 ## 5. Escribe la historia {#text}
 
-En el inspector, en la pestaña **Texto**, deja el tono, el formato y el idioma o cámbialos, y selecciona el botón blanco bajo el modelo de IA, con el precio de la historia. Los siete capítulos aparecen en el escenario. Puedes reescribir cualquiera por tu cuenta.
+En el inspector, en la pestaña **Texto**, deja el tono, el formato y el idioma o cámbialos, y selecciona el botón bajo el modelo de IA. El precio de la historia está junto al modelo. Los siete capítulos aparecen en el escenario. Puedes reescribir cualquiera por tu cuenta.
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/worlds/release/story-text.jpg"
