@@ -31,7 +31,9 @@ function HomepageHeader() {
           <Link
             className="button button--secondary button--lg"
             to="https://plantasia.space/">
-             𝕣ꫀᧁꫀꪀꫀ𝕣ꪖ𝕥ⅈꪜꫀ ꪑꪊડⅈᥴ
+            <Translate id="homepage.home" description="Button on the home page that opens plantasia.space">
+              Regenerative music
+            </Translate>
           </Link>
         </div>
       </div>

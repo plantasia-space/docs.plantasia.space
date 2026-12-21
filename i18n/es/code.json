@@ -391,6 +391,10 @@
     "message": "Documentación Completa",
     "description": "The tagline of the site"
   },
+  "homepage.home": {
+    "message": "Música regenerativa",
+    "description": "Button on the home page that opens plantasia.space"
+  },
   "cookie.dialog.necessaryToggleLabel": {
     "message": "Cookies necesarias (siempre activadas)",
     "description": "Accessible name for the always-on necessary cookies toggle"
