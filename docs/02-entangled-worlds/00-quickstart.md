@@ -7,7 +7,7 @@ sidebar_custom_props:
   icon: Rocket
 ---
 
-In ten minutes you make a small Entangled World: a real exoplanet, a name, a story written with AI and a texture for the planet. Then you release it. You need to be signed in to Plantasia Space, and the story and the texture use a few credits (their price is on each button).
+In ten minutes you make a small Entangled World: a real exoplanet, a name, a story written with AI and a texture for the planet. Then you release it. You need to be signed in to Plantasia Space, and the story and the texture use a few credits (their price is beside each AI model).
 
 <StepFlow
   stacked
@@ -82,7 +82,7 @@ Open the **Story** step. The drawer holds the world's elementals: its geography,
 
 ## 5. Write the story {#text}
 
-In the inspector, on the **Text** tab, keep the tone, format and language or change them, then select the white button under the AI model, with the price of the story. The seven chapters appear on the stage. You can rewrite any of them yourself.
+In the inspector, on the **Text** tab, keep the tone, format and language or change them, then select the button under the AI model. The price of the story is beside the model. The seven chapters appear on the stage. You can rewrite any of them yourself.
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/worlds/release/story-text.jpg"
