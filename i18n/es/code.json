@@ -391,6 +391,9 @@
     "message": "Documentación Completa",
     "description": "The tagline of the site"
   },
+  "homepage.home": {
+    "message": "Música regenerativa"
+  },
   "cookie.dialog.necessaryToggleLabel": {
     "message": "Cookies necesarias (siempre activadas)",
     "description": "Accessible name for the always-on necessary cookies toggle"
