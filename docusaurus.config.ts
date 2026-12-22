@@ -163,7 +163,8 @@ export default async function createConfig() {
           },
           sitemap: {
             // `/en/…` only redirects to the unprefixed English pages (see en-redirect).
-            ignorePatterns: ['/en/**'],
+            // The search page and the blog's index pages have nothing of their own to show in Google.
+            ignorePatterns: ['/en/**', '/{search,es/search}', '/{blog,es/blog}/{archive,authors,tags}', '/{blog,es/blog}/{authors,tags}/**', '/{whats-new,es/whats-new}/archive'],
           },
         },
       ],
