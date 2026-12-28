@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import { useColorMode } from '@docusaurus/theme-common';
 import { translate } from '@docusaurus/Translate';
+import { mount } from 'plantasia.space-design/anatomy';
 import 'plantasia.space-design/anatomy/iso.css';
 import { machineSound } from './sound';
 import styles from './styles.module.css';
@@ -78,11 +79,10 @@ export default function HomeFigure() {
     if (narrow === null || reduced !== false) return undefined;
     const stage = stageRef.current;
     let gone = false;
-    // The picture is the one already on the page, so it comes from the cache.
     const read = (file) => fetch(`${base}${file}`).then((r) => (r.ok ? r.text() : Promise.reject(new Error(`${r.status} ${r.url}`))));
     // The picture is the one already on the page, so it comes from the cache.
-    Promise.all([read(`${name}-${themeRef.current}.svg`), read(`${name}.json`).then(JSON.parse), import('plantasia.space-design/anatomy')])
-      .then(([picture, scene, { mount }]) => {
+    Promise.all([read(`${name}-${themeRef.current}.svg`), read(`${name}.json`).then(JSON.parse)])
+      .then(([picture, scene]) => {
         if (gone) return;
         stage.innerHTML = picture;
         const svg = stage.querySelector('svg');
