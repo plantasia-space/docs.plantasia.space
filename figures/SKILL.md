@@ -9,7 +9,7 @@ description: Draw a live isometric figure for a docs.plantasia.space page - one 
 (`skills-in-use/ps-anatomy`): read it first. The kit is the design library's
 (`plantasia.space-design/anatomy/build`), and the checks are `npx ps-anatomy …`. This file keeps only
 what is particular to the docs. The kit started from Anatomy (MIT, `LICENSE-anatomy` here, because
-every built figure below carries the kit's code inline).
+the figures below draw with the kit, and most built ones carry its code inline).
 
 ## Docs only
 
@@ -22,13 +22,13 @@ every built figure below carries the kit's code inline).
   the shared `ps-anatomy` skill): a figure never sets its own. After a kit change, rebuild every figure here.
 - **A figure is one module**: `figures/src/<name>/build.mjs` writes `static/figures/<area>/<name>.js`,
   exporting `svg` (the stage) and `mount(root, say)` (returns a cleanup), with the kit inlined
-  (`kitSource()`). Built files are committed: the site build does not run the kit.
+  (`kitSource()`) when the page redraws parts as they move (the saucer only moves its lights, so it needs none). Built files are committed: the site build does not run the kit.
 - **In a page**: `<IsoFigure name="orbiters/lens" label="what the drawing shows">caption</IsoFigure>`
   (`src/components/docs/IsoFigure.jsx`, on the lib's `useAnatomyModule`, available on every page).
   It follows the site's theme. What the figure says as it moves (`say`) is written under it.
-- **The home machine** is the scene kind instead (a picture per theme, `<name>.js` that moves it):
+- **The home machine** is the scene kind instead (a picture per theme and `<name>.json`, moved by the library's shared runtime):
   `src/components/HomeFigure`, built by `figures/src/home-machine/build.mjs` into `static/figures/home`.
-  Its sound is its own script's: off until the reader turns it on, silent while paused.
+  Its sound is the page's (`sound.js` beside it): off until the reader turns it on, silent while paused.
 
 ```bash
 cd figures/src/orbiter-lens
@@ -42,7 +42,7 @@ npx ps-anatomy capture preview-dark.html --select "#fig" --reduced --out shots/d
 | Figure | Page | What moves |
 |---|---|---|
 | `orbiter-lens` | Visual modules, Lens | the lens barrel (Width), the cross-slide (Shift); the viewfinder shows the World |
-| `orbiter-saucer` | Orbiters overview | a light on each of the ring's three tracks (X, Y, Z), one lap for the axis's full turn |
+| `orbiter-saucer` | Orbiters overview | a light on each of the base's three rails (X, Y, Z), one lap for the axis's full turn; its modules stand round the front with their icons |
 | `orbiter-console` | Interact | the three knobs (X, Y, Z), the World on the screen, the marker on the effect each knob is mapped to |
 | `module-families` (three figures) | Instruments, Audio effects, MIDI effects overviews | which instrument plays, the sound passing three effects, a note going from generator to effect to instrument |
 | `orbiter-sensors` | Sensors | the phone on its ball joint (turn, tip, roll) and the three knobs it turns |

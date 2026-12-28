@@ -334,6 +334,8 @@ function radialTicks(cx, cy, radius, count, every, z, lengths, projection, from 
   }
   return { minor: minor.join(""), major: major.join("") };
 }
+var HALO = [[44, 0.02], [36, 0.03], [28, 0.045], [20, 0.075], [12, 0.12], [5, 0.17]];
+var haloSvg = (outline) => `<g class="iso-halo">${HALO.map(([width, alpha]) => `<path style="stroke-width:${width};stroke-opacity:calc(var(--anatomy-halo-opacity)*${alpha})" d="${outline}"/>`).join("")}<path style="fill:var(--anatomy-halo);fill-opacity:calc(var(--anatomy-halo-opacity)*.5)" d="${outline}"/></g>`;
 var haloOf = (plan, z, height, projection) => slabOf(plan, z, height, projection).fill;
 function axisVector(projection, [dx, dy, dz]) {
   const origin = iso([0, 0, 0], projection);
@@ -393,7 +395,7 @@ var escape = (text) => text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace
 var attrs = (pairs) => Object.entries(pairs).filter(([, value]) => value !== void 0 && value !== false).map(([key, value]) => ` ${key}="${escape(String(value))}"`).join("");
 function solidSvg(paths, { tone = "hi", crease = "faint", halo = false, lit = false, flat = false, className, inner = "" } = {}) {
   const parts = [];
-  if (halo) parts.push(`<path class="iso-halo" d="${paths.fill}"/>`);
+  if (halo) parts.push(haloSvg(paths.fill));
   parts.push(`<path class="iso-fill" d="${paths.fill}"/>`);
   if (!flat) {
     paths.shades.forEach((d, shade) => {
@@ -568,7 +570,9 @@ var ISO_CSS = `
 .iso-solid[data-seamless][data-lit]>.iso-top{stroke:var(--anatomy-lit-top)}
 .iso-solid[data-seamless][data-lit]>.iso-shade{stroke:var(--anatomy-lit-shade)}
 .iso-solid[data-lit]>.iso-edge{stroke:var(--anatomy-lit)}
-.iso-halo{fill:var(--anatomy-halo);stroke:none;filter:blur(9px);opacity:var(--anatomy-halo-opacity);transform:translateY(3px)}
+.iso-halo{transform:translateY(3px)}
+.iso-svg .iso-halo path{fill:none;stroke:var(--anatomy-halo);stroke-linejoin:round;vector-effect:none}
+.iso-svg .iso-halo path:last-child{stroke:none}
 .iso-line{fill:none;stroke:var(--anatomy-lo);stroke-width:var(--anatomy-weight);stroke-linecap:round;stroke-linejoin:round}
 .iso-line[data-tone="hi"]{stroke:var(--anatomy-hi)}
 .iso-line[data-tone="mid"]{stroke:var(--anatomy-mid)}
@@ -602,6 +606,50 @@ var ISO_CSS = `
 .tb-ring[data-tone="mid"]{stroke:var(--anatomy-mid)}
 .tb-ring[data-tone="faint"]{stroke:var(--anatomy-faint)}
 .tb-ring[data-tone="hi"]{stroke:var(--anatomy-hi)}
+.ob{--ob-lf:var(--lf,var(--ps-entity-orbiter,oklch(0.78 0.12 165)));--anatomy-paper:color-mix(in oklab,var(--ob-lf) 45%,#000);--anatomy-top:color-mix(in oklab,var(--ob-lf) 72%,#000);--anatomy-shade-0:color-mix(in oklab,var(--ob-lf) 36%,#000);--anatomy-shade-1:color-mix(in oklab,var(--ob-lf) 45%,#000);--anatomy-shade-2:color-mix(in oklab,var(--ob-lf) 55%,#000);--anatomy-shade-3:color-mix(in oklab,var(--ob-lf) 66%,#000);--anatomy-hi:color-mix(in oklab,var(--ob-lf) 94%,#fff);--anatomy-mid:color-mix(in oklab,var(--ob-lf) 78%,#000);--anatomy-lo:color-mix(in oklab,var(--ob-lf) 45%,#000);--ob-deck:color-mix(in oklab,var(--ob-lf) 15%,#050505);--ob-run:color-mix(in oklab,var(--ob-lf) 45%,#fff);--ob-light:#fff;--ob-ring:none;--ob-glass:#fff;--ob-pane:#ffffff08;--ob-shine:#fff}
+[data-theme="light"] .ob{--anatomy-paper:color-mix(in oklab,var(--ob-lf) 84%,#000);--anatomy-top:color-mix(in oklab,var(--ob-lf) 70%,#fff);--anatomy-shade-0:color-mix(in oklab,var(--ob-lf) 74%,#000);--anatomy-shade-1:color-mix(in oklab,var(--ob-lf) 84%,#000);--anatomy-shade-2:color-mix(in oklab,var(--ob-lf) 94%,#000);--anatomy-shade-3:color-mix(in oklab,var(--ob-lf) 86%,#fff);--anatomy-hi:color-mix(in oklab,var(--ob-lf) 48%,#000);--anatomy-mid:color-mix(in oklab,var(--ob-lf) 66%,#000);--anatomy-lo:color-mix(in oklab,var(--ob-lf) 60%,#000);--ob-deck:color-mix(in oklab,var(--ob-lf) 20%,#fff);--ob-run:color-mix(in oklab,var(--ob-lf) 48%,#000);--ob-ring:color-mix(in oklab,var(--ob-lf) 48%,#000);--ob-glass:#3a3a3e;--ob-pane:#ffffff1f;--ob-shine:#fff}
+.ob-foot{--anatomy-paper:color-mix(in oklab,var(--ob-lf) 16%,#060606);--anatomy-shade-0:color-mix(in oklab,var(--ob-lf) 12%,#060606);--anatomy-shade-1:color-mix(in oklab,var(--ob-lf) 16%,#060606);--anatomy-shade-2:color-mix(in oklab,var(--ob-lf) 20%,#060606);--anatomy-shade-3:color-mix(in oklab,var(--ob-lf) 26%,#060606);--anatomy-top:var(--anatomy-shade-3)}
+[data-theme="light"] .ob-foot{--anatomy-paper:color-mix(in oklab,var(--ob-lf) 50%,#000);--anatomy-shade-0:color-mix(in oklab,var(--ob-lf) 44%,#000);--anatomy-shade-1:color-mix(in oklab,var(--ob-lf) 50%,#000);--anatomy-shade-2:color-mix(in oklab,var(--ob-lf) 56%,#000);--anatomy-shade-3:color-mix(in oklab,var(--ob-lf) 62%,#000)}
+.ob{--ob-hole:#040807b8;--ob-hole-line:#ffffff99}[data-theme="light"] .ob{--ob-hole:#ffffffc7;--ob-hole-line:var(--anatomy-hi)}
+.ob-deck{fill:var(--ob-deck);stroke:var(--anatomy-hi);stroke-width:1.1}
+.ob-run{stroke:var(--ob-run)!important;stroke-width:1.3}
+.ob-light{fill:var(--ob-light);stroke:var(--ob-ring);stroke-width:.8}
+.ob-light.ob-off{fill:var(--anatomy-shade-1)}
+.ob-glow{fill:color-mix(in oklab,var(--ob-lf) 5%,transparent)}
+.ob-glass{fill:var(--ob-pane);stroke:var(--ob-glass);stroke-opacity:.8;stroke-width:.8}
+.ob-shine,.xp-shine{fill:none;stroke:var(--ob-shine,#fff);stroke-linecap:round;opacity:.85}
+.iso-svg .ob-shine,.iso-svg .xp-shine{vector-effect:none}
+.ob-seam{fill:none;stroke:#0a0a0a;stroke-width:.6;stroke-linejoin:round}
+.ob-icon{stroke:#fff}
+.iso-svg .ob-icon{fill:none;stroke-width:1.6;vector-effect:none}
+.iso-svg .ob-icon-solid{fill:#fff;stroke:none}
+.ob-empty .ob-icon{stroke:var(--ob-hole-line)}
+.ob-empty>path:first-child{fill:var(--ob-hole);stroke:var(--ob-hole-line);stroke-width:.8;stroke-dasharray:2 2}
+.xp{--xp-lf:var(--xp-suit,oklch(0.72 0.1 232));--anatomy-paper:color-mix(in oklab,var(--xp-lf) 30%,#0a0a0a);--anatomy-shade-0:color-mix(in oklab,var(--xp-lf) 16%,#0a0a0a);--anatomy-shade-1:color-mix(in oklab,var(--xp-lf) 24%,#0a0a0a);--anatomy-shade-2:color-mix(in oklab,var(--xp-lf) 34%,#0a0a0a);--anatomy-shade-3:color-mix(in oklab,var(--xp-lf) 46%,#0a0a0a);--anatomy-top:color-mix(in oklab,var(--xp-lf) 52%,#0a0a0a);--anatomy-mid:color-mix(in oklab,var(--xp-lf) 86%,#0a0a0a)}
+[data-theme="light"] .xp{--anatomy-paper:color-mix(in oklab,var(--xp-lf) 70%,#fff);--anatomy-shade-0:color-mix(in oklab,var(--xp-lf) 78%,#000);--anatomy-shade-1:color-mix(in oklab,var(--xp-lf) 92%,#000);--anatomy-shade-2:color-mix(in oklab,var(--xp-lf) 84%,#fff);--anatomy-shade-3:color-mix(in oklab,var(--xp-lf) 62%,#fff);--anatomy-top:color-mix(in oklab,var(--xp-lf) 48%,#fff);--anatomy-mid:color-mix(in oklab,var(--xp-lf) 48%,#000)}
+.xp-light{--anatomy-paper:color-mix(in oklab,var(--xp-lf) 56%,#0a0a0a);--anatomy-shade-0:color-mix(in oklab,var(--xp-lf) 34%,#0a0a0a);--anatomy-shade-1:color-mix(in oklab,var(--xp-lf) 44%,#0a0a0a);--anatomy-shade-2:color-mix(in oklab,var(--xp-lf) 56%,#0a0a0a);--anatomy-shade-3:color-mix(in oklab,var(--xp-lf) 68%,#0a0a0a);--anatomy-top:color-mix(in oklab,var(--xp-lf) 74%,#0a0a0a);--anatomy-lo:color-mix(in oklab,var(--xp-lf) 28%,#0a0a0a)}
+[data-theme="light"] .xp-light{--anatomy-paper:color-mix(in oklab,var(--xp-lf) 80%,#000);--anatomy-shade-0:color-mix(in oklab,var(--xp-lf) 60%,#000);--anatomy-shade-1:color-mix(in oklab,var(--xp-lf) 70%,#000);--anatomy-shade-2:color-mix(in oklab,var(--xp-lf) 80%,#000);--anatomy-shade-3:color-mix(in oklab,var(--xp-lf) 90%,#000);--anatomy-top:var(--xp-lf);--anatomy-lo:color-mix(in oklab,var(--xp-lf) 48%,#000)}
+.xp-frame,.xp-ear{fill:var(--anatomy-top);stroke:var(--anatomy-mid);stroke-width:var(--anatomy-weight)}
+.xp-lip,.xp-glass{fill:none;stroke:var(--anatomy-mid);stroke-width:var(--anatomy-weight)}
+.xp-orbit{fill:none;stroke:#d9f4ff;stroke-width:var(--anatomy-weight);opacity:.7}
+.xp-glow{opacity:.28}
+.xp-off{fill:#171c21;stroke:#39434c;stroke-width:.5}
+[data-theme="light"] .xp-off{fill:#39434c;stroke:#64717c}
+.xp-rim{fill:none;stroke:var(--anatomy-mid);stroke-width:calc(var(--anatomy-weight) * 2);stroke-linejoin:round}
+.xp-skin{stroke-width:.35;stroke-linejoin:round}
+.xp-skin[data-tone="0"]{fill:var(--anatomy-shade-0);stroke:var(--anatomy-shade-0)}
+.xp-skin[data-tone="1"]{fill:var(--anatomy-shade-1);stroke:var(--anatomy-shade-1)}
+.xp-skin[data-tone="2"]{fill:var(--anatomy-shade-2);stroke:var(--anatomy-shade-2)}
+.xp-skin[data-tone="3"]{fill:var(--anatomy-shade-3);stroke:var(--anatomy-shade-3)}
+.xp-skin[data-tone="4"]{fill:var(--anatomy-top);stroke:var(--anatomy-top)}
+.or{--or-edge:#fff;--or-line:60%;--or-0:50%;--or-1:64%;--or-2:78%;--or-3:90%}
+.or-stem{--anatomy-shade-0:color-mix(in oklab,oklch(0.68 0.12 135) 40%,#07040c);--anatomy-shade-1:color-mix(in oklab,oklch(0.68 0.12 135) 54%,#07040c);--anatomy-shade-2:color-mix(in oklab,oklch(0.68 0.12 135) 68%,#07040c);--anatomy-shade-3:color-mix(in oklab,oklch(0.68 0.12 135) 82%,#07040c);--anatomy-top:color-mix(in oklab,oklch(0.68 0.12 135) 88%,#07040c);--anatomy-hi:color-mix(in oklab,oklch(0.68 0.12 135) 70%,#fff)}
+.or-leaf{--anatomy-shade-0:color-mix(in oklab,oklch(0.72 0.15 142) 44%,#07040c);--anatomy-shade-1:color-mix(in oklab,oklch(0.72 0.15 142) 58%,#07040c);--anatomy-shade-2:color-mix(in oklab,oklch(0.72 0.15 142) 72%,#07040c);--anatomy-shade-3:color-mix(in oklab,oklch(0.72 0.15 142) 86%,#07040c);--anatomy-top:color-mix(in oklab,oklch(0.72 0.15 142) 96%,#07040c);--anatomy-hi:color-mix(in oklab,oklch(0.72 0.15 142) 70%,#fff)}
+.or-heart{--anatomy-shade-0:color-mix(in oklab,oklch(0.7 0.22 5) 50%,#07040c);--anatomy-shade-1:color-mix(in oklab,oklch(0.7 0.22 5) 64%,#07040c);--anatomy-shade-2:color-mix(in oklab,oklch(0.7 0.22 5) 78%,#07040c);--anatomy-shade-3:color-mix(in oklab,oklch(0.7 0.22 5) 90%,#07040c);--anatomy-top:color-mix(in oklab,oklch(0.7 0.22 5) 100%,#07040c);--anatomy-hi:color-mix(in oklab,oklch(0.7 0.22 5) 70%,#fff)}
+[data-theme="light"] .or{--or-edge:oklch(0.36 0.13 315);--or-line:42%;--or-0:58%;--or-1:71%;--or-2:83%;--or-3:93%}
+[data-theme="light"] .or-stem{--anatomy-shade-0:color-mix(in oklab,oklch(0.68 0.12 135) 62%,#07040c);--anatomy-shade-1:color-mix(in oklab,oklch(0.68 0.12 135) 74%,#07040c);--anatomy-shade-2:color-mix(in oklab,oklch(0.68 0.12 135) 86%,#07040c);--anatomy-shade-3:color-mix(in oklab,oklch(0.68 0.12 135) 96%,#07040c);--anatomy-top:color-mix(in oklab,oklch(0.68 0.12 135) 100%,#07040c);--anatomy-hi:color-mix(in oklab,oklch(0.68 0.12 135) 55%,#07040c)}
+[data-theme="light"] .or-leaf{--anatomy-shade-0:color-mix(in oklab,oklch(0.72 0.15 142) 62%,#07040c);--anatomy-shade-1:color-mix(in oklab,oklch(0.72 0.15 142) 74%,#07040c);--anatomy-shade-2:color-mix(in oklab,oklch(0.72 0.15 142) 86%,#07040c);--anatomy-shade-3:color-mix(in oklab,oklch(0.72 0.15 142) 96%,#07040c);--anatomy-top:color-mix(in oklab,oklch(0.72 0.15 142) 100%,#07040c);--anatomy-hi:color-mix(in oklab,oklch(0.72 0.15 142) 55%,#07040c)}
+[data-theme="light"] .or-heart{--anatomy-shade-0:color-mix(in oklab,oklch(0.7 0.22 5) 66%,#07040c);--anatomy-shade-1:color-mix(in oklab,oklch(0.7 0.22 5) 78%,#07040c);--anatomy-shade-2:color-mix(in oklab,oklch(0.7 0.22 5) 88%,#07040c);--anatomy-shade-3:color-mix(in oklab,oklch(0.7 0.22 5) 96%,#07040c);--anatomy-top:color-mix(in oklab,oklch(0.7 0.22 5) 100%,#07040c);--anatomy-hi:color-mix(in oklab,oklch(0.7 0.22 5) 55%,#07040c)}
 @keyframes iso-flow{to{stroke-dashoffset:-32}}
 @keyframes iso-pulse{0%,100%{opacity:.18}12%{opacity:1}40%{opacity:.18}}
 .iso-line[data-flow]{animation:iso-flow 1600ms linear infinite}

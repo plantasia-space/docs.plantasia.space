@@ -45,7 +45,7 @@ const RIGHT = [Math.SQRT1_2, -Math.SQRT1_2, 0], UP = [-Math.SQRT1_2, -Math.SQRT1
 const faceOf = (x) => ({ o: [x, KNOB_Y, KNOB_H + 0.05], u: RIGHT, v: UP });
 
 function body() {
-  const out = [`<path class="iso-halo" d="${k.haloOf(BODY, -BODY_H - FOOT_H, BODY_H, P)}"/>`];
+  const out = [k.haloSvg(k.haloOf(BODY, -BODY_H - FOOT_H, BODY_H, P))];
   for (const [x, y] of byDepth(k.corners(BODY, 22))) out.push(S(k.cylinder(x, y, 7, -BODY_H - FOOT_H, FOOT_H, P, 24), { tone: "mid" }));
   out.push(S(k.slabOf(BODY, -BODY_H, BODY_H, P, 8, 1.4), { tone: "hi", crease: "lo", inner: L(k.sideSeam(BODY, -BODY_H + 5, P, 8), { tone: "faint" }) }));
   out.push(L(k.planOutline(k.insetPlan(BODY, 4), 0, P), { tone: "faint" }));

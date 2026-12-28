@@ -2,8 +2,9 @@ import React, { useEffect, useRef, useState } from 'react';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import { useColorMode } from '@docusaurus/theme-common';
 import { translate } from '@docusaurus/Translate';
-import { loadAnatomyModule as loadFigure } from 'plantasia.space-design/react/anatomy';
+import { mount } from 'plantasia.space-design/anatomy';
 import 'plantasia.space-design/anatomy/iso.css';
+import { machineSound } from './sound';
 import styles from './styles.module.css';
 
 // Below this width the page is a narrow column and the tower replaces the orrery.
@@ -12,10 +13,11 @@ const NARROW = '(max-width: 640px)';
 const THEMES = ['dark', 'light'];
 
 // The Plantasia Space machine: every entity as a working part of one contraption,
-// built by figures/src/home-machine. Two arrangements of the same parts: the
+// built by figures/src/home-machine and moved by the design
+// library's shared runtime. Two arrangements of the same parts: the
 // orrery on wide screens, the tower in a narrow column. It runs by itself and
 // carries no words. The page first shows the drawing as a picture; once its
-// small script has loaded, the same drawing goes on the stage and starts to
+// data has loaded, the same drawing goes on the stage and starts to
 // move. If that fails, the picture stays. Two small buttons: pause, and sound
 // (off until asked for: each part that answers a ball then also plays).
 export default function HomeFigure() {
@@ -23,6 +25,7 @@ export default function HomeFigure() {
   const base = useBaseUrl('/figures/home/');
   const stageRef = useRef(null);
   const figureRef = useRef(null);
+  const soundRef = useRef(null);
   const themeRef = useRef(colorMode);
   themeRef.current = colorMode;
   // What the reader chose stays when the arrangement changes (a phone turned on its side).
@@ -37,13 +40,13 @@ export default function HomeFigure() {
     orrery: translate({
       id: 'homepage.figure.orrery',
       message:
-        'A machine that stands for Plantasia Space. A planet with a ring, an Entangled World, turns at the centre, and a small craft, an Orbiter, circles it and sends it a beam. Round them, balls, the Audios, run round a ring rail. As each ball passes, it sets off the parts round the edge in turn: a cabinet of drawers, the Collection; a console with headphones, the xPlorer; a row of tuned bars, an instrument; a sprout, a Release; and an orchid, Plantasia Space itself.',
+        'A machine that stands for Plantasia Space. A planet with a ring, an Entangled World, floats at the centre, and an Orbiter, with an Explorer in its see-through bubble, circles it and sends it a beam. Round them, balls, the Audios, run round a ring rail. As each ball passes, it sets off the parts round the edge in turn: a cabinet of drawers, the Collection; a console with headphones and an Explorer beside it, the xPlorer; a row of tuned bars, an instrument; a sprout, a Release; and an orchid, Plantasia Space itself.',
       description: 'What the home page figure shows, wide arrangement (read by screen readers)',
     }),
     tower: translate({
       id: 'homepage.figure.tower',
       message:
-        'A machine that stands for Plantasia Space, built as a tower. At the top, a cabinet of drawers, the Collection, lets go of a ball, an Audio. It runs down a chute, hops along a row of tuned bars, an instrument, and rolls past a console with headphones, the xPlorer. At the foot, a small craft, an Orbiter, circles a planet with a ring, an Entangled World, and sends it a beam. The ball lands in a pot where a sprout, a Release, grows. An orchid, Plantasia Space itself, stands beside them.',
+        'A machine that stands for Plantasia Space, built as a tower. At the top, a cabinet of drawers, the Collection, lets go of a ball, an Audio. It runs down a chute, hops along a row of tuned bars, an instrument, and rolls past a console with headphones, the xPlorer. At the foot, an Orbiter, with an Explorer in its see-through bubble, circles a planet with a ring, an Entangled World, and sends it a beam. The ball lands in a pot where a sprout, a Release, grows. An orchid, Plantasia Space itself, stands beside them.',
       description: 'What the home page figure shows, narrow arrangement (read by screen readers)',
     }),
   };
@@ -76,18 +79,20 @@ export default function HomeFigure() {
     if (narrow === null || reduced !== false) return undefined;
     const stage = stageRef.current;
     let gone = false;
+    const read = (file) => fetch(`${base}${file}`).then((r) => (r.ok ? r.text() : Promise.reject(new Error(`${r.status} ${r.url}`))));
     // The picture is the one already on the page, so it comes from the cache.
-    Promise.all([fetch(`${base}${name}-${themeRef.current}.svg`).then((r) => (r.ok ? r.text() : Promise.reject(new Error(`${r.status} ${r.url}`)))), loadFigure(`${base}${name}.js`)])
-      .then(([picture, figure]) => {
+    Promise.all([read(`${name}-${themeRef.current}.svg`), read(`${name}.json`).then(JSON.parse)])
+      .then(([picture, scene]) => {
         if (gone) return;
         stage.innerHTML = picture;
         const svg = stage.querySelector('svg');
         svg.setAttribute('data-theme', themeRef.current);
         // The drawing's own name is short and English: the page's words replace it.
         svg.setAttribute('aria-label', label);
-        figureRef.current = figure.mount(stage);
+        soundRef.current = machineSound(scene.tracks.orbit.period);
+        figureRef.current = mount(stage, scene, { event: soundRef.current.play });
         if (chosen.current.paused) figureRef.current.pause(true);
-        if (chosen.current.sound) figureRef.current.sound(true);
+        if (chosen.current.sound) soundRef.current.turn(true);
         setLive(true);
       })
       .catch((error) => {
@@ -100,6 +105,8 @@ export default function HomeFigure() {
       gone = true;
       figureRef.current?.();
       figureRef.current = null;
+      soundRef.current?.close();
+      soundRef.current = null;
       stage.innerHTML = '';
       setLive(false);
     };
@@ -117,7 +124,7 @@ export default function HomeFigure() {
   };
   const toggleSound = () => {
     chosen.current.sound = !sound;
-    figureRef.current?.sound(!sound);
+    soundRef.current?.turn(!sound);
     setSound(!sound);
   };
 
