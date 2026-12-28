@@ -14,7 +14,7 @@ export const COLLECTION_VIEWS = {
       noMulti: 'none',
     },
     rows: [
-      { id: 'audios', kind: 'Audios', page: 'Tracklist', via: 'Studio button' },
+      { id: 'audios', kind: 'Audios', page: 'Audio list', via: 'Studio button' },
       { id: 'worlds', kind: 'Worlds', page: 'Entangled Worlds', via: null },
       { id: 'orbiters', kind: 'Orbiters', page: 'Orbiters', via: null },
       { id: 'mixed', kind: 'Mixed', page: null, via: null, direct: true },

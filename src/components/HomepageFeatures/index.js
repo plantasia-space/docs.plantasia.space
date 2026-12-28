@@ -21,7 +21,7 @@ const FeatureList = [
     titleId: 'homepage.features.audios',
     description: 'Release, edit, and interact with your music, sound effects and soundscapes.',
     descriptionId: 'homepage.features.audios.description',
-    image: 'https://herbarium.plantasia.space/assets/symbols/current/track.svg',
+    image: 'https://herbarium.plantasia.space/assets/symbols/current/audio.svg',
     link: '/docs/audios',
   },
   {

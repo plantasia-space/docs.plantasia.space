@@ -36,7 +36,7 @@ cura. Dónde se abre depende de su categoría:
 ## Colecciones de Audios {#audios}
 
 <ModulePicture
-  src="https://herbarium.plantasia.space/docs/en/media/collections/interact/audio-collection-tracklist.jpg"
+  src="https://herbarium.plantasia.space/docs/en/media/collections/interact/audio-collection-list.jpg"
   alt="La lista de audios de Sky Sounds Deck: los cinco botones bajo el título, 5 audios y el primer audio, Skysounds 1 VIII."
   width={420}
 />

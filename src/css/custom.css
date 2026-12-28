@@ -811,7 +811,7 @@ ul li {
 }
 
 /* Glossary: a dictionary page in three columns. Each letter opens with a large serif letter in the
- * left column, under a short bar in the next entity colour (track, world, Orbiter, collection, clip);
+ * left column, under a short bar in the next entity colour (audio, world, Orbiter, collection, clip);
  * each term sits beside it, its one-paragraph definition on the right. Keyed on the doc-id class
  * Docusaurus puts on <html>. The page keeps plain `## A` / `### Term {#id}` + paragraph markdown,
  * which the glossary-terms plugin reads. */
@@ -825,7 +825,7 @@ ul li {
   grid-column: 1 / -1;
 }
 
-.docs-doc-id-plantasia-space\/glossary .theme-doc-markdown > h2:nth-of-type(5n + 1) { --glossary-letter: var(--ps-entity-track); }
+.docs-doc-id-plantasia-space\/glossary .theme-doc-markdown > h2:nth-of-type(5n + 1) { --glossary-letter: var(--ps-entity-audio); }
 .docs-doc-id-plantasia-space\/glossary .theme-doc-markdown > h2:nth-of-type(5n + 2) { --glossary-letter: var(--ps-entity-world); }
 .docs-doc-id-plantasia-space\/glossary .theme-doc-markdown > h2:nth-of-type(5n + 3) { --glossary-letter: var(--ps-entity-orbiter); }
 .docs-doc-id-plantasia-space\/glossary .theme-doc-markdown > h2:nth-of-type(5n + 4) { --glossary-letter: var(--ps-entity-collection); }

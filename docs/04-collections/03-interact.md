@@ -34,7 +34,7 @@ depends on its category:
 ## Audios collections {#audios}
 
 <ModulePicture
-  src="https://herbarium.plantasia.space/docs/en/media/collections/interact/audio-collection-tracklist.jpg"
+  src="https://herbarium.plantasia.space/docs/en/media/collections/interact/audio-collection-list.jpg"
   alt="The Audio list of Sky Sounds Deck: the five buttons under the title, 5 audios, and the first audio, Skysounds 1 VIII."
   width={420}
 />

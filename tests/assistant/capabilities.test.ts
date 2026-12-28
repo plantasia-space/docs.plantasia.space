@@ -28,12 +28,12 @@ test('a write on docs is undone with its request', async () => {
   const id = 'a'.repeat(24);
   const undo = createUndoGroups();
   const registry = createDocsRegistry({ ...host, request: async (path, init) => {
-    if (path.startsWith('/v1/me/stars')) return { ok: true, status: 200, data: { stars: [...stars].map((targetId) => ({ targetType: 'track', targetId })) } };
+    if (path.startsWith('/v1/me/stars')) return { ok: true, status: 200, data: { stars: [...stars].map((targetId) => ({ targetType: 'audio', targetId })) } };
     if (path === '/v1/stars/toggle') { if (stars.has(id)) stars.delete(id); else stars.add(id); return { ok: true, status: 200, data: { starred: stars.has(id) } }; }
     return { ok: false, status: 404, data: {} };
   } }, undo);
   undo.history.begin({ requestId: 'r1' });
-  const starred = await registry.invoke('star.set', { type: 'track', id, starred: true }, { source: 'orchidea' }) as { link?: string };
+  const starred = await registry.invoke('star.set', { type: 'audio', id, starred: true }, { source: 'orchidea' }) as { link?: string };
   undo.history.end({ requestId: 'r1', status: 'done' });
   assert.equal(stars.has(id), true);
   assert.equal(starred.link, `https://plantasia.space/audio/${id}`);

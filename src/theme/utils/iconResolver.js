@@ -3,7 +3,7 @@ import * as LucideIcons from 'lucide-react';
 export const STATIC_ICONS = {
   ReleaseIcon: require('@site/static/img/symbols-12-25/release-current.svg').default,
   PlantasiaIcon: require('@site/static/img/sidebar-icons/plantasia-logo.svg').default,
-  TrackIcon: require('@site/static/img/sidebar-icons/track.svg').default,
+  AudioIcon: require('@site/static/img/sidebar-icons/audio.svg').default,
   EntangledWorldIcon: require('@site/static/img/sidebar-icons/entangled-world.svg').default,
   OrbiterIcon: require('@site/static/img/sidebar-icons/orbiter.svg').default,
   CollectionIcon: require('@site/static/img/sidebar-icons/collection.svg').default,

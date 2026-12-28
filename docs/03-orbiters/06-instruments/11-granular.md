@@ -19,7 +19,7 @@ Pick the audio with the <Dot>1</Dot>button in the module's header.
 <ModulePicture
   src="/img/orbiters/instruments/granular.jpg"
   wide
-  alt="Granular as it loads, following the audio: the Track screen with the waveform, the Player group folded, then Grain (Density, Size, Pitch, Shape, Spread), Position (Follow or Hold, Position, Spray, Seek, Reverse) and Output."
+  alt="Granular as it loads, following the audio: the Audio screen with the waveform, the Player group folded, then Grain (Density, Size, Pitch, Shape, Spread), Position (Follow or Hold, Position, Spray, Seek, Reverse) and Output."
   dots={[[1, 72.5, 4.1], [2, 2.4, 62], [3, 10.2, 83], [4, 19.5, 83], [5, 28.8, 83], [6, 38.1, 83], [7, 47.4, 83], [8, 83, 50.4], [9, 58.4, 83], [10, 67.7, 83], [11, 77, 83], [12, 86.3, 83], [13, 95.9, 63.3], [14, 95.9, 86.8], [15, 50, 12]]}
 />
 
@@ -59,7 +59,7 @@ player's, and they move the audio the grains are cut from: **Speed**, **Tape** o
 
 ## The screen
 
-<Dot>15</Dot>**Track.** The whole audio's waveform, still. Three things move on it:
+<Dot>15</Dot>**Audio.** The whole audio's waveform, still. Three things move on it:
 
 - **The grey line** is the playhead, where the audio is playing.
 - **The bright line** is the reading point, where the grains are cut, tagged **Follow** or **Hold**. In

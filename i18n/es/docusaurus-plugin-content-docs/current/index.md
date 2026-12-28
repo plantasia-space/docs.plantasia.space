@@ -19,7 +19,7 @@ import PlantasiaSymbol from '@site/static/img/sidebar-icons/plantasia-logo.svg';
     </div>
     <div className="col col--4 margin-bottom--lg">
       <a className="card padding--lg cardContainer_node_modules-@docusaurus-theme-classic-lib-theme-DocCard-styles-module" href={useBaseUrl('/docs/audios')} style={{ height: '100%', textAlign: 'center', display: 'block' }}>
-        <img src="https://herbarium.plantasia.space/assets/symbols/current/track.svg" className="invert-on-dark" alt="Audios" width="100" height="100" />
+        <img src="https://herbarium.plantasia.space/assets/symbols/current/audio.svg" className="invert-on-dark" alt="Audios" width="100" height="100" />
         <h3 className="text--center">Audios</h3>
       </a>
     </div>

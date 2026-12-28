@@ -15,11 +15,11 @@ Plantasia Space provides a few distinct tools for managing your experience and k
 
 Public content on Plantasia Space — audios, Entangled Worlds, Orbiters, collections, and Clips — can receive comments and reactions.
 
-- **Commenting** — open the content page and use the **Add a comment…** field. You need to be signed in to comment. You can reply to other comments, and on audios a comment can carry a timestamp (**Stamp**) that links it to a specific moment of the track.
+- **Commenting** — open the content page and use the **Add a comment…** field. You need to be signed in to comment. You can reply to other comments, and on audios a comment can carry a timestamp (**Stamp**) that links it to a specific moment of the audio.
 - **Editing and deleting** — use **Edit** on your own comment to change it (it will show an *edited* mark), or **Delete** to remove it permanently.
 - **Reacting** — tap the heart to **Like** content, or the star to save it for later. See [Stats](80-stats.mdx) for exactly how these counts work.
 
-![Comments on an audio page](https://herbarium.plantasia.space/docs/2026-01-01_to_2026-06-09/track-page-comments.png)
+![Comments on an audio page](https://herbarium.plantasia.space/docs/2026-01-01_to_2026-06-09/audio-page-comments.png)
 
 Comments follow the platform's community guidelines — see the [Code of Conduct](50-code-of-conduct.md). If a comment crosses the line, you can report it from its **More options** menu (see Reporting below).
 

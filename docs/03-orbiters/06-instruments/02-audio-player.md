@@ -14,9 +14,9 @@ with the <Dot>1</Dot>button in the module's header, or with the audio button nex
 **More** button: both pick the same audio.
 
 
-<TryModule module="trackPlayer" set="speed:75" source="track">
+<TryModule module="audioPlayer" set="speed:75" source="audio">
 <ModulePicture
-  src="/img/orbiters/instruments/track-player.jpg"
+  src="/img/orbiters/instruments/audio-player.jpg"
   alt="The Audio player as it loads: the screen with the speed readout, then Speed & Pitch, Character and Output."
   dots={[[1, 39, 4.1], [2, 33.4, 54.3], [3, 17.6, 78.9], [4, 38.3, 82.1], [5, 48.3, 54.3], [6, 60.4, 82.1], [7, 83.3, 54.3], [8, 76.4, 82.1], [9, 92.9, 85.6], [10, 50, 14.2]]}
 />
@@ -87,7 +87,7 @@ mapping, not by dragging the screen.
 
 An audio that is **streamed** (played as it downloads, not loaded whole) plays as tape only: Pitch, Quantize, the Character
 controls and Stretch are locked (their stored values are kept), and Speed plays forward only. On a
-phone Speed stays at 100 %. **Load full track** in the module unlocks everything. The screen follows
+phone Speed stays at 100 %. **Load full audio** in the module unlocks everything. The screen follows
 what plays: a streamed audio always shows the cassette.
 
 ## Try it

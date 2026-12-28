@@ -46,7 +46,7 @@ npx ps-anatomy capture preview-dark.html --select "#fig" --reduced --out shots/d
 | `orbiter-console` | Interact | the three knobs (X, Y, Z), the World on the screen, the marker on the effect each knob is mapped to |
 | `module-families` (three figures) | Instruments, Audio effects, MIDI effects overviews | which instrument plays, the sound passing three effects, a note going from generator to effect to instrument |
 | `orbiter-sensors` | Sensors | the phone on its ball joint (turn, tip, roll) and the three knobs it turns |
-| `home-machine` | Home page | Audios on their track, the Orbiter round the World, each part answering; `orrery` wide, `tower` narrow |
+| `home-machine` | Home page | Audios on their path, the Orbiter round the World, each part answering; `orrery` wide, `tower` narrow |
 
 The knob drawing every docs figure shares is `figures/src/shared/knob.mjs`. A part that turns in
 space (the Sensors phone) is rebuilt by the page each frame with `prism()` from `orbiter-sensors`.

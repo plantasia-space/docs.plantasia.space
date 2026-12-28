@@ -17,7 +17,7 @@ type Summary = {
     plan: string;
     free: boolean;
     price: { monthly: string | null; yearly: string | null } | null;
-    limits: { tracks: Amount; fileSizeMB: Amount; entangledWorlds: Amount; orbiters: Amount; audioMinutes?: Amount; maxSampleRateHz?: Amount; maxBitDepth?: Amount };
+    limits: { audios: Amount; fileSizeMB: Amount; entangledWorlds: Amount; orbiters: Amount; audioMinutes?: Amount; maxSampleRateHz?: Amount; maxBitDepth?: Amount };
     monthlyAiCredits: Amount;
     orbiterStudio: boolean;
     orchideaIn: string[];

@@ -25,7 +25,7 @@ Explore the main sections through quick visual cards using our own symbols.
   <NavigationCard
     icon={
       <img
-        src="https://herbarium.plantasia.space/assets/symbols/current/track.svg"
+        src="https://herbarium.plantasia.space/assets/symbols/current/audio.svg"
         alt="Audios"
         width="32"
         height="32"

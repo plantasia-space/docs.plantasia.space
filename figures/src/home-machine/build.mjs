@@ -9,7 +9,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createRequire } from "node:module";
-import { k, G, stage, beamSvg, explorerSvg, polar, trackAt, UP, TAU, CSS as STAGE_CSS } from "plantasia.space-design/anatomy/build";
+import { k, G, stage, beamSvg, explorerSvg, polar, pathAt, UP, TAU, CSS as STAGE_CSS } from "plantasia.space-design/anatomy/build";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 // Writes into static/figures/home, per arrangement: a picture for each theme (<name>-dark.svg, <name>-light.svg),
@@ -37,7 +37,7 @@ const LABEL = "The Plantasia Space machine";
 const BALL_BIAS = 6;
 const flat = (points) => points.flatMap((p) => p.map((n) => Number(n.toFixed(1))));
 
-// a ball's trigger over the track: a post, an arm, and a flag the ball flicks; a wire runs from its foot to what it sets off
+// a ball's trigger over the path: a post, an arm, and a flag the ball flicks; a wire runs from its foot to what it sets off
 function trigger(T, deg, r, z, name, to) {
   const [px, py] = polar(r + 9, deg), [hx, hy] = polar(r, deg);
   T.put([px, py, 0], T.S(k.cylinder(px, py, 2.2, 0, 1.2, T.P, 14), { tone: "lo" }) + T.S(k.cylinder(px, py, 0.8, 1.2, z + 12, T.P, 8), { tone: "mid", crease: "none" }), 0.1);
@@ -64,12 +64,12 @@ function orrery() {
   // the Orbiter, flying round the World
   const ORBIT = { r: 52, z: 80, period: 11 };
   const orbitPts = T.orbit(W, ORBIT.r, ORBIT.z).slice(0, -1);
-  const tracks = { orbit: { pts: flat(orbitPts), period: ORBIT.period, closed: true } };
+  const paths = { orbit: { pts: flat(orbitPts), period: ORBIT.period, closed: true } };
   const links = [{ part: "beam", mover: "saucer", off: [0, 0, -1], ball: W, r: WR }];
-  const saucerRest = trackAt(tracks.orbit, REST);
+  const saucerRest = pathAt(paths.orbit, REST);
   T.saucer(saucerRest, "saucer", beamSvg(T, links[0], saucerRest), { toward: W });
 
-  // the ring track the Audios run on
+  // the ring path the Audios run on
   const TR = 76, TZ = 14, LAP = 16, BALLS = 4;
   const ring = G.arcPoints(UP([0, 0, TZ]), 0, TR, 0, TAU, 96).slice(0, -1);
   for (const f of [0.959, 1.041]) T.wire(ring.map(([x, y, z]) => [x * f, y * f, z]), { closed: true, max: 16, bias: -6 });
@@ -77,12 +77,12 @@ function orrery() {
   for (let i = 0; i < 10; i++) T.post(...polar(TR, i * 36 + 2), 0, TZ - 0.6, 0.9, "lo");
   // a lap starts at 180° and runs with the angle falling: past the Collection, the xPlorer, the bars, the sprout, the orchid
   const lap = Array.from({ length: 120 }, (_, i) => polar(TR, 180 - i * 3, TZ + 3.9));
-  tracks.ring = { pts: flat(lap), period: LAP, closed: true };
-  const movers = [{ name: "saucer", track: "orbit", offset: 0, rest: saucerRest, bias: 6 }];
+  paths.ring = { pts: flat(lap), period: LAP, closed: true };
+  const movers = [{ name: "saucer", path: "orbit", offset: 0, rest: saucerRest, bias: 6 }];
   for (let i = 0; i < BALLS; i++) {
-    const offset = (i * LAP) / BALLS, rest = trackAt(tracks.ring, REST + offset);
+    const offset = (i * LAP) / BALLS, rest = pathAt(paths.ring, REST + offset);
     T.ball(rest, "ball" + i, BALL_BIAS);
-    movers.push({ name: "ball" + i, track: "ring", offset, rest, bias: BALL_BIAS });
+    movers.push({ name: "ball" + i, path: "ring", offset, rest, bias: BALL_BIAS });
   }
 
   // round the edge, in the order a ball meets them
@@ -114,11 +114,11 @@ function orrery() {
     { at: when(AT.bars), part: "flagB", dur: 0.9, voice: "tick" }, ...tops.map((_, i) => ({ at: when(AT.bars) + 0.12 + i * 0.16, part: "bar" + i, dur: 0.6, voice: "bar", step: i })), { at: when(AT.bars) + 0.2, part: "beam", dur: 1.6 },
     { at: when(AT.sprout), part: "flagC", dur: 0.9, voice: "tick" }, { at: when(AT.sprout) + 0.12, part: "sprout", dur: 1.3, voice: "grow" },
     { at: when(AT.orchid), part: "flagD", dur: 0.9, voice: "tick" }, { at: when(AT.orchid) + 0.12, part: "bloom", dur: 1.3, voice: "bloom" },
-  ].map((e) => ({ track: "ring", ...e }));
+  ].map((e) => ({ path: "ring", ...e }));
   const spin = [{ part: "gearA", period: ORBIT.period / 14 }, { part: "gearB", period: ORBIT.period / 14 }];
 
   const label = LABEL;
-  return { name: "orrery", width: WIDTH, height: HEIGHT, T, label, data: { camera: T.camera(), rest: REST, tracks, movers, links, events, spin, turns: T.turns, parts: T.parts } };
+  return { name: "orrery", width: WIDTH, height: HEIGHT, T, label, data: { camera: T.camera(), rest: REST, paths, movers, links, events, spin, turns: T.turns, parts: T.parts } };
 }
 
 // ---------- the tower: the same chain, top to bottom, for a narrow column ----------
@@ -164,10 +164,10 @@ function tower() {
   T.world(W, WR);
   const ORBIT = { r: 34, z: 56, period: 9 };
   const orbitPts = T.orbit(W, ORBIT.r, ORBIT.z).slice(0, -1);
-  const tracks = { orbit: { pts: flat(orbitPts), period: ORBIT.period, closed: true } };
+  const paths = { orbit: { pts: flat(orbitPts), period: ORBIT.period, closed: true } };
   const links = [{ part: "beam", mover: "saucer", off: [0, 0, -1], ball: W, r: WR }];
   const REST = 2.9;
-  const saucerRest = trackAt(tracks.orbit, REST);
+  const saucerRest = pathAt(paths.orbit, REST);
   T.saucer(saucerRest, "saucer", beamSvg(T, links[0], saucerRest), { toward: W });
   T.orchid(58, -56, 0, { size: 1 });
 
@@ -198,12 +198,12 @@ function tower() {
   legs.push({ t0: t, t1: LAP, at: () => [soil[0], soil[1], soil[2] + 1] });
   const where = (s) => { const leg = legs.find((l) => s < l.t1) ?? legs[legs.length - 1]; return leg.at(Math.min(1, Math.max(0, (s - leg.t0) / (leg.t1 - leg.t0 || 1)))); };
   const N = Math.round(LAP * 30);
-  tracks.run = { pts: flat(Array.from({ length: N + 1 }, (_, i) => where((i / N) * LAP))), period: LAP, closed: false, fade: [0.45, planted, planted + 0.25] };
-  const movers = [{ name: "saucer", track: "orbit", offset: 0, rest: saucerRest, bias: 6 }];
+  paths.run = { pts: flat(Array.from({ length: N + 1 }, (_, i) => where((i / N) * LAP))), period: LAP, closed: false, fade: [0.45, planted, planted + 0.25] };
+  const movers = [{ name: "saucer", path: "orbit", offset: 0, rest: saucerRest, bias: 6 }];
   for (let i = 0; i < BALLS; i++) {
-    const offset = (i * LAP) / BALLS, rest = trackAt(tracks.run, REST + offset);
+    const offset = (i * LAP) / BALLS, rest = pathAt(paths.run, REST + offset);
     T.ball(rest, "ball" + i, BALL_BIAS);
-    movers.push({ name: "ball" + i, track: "run", offset, rest, bias: BALL_BIAS });
+    movers.push({ name: "ball" + i, path: "run", offset, rest, bias: BALL_BIAS });
   }
   T.part("beam", "glow", { base: 0.45 });
   const events = [
@@ -211,11 +211,11 @@ function tower() {
     ...hits.map((at, i) => ({ at, part: "bar" + i, dur: 0.6, voice: "bar", step: i })), { at: hits[0], part: "beam", dur: 2 },
     { at: onLane + 0.25, part: "lever", dur: 1, voice: "lever" },
     { at: planted, part: "sprout", dur: 1.4, voice: "grow" }, { at: planted + 0.5, part: "bloom", dur: 1.4, voice: "bloom" },
-  ].map((e) => ({ track: "run", ...e }));
+  ].map((e) => ({ path: "run", ...e }));
   const spin = [{ part: "gearA", period: ORBIT.period / 9 }, { part: "gearB", period: ORBIT.period / 9 }];
 
   const label = LABEL;
-  return { name: "tower", width: WIDTH, height: HEIGHT, T, label, data: { camera: T.camera(), rest: REST, tracks, movers, links, events, spin, turns: T.turns, parts: T.parts } };
+  return { name: "tower", width: WIDTH, height: HEIGHT, T, label, data: { camera: T.camera(), rest: REST, paths, movers, links, events, spin, turns: T.turns, parts: T.parts } };
 }
 
 mkdirSync(OUT, { recursive: true });

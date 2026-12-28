@@ -89,7 +89,7 @@ export default function HomeFigure() {
         svg.setAttribute('data-theme', themeRef.current);
         // The drawing's own name is short and English: the page's words replace it.
         svg.setAttribute('aria-label', label);
-        soundRef.current = machineSound(scene.tracks.orbit.period);
+        soundRef.current = machineSound(scene.paths.orbit.period);
         figureRef.current = mount(stage, scene, { event: soundRef.current.play });
         if (chosen.current.paused) figureRef.current.pause(true);
         if (chosen.current.sound) soundRef.current.turn(true);
