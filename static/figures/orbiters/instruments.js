@@ -614,6 +614,7 @@ var ISO_CSS = `
 .ob-deck{fill:var(--ob-deck);stroke:var(--anatomy-hi);stroke-width:1.1}
 .ob-run{stroke:var(--ob-run)!important;stroke-width:1.3}
 .ob-light{fill:var(--ob-light);stroke:var(--ob-ring);stroke-width:.8}
+.ob-light.ob-off{fill:var(--anatomy-shade-1)}
 .ob-glow{fill:color-mix(in oklab,var(--ob-lf) 5%,transparent)}
 .ob-glass{fill:var(--ob-pane);stroke:var(--ob-glass);stroke-opacity:.8;stroke-width:.8}
 .ob-shine,.xp-shine{fill:none;stroke:var(--ob-shine,#fff);stroke-linecap:round;opacity:.85}
@@ -632,6 +633,8 @@ var ISO_CSS = `
 .xp-lip,.xp-glass{fill:none;stroke:var(--anatomy-mid);stroke-width:var(--anatomy-weight)}
 .xp-orbit{fill:none;stroke:#d9f4ff;stroke-width:var(--anatomy-weight);opacity:.7}
 .xp-glow{opacity:.28}
+.xp-off{fill:#171c21;stroke:#39434c;stroke-width:.5}
+[data-theme="light"] .xp-off{fill:#39434c;stroke:#64717c}
 .xp-rim{fill:none;stroke:var(--anatomy-mid);stroke-width:calc(var(--anatomy-weight) * 2);stroke-linejoin:round}
 .xp-skin{stroke-width:.35;stroke-linejoin:round}
 .xp-skin[data-tone="0"]{fill:var(--anatomy-shade-0);stroke:var(--anatomy-shade-0)}
