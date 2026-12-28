@@ -118,6 +118,11 @@ The sound of a place as people hear and understand it. It can be a real place or
 ### Star {#star}
 The Orbiter body on the main bus: after the **Main mix** blends the World and the Moon's return, the Star's effects play over everything. [Three places for an effect](/docs/orbiters/audio-effects)
 
+## T
+
+### Tuning {#tuning}
+What decides how high each key of a notes Orbiter sounds. [Tunings](/docs/orbiters/tunings)
+
 ## V
 
 ### Version {#version}

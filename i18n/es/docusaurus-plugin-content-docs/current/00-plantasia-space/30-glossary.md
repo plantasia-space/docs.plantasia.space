@@ -10,6 +10,9 @@ Las palabras que usamos en Plantasia Space, de la A a la Z.
 
 ## A
 
+### Afinación {#tuning}
+Lo que decide cómo de aguda suena cada tecla de un Orbiter de notas. [Afinaciones](/docs/orbiters/tunings)
+
 ### Archivo {#file}
 El archivo de sonido del borrador de un audio o de una de sus versiones: el que subiste, y el WAV y el MP3 que se hacen a partir de él para reproducirlo. [Publicar un audio](/docs/audios/release)
 
