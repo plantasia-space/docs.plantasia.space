@@ -45,7 +45,7 @@ const D = (points, style) => k.dotsSvg(points, style);
 const byDepth = (points) => [...points].sort((a, b) => k.depthOf([a[0], a[1], 0], P) - k.depthOf([b[0], b[1], 0], P));
 
 function deck() {
-  const out = [`<path class="iso-halo" d="${k.haloOf(PLATE, -PLATE_H - FOOT_H, PLATE_H, P)}"/>`];
+  const out = [k.haloSvg(k.haloOf(PLATE, -PLATE_H - FOOT_H, PLATE_H, P))];
   for (const [x, y] of byDepth(k.corners(PLATE, 24))) {
     out.push(S(k.cylinder(x, y, 8, -PLATE_H - FOOT_H, 1.6, P, 28), { tone: "lo" }));
     out.push(S(k.cylinder(x, y, 6, -PLATE_H - FOOT_H + 1.6, FOOT_H - 1.6, P, 28), { tone: "mid" }));
@@ -110,7 +110,7 @@ function consoleBox() {
 }
 
 function carriage() {
-  const out = [`<path class="iso-halo" d="${k.haloOf(k.insetPlan(CARR, 3), 3, 0.1, P)}" style="filter:blur(4px)"/>`];
+  const out = [k.haloSvg(k.haloOf(k.insetPlan(CARR, 3), 3, 0.1, P))];
   // bushing blocks riding the rails
   for (const [x, y] of byDepth(RAILS.flatMap((x) => [[x, -20], [x, 20]]))) out.push(S(k.slabOf({ x: x - 5, y: y - 5, w: 10, d: 10, r: 1.2 }, 1.2, 3.4, P, 3, 0.3), { tone: "mid" }));
   out.push(S(k.slabOf(CARR, 4, 5, P, 5, 0.6), { tone: "mid" }));

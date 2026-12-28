@@ -53,7 +53,7 @@ const D = (points, style) => k.dotsSvg(points, style);
 const byDepth = (points) => [...points].sort((a, b) => k.depthOf([a[0], a[1], 0], P) - k.depthOf([b[0], b[1], 0], P));
 
 function deck() {
-  const out = [`<path class="iso-halo" d="${k.haloOf(PLATE, -PLATE_H - FOOT_H, PLATE_H, P)}"/>`];
+  const out = [k.haloSvg(k.haloOf(PLATE, -PLATE_H - FOOT_H, PLATE_H, P))];
   for (const [x, y] of byDepth(k.corners(PLATE, 24))) {
     out.push(S(k.cylinder(x, y, 8, -PLATE_H - FOOT_H, 1.6, P, 28), { tone: "lo" }));
     out.push(S(k.cylinder(x, y, 6, -PLATE_H - FOOT_H + 1.6, FOOT_H - 1.6, P, 28), { tone: "mid" }));
@@ -85,7 +85,7 @@ function bridge() {
 }
 
 function stand() {
-  const out = [`<path class="iso-halo" d="${k.cylinder(STAND[0], STAND[1], 13, 0, 0.1, P, 28).fill}" style="filter:blur(4px)"/>`];
+  const out = [k.haloSvg(k.cylinder(STAND[0], STAND[1], 13, 0, 0.1, P, 28).fill)];
   out.push(S(k.cylinder(STAND[0], STAND[1], 14, 0, 2, P, 40, 0.5), { tone: "mid" }));
   out.push(D([0, 1, 2, 3, 4, 5].map((i) => at([STAND[0] + 11 * Math.cos((i * Math.PI) / 3), STAND[1] + 11 * Math.sin((i * Math.PI) / 3), 2])), { size: 0.42 }));
   out.push(S(k.cylinder(STAND[0], STAND[1], 7.5, 2, 6, P, 30, 0.4), { tone: "mid" }));
