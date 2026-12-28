@@ -9,7 +9,7 @@ description: Draw a live isometric figure for a docs.plantasia.space page - one 
 (`skills-in-use/ps-anatomy`): read it first. The kit is the design library's
 (`plantasia.space-design/anatomy/build`), and the checks are `npx ps-anatomy …`. This file keeps only
 what is particular to the docs. The kit started from Anatomy (MIT, `LICENSE-anatomy` here, because
-every built figure below carries the kit's code inline).
+the figures below draw with the kit, and most built ones carry its code inline).
 
 ## Docs only
 
@@ -22,7 +22,7 @@ every built figure below carries the kit's code inline).
   the shared `ps-anatomy` skill): a figure never sets its own. After a kit change, rebuild every figure here.
 - **A figure is one module**: `figures/src/<name>/build.mjs` writes `static/figures/<area>/<name>.js`,
   exporting `svg` (the stage) and `mount(root, say)` (returns a cleanup), with the kit inlined
-  (`kitSource()`). Built files are committed: the site build does not run the kit.
+  (`kitSource()`) when the page redraws parts as they move (the saucer only moves its lights, so it needs none). Built files are committed: the site build does not run the kit.
 - **In a page**: `<IsoFigure name="orbiters/lens" label="what the drawing shows">caption</IsoFigure>`
   (`src/components/docs/IsoFigure.jsx`, on the lib's `useAnatomyModule`, available on every page).
   It follows the site's theme. What the figure says as it moves (`say`) is written under it.

@@ -3,8 +3,8 @@
 // browsers ask; `play` takes the figure's events as the design library's runtime reports them.
 export function machineSound(lap) {
   let audio = null, out = null, master = null, sounding = false;
-  // The music is not written down. One key (D major), four chords that move on in time with the
-  // Orbiter's laps, and every voice draws its notes from the chord of the moment, with some chance in it.
+  // The music is not written down. One key (D major), four chords, each lasting as long as one
+  // of the Orbiter's laps (counted from when the sound first starts), and every voice draws its notes from the chord of the moment, with some chance in it.
   // Each chord is its notes as semitones above D3, low to high.
   const CHORDS = [[0, 4, 7, 12, 14, 16, 19, 24], [0, 6, 7, 9, 12, 18, 19, 21], [2, 5, 9, 12, 14, 17, 21, 24], [2, 7, 11, 14, 16, 19, 23, 26]];
   let phrase = { from: 0, by: 1 };
