@@ -62,12 +62,12 @@ export default function DocsAssistant({ base }: { base: string }) {
       studio: {
         route: transport,
         // Root's edit address: it checks the Orbiter, then hands the token on to the Studio.
-        // Root's pages: an Orbiter's release page (no id: "new"), a World's Studio new-clip page.
+        // Root's pages: an Orbiter's or an audio's edit address (no id: "new"), a World's Studio new-clip page.
         studioHref: (entity, token) => {
           const query = token ? `?handoff=${encodeURIComponent(token)}` : '';
           const path = entity.type === 'world' && entity.id
             ? `/${current.current.locale}/entangled-world/${encodeURIComponent(entity.id)}/studio/new${query}`
-            : `/${current.current.locale}/release/${entity.type}/${entity.id ? encodeURIComponent(entity.id) : 'new'}${query}`;
+            : `/${current.current.locale}/create/${entity.type}/${entity.id ? encodeURIComponent(entity.id) : 'new'}${query}`;
           return new URL(path, base).href;
         },
         go: (href) => window.location.assign(href),
