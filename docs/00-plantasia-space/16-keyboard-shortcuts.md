@@ -7,7 +7,7 @@ sidebar_custom_props:
 ---
 
 A few keys work on every page: **⌘K** opens the command menu, **⇧⌘,** opens Settings and **/** opens
-Search. Two-key sequences go places: **G H** goes Home, **N O** starts a new Orbiter. On Windows, **Ctrl** takes the place of **⌘**. **Settings → Shortcuts** lists
+Search. Two-key sequences go places: **G H** goes Home, **C O** starts a new Orbiter. On Windows, **Ctrl** takes the place of **⌘**. **Settings → Shortcuts** lists
 every key.
 
 ## Change a shortcut {#change}

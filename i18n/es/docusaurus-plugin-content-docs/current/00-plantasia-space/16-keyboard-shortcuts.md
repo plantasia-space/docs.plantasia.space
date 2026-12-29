@@ -7,7 +7,7 @@ sidebar_custom_props:
 ---
 
 Algunas teclas funcionan en todas las páginas: **⌘K** abre el menú de comandos, **⇧⌘,** abre Configuración
-y **/** abre Buscar. Las secuencias de dos teclas te llevan a sitios: **G H** va a Inicio, **N O**
+y **/** abre Buscar. Las secuencias de dos teclas te llevan a sitios: **G H** va a Inicio, **C O**
 empieza un Orbitador nuevo. En Windows, **Ctrl** ocupa el lugar de **⌘**. **Configuración → Atajos**
 muestra todas las teclas.
 
