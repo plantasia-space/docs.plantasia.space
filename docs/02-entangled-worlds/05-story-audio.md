@@ -14,13 +14,13 @@ A chapter can be picked once its voice matches its text and its recording is rea
 The world needs to be released first, and you need to be its owner or an editor.
 
 <ModulePicture
-  src="https://herbarium.plantasia.space/docs/en/media/worlds/story-audio/world-menu.jpg"
-  alt="The world page of Amagante de Gran Canaria with its Release menu open: New Audio, New Clip and The story as audio. Listen to the story, 5:41, is under the world."
+  src="/img/worlds/create-menu.png"
+  alt="The world page of Amagante de Gran Canaria with its Create menu open: Audio Studio, Clip Studio and The story as audio. Listen to the story, 5:41, is above the world."
   width={480}
-  dots={[[1, 27.2, 20.2]]}
+  dots={[[1, 32, 22.4]]}
 />
 
-1. Open the world's **Release** menu and choose **The story as audio**. It shows once a chapter has a voice.
+1. Open the world's **Create** menu and choose **The story as audio**. It shows once a chapter has a voice.
 2. Tick the chapters and drag them into order.
 
 <ModulePicture

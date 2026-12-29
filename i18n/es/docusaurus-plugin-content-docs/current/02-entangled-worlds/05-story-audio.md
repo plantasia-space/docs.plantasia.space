@@ -14,13 +14,13 @@ Un capítulo se puede elegir cuando su voz coincide con su texto y su grabación
 El mundo tiene que estar publicado, y necesitas ser titular del mundo o tener el rol Editar.
 
 <ModulePicture
-  src="https://herbarium.plantasia.space/docs/en/media/worlds/story-audio/world-menu.jpg"
-  alt="La página del mundo Amagante de Gran Canaria con su menú Publicar abierto: New Audio, New Clip y The story as audio. Debajo del mundo, Listen to the story, 5:41."
+  src="/img/worlds/create-menu.es.png"
+  alt="La página del mundo Amagante de Gran Canaria con su menú Crear abierto: Audio Studio, Clip Studio y La historia como audio. Encima del mundo, Escuchar la historia, 5:41."
   width={480}
-  dots={[[1, 27.2, 20.2]]}
+  dots={[[1, 32, 22.4]]}
 />
 
-1. Abre el menú **Publicar** del mundo y elige **La historia como audio**. Aparece cuando un capítulo tiene voz.
+1. Abre el menú **Crear** del mundo y elige **La historia como audio**. Aparece cuando un capítulo tiene voz.
 2. Marca los capítulos y arrástralos para ordenarlos.
 
 <ModulePicture

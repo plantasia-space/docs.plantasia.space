@@ -7,11 +7,11 @@ sidebar_custom_props:
 
 ## Where to start {#start}
 
-Go to **Release → New Entangled World**.
+Go to **Create → World Studio**.
 
 <ModulePicture
-  src="https://herbarium.plantasia.space/docs/en/media/plantasia-space/release/release-menu.jpg"
-  alt="The side bar with Release open: New Audio, New Entangled World, New Orbiter, New Collection and New Clip."
+  src="/img/plantasia-space/create-menu.png"
+  alt="The side bar with Create open: Audio Studio, World Studio, Orbiter Studio, Collection and Clip Studio."
   width={360}
 />
 

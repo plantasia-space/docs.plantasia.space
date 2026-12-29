@@ -12,7 +12,7 @@ In five minutes you will build a small Audio Orbiter: a player for an audio you 
 
 <StepFlow
   groups={[
-    { label: 'Release menu', steps: [{ n: 1, label: 'New Orbiter', href: '#start' }] },
+    { label: 'Create menu', steps: [{ n: 1, label: 'Orbiter Studio', href: '#start' }] },
     { label: 'Audio step', steps: [
       { n: 2, label: 'Choose what it plays', href: '#instrument' },
       { n: 3, label: 'Add an effect', href: '#effect' },
@@ -28,11 +28,15 @@ In five minutes you will build a small Audio Orbiter: a player for an audio you 
 
 ## 1. Start a new Orbiter {#start}
 
-Open **Release → New Orbiter**. The Orbiter Studio opens on its first step, **Audio**: the Orbiter on its stage at the top, and the rack you build it in below. The other two steps, **Visuals** and **Release**, come later.
+Open **Create → Orbiter Studio**. It opens on its first step, **Audio**: the Orbiter on its stage at the top, and the rack you build it in below. The other two steps, **Visuals** and **Release**, come later.
 
 A new Orbiter starts as the **World** alone: everything in this quickstart happens in World I. The **Moon** (return tracks) and the **Star** (the main bus) are there only once you add them, with **Add Moon** or **Add Star**. If you know a DAW, [Orbiters for DAW users](/docs/orbiters/for-daw-users) translates each body.
 
-![The Release menu with New Orbiter.](/img/orbiters/release/new.png)
+<ModulePicture
+  src="/img/plantasia-space/create-menu.png"
+  alt="The side bar with Create open: Audio Studio, World Studio, Orbiter Studio, Collection and Clip Studio."
+  width={360}
+/>
 
 ## 2. Choose what it plays {#instrument}
 

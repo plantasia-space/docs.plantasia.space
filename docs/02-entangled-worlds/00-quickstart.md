@@ -12,7 +12,7 @@ In ten minutes you make a small Entangled World: a real exoplanet, a name, a sto
 <StepFlow
   stacked
   groups={[
-    { label: 'Release menu', steps: [{ n: 1, label: 'New Entangled World', href: '#start' }] },
+    { label: 'Create menu', steps: [{ n: 1, label: 'World Studio', href: '#start' }] },
     { label: 'Origin', steps: [
       { n: 2, label: 'Pick a planet', href: '#exoplanet' },
       { n: 3, label: 'Name it', href: '#name' },
@@ -28,11 +28,11 @@ In ten minutes you make a small Entangled World: a real exoplanet, a name, a sto
 
 ## 1. Start a new world {#start}
 
-Open **Release → New Entangled World**. The world opens in **World Studio**, on its first step, **Origin**. The four steps are at the top of the page; your work is saved as a draft as you go.
+Open **Create → World Studio**. The world opens on its first step, **Origin**. The four steps are at the top of the page; your work is saved as a draft as you go.
 
 <ModulePicture
-  src="https://herbarium.plantasia.space/docs/en/media/plantasia-space/release/release-menu.jpg"
-  alt="The side bar with Release open: New Audio, New Entangled World, New Orbiter, New Collection and New Clip."
+  src="/img/plantasia-space/create-menu.png"
+  alt="The side bar with Create open: Audio Studio, World Studio, Orbiter Studio, Collection and Clip Studio."
   width={360}
 />
 

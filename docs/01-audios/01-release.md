@@ -9,11 +9,11 @@ import { UploadQuality } from '@site/src/components/docs/PlanFacts';
 
 ## Where to start
 
-In the side bar or bottom bar, go to **Release → New Audio**.
+In the side bar or bottom bar, go to **Create → Audio Studio**.
 
 <ModulePicture
-  src="https://herbarium.plantasia.space/docs/en/media/plantasia-space/release/release-menu.jpg"
-  alt="The side bar with Release open: New Audio, New Entangled World, New Orbiter, New Collection and New Clip."
+  src="/img/plantasia-space/create-menu.png"
+  alt="The side bar with Create open: Audio Studio, World Studio, Orbiter Studio, Collection and Clip Studio."
   width={360}
 />
 

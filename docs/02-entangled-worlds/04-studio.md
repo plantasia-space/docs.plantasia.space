@@ -29,7 +29,7 @@ Released Clips show on the world's page, in the **Clips** tab of the home feed, 
 
 ## 1. Choose the world {#start}
 
-Go to **Release → New Clip**, or open the **Release** menu on a world's page. In **Create clip**, choose the Entangled World and its **Section** (the chapter the Clip is about), then select **Open clip studio**.
+Go to **Create → Clip Studio**, or open the **Create** menu on a world's page. In **Create clip**, choose the Entangled World and its **Section** (the chapter the Clip is about), then select **Open clip studio**.
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/worlds/studio/create-clip.jpg"

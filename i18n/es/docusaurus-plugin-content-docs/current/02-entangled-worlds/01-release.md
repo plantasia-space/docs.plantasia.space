@@ -9,11 +9,11 @@ Las imágenes muestran la app en inglés; el texto nombra los botones como se ve
 
 ## Dónde empezar {#start}
 
-Ve a **Publicar → Nuevo Mundo Entrelazado**.
+Ve a **Crear → World Studio**.
 
 <ModulePicture
-  src="https://herbarium.plantasia.space/docs/en/media/plantasia-space/release/release-menu.jpg"
-  alt="La barra lateral con Publicar abierto: Nuevo Audio, Nuevo Mundo Entrelazado, Nuevo Orbitador, Nueva Colección y Nuevo Clip."
+  src="/img/plantasia-space/create-menu.es.png"
+  alt="La barra lateral con Crear abierto: Audio Studio, World Studio, Orbiter Studio, Colección y Clip Studio."
   width={360}
 />
 

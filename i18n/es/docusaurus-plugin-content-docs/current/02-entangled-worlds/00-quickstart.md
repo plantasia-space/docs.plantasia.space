@@ -14,7 +14,7 @@ Las imágenes muestran la app en inglés; el texto nombra los botones como se ve
 <StepFlow
   stacked
   groups={[
-    { label: 'Menú Publicar', steps: [{ n: 1, label: 'Nuevo Mundo Entrelazado', href: '#start' }] },
+    { label: 'Menú Crear', steps: [{ n: 1, label: 'World Studio', href: '#start' }] },
     { label: 'Origen', steps: [
       { n: 2, label: 'Elige un planeta', href: '#exoplanet' },
       { n: 3, label: 'Ponle nombre', href: '#name' },
@@ -30,11 +30,11 @@ Las imágenes muestran la app en inglés; el texto nombra los botones como se ve
 
 ## 1. Empieza un mundo nuevo {#start}
 
-Abre **Publicar → Nuevo Mundo Entrelazado**. El mundo se abre en **World Studio**, en su primer paso, **Origen**. Los cuatro pasos están arriba en la página; tu trabajo se guarda como borrador mientras avanzas.
+Abre **Crear → World Studio**. El mundo se abre en su primer paso, **Origen**. Los cuatro pasos están arriba en la página; tu trabajo se guarda como borrador mientras avanzas.
 
 <ModulePicture
-  src="https://herbarium.plantasia.space/docs/en/media/plantasia-space/release/release-menu.jpg"
-  alt="La barra lateral con Publicar abierto: Nuevo Audio, Nuevo Mundo Entrelazado, Nuevo Orbitador, Nueva Colección y Nuevo Clip."
+  src="/img/plantasia-space/create-menu.es.png"
+  alt="La barra lateral con Crear abierto: Audio Studio, World Studio, Orbiter Studio, Colección y Clip Studio."
   width={360}
 />
 
