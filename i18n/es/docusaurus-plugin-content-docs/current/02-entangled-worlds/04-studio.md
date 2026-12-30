@@ -5,9 +5,9 @@ sidebar_custom_props:
   icon: Clapperboard
 ---
 
-Un **Clip** es un video corto hecho a partir de un Mundo Entrelazado: el mundo en pantalla, con música, con la voz del mundo leyendo un capítulo, o con las dos, y textos, imágenes y movimientos de cámara en una línea de tiempo. Lo haces en **Clip Studio**.
+Un **Clip** es un video corto hecho a partir de un Mundo Entrelazado: el mundo en pantalla, con música, con las voces de sus capítulos, o con las dos, y textos, imágenes y movimientos de cámara en una línea de tiempo. Lo haces en **Clip Studio**.
 
-Los Clips publicados aparecen en la página del mundo, en la pestaña **Clips** del feed de inicio y en la búsqueda, con el filtro **Clips**. Los tuyos están en **Mis Clips**.
+Los Clips publicados aparecen en la página del mundo y de cada capítulo que usan, en la pestaña **Clips** del feed de inicio y en la búsqueda, con el filtro **Clips**. Los tuyos están en **Mis Clips**.
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/worlds/studio/clips-feed.jpg"
@@ -19,62 +19,43 @@ Las imágenes muestran la app en inglés; el texto nombra los botones como se ve
 
 <StepFlow
   groups={[
-    { label: 'Crear clip', steps: [{ n: 1, label: 'Elige el mundo', href: '#start' }] },
+    { label: 'Crear', steps: [{ n: 1, label: 'Clip Studio', href: '#start' }] },
     { label: 'Clip Studio', steps: [
-      { n: 2, label: 'Audio', href: '#audio' },
-      { n: 3, label: 'Visuales', href: '#animations' },
-      { n: 4, label: 'Exportar', href: '#export' },
-      { n: 5, label: 'Publicar', href: '#release' },
+      { n: 2, label: 'Crear', href: '#create' },
+      { n: 3, label: 'Publicar', href: '#release' },
     ] },
   ]}
 />
 
-## 1. Elige el mundo {#start}
+## 1. Empieza un Clip {#start}
 
-Ve a **Crear → Clip Studio**, o abre el menú **Crear** en la página de un mundo. En **Create clip** (el diálogo todavía está en inglés), elige el Mundo Entrelazado y su **Section** (el capítulo del que trata el Clip), y selecciona **Open clip studio**.
+- En la página de un mundo, abre el menú **Crear** y elige **Clip Studio**: se abre un Clip nuevo de ese mundo.
+- Desde cualquier otro sitio, ve a **Crear → Clip Studio** y elige el Mundo Entrelazado.
 
-<ModulePicture
-  src="https://herbarium.plantasia.space/docs/en/media/worlds/studio/create-clip.jpg"
-  alt="El diálogo Create clip con Flatfish seleccionado entre los mundos disponibles, y Open clip studio."
-  width={480}
-  dots={[[1, 76.9, 96.3]]}
-/>
+Tu plan marca cuántos Clips puedes tener en cada mundo. Mira [Planes y créditos](/docs/plantasia-space/plans-and-credits).
 
-Según tu plan, puedes hacer un número limitado de Clips por mundo. Mira [Planes y créditos](/docs/plantasia-space/plans-and-credits).
+## 2. Crear {#create}
 
-## 2. Audio {#audio}
+Aquí se hace el Clip: un lienzo en vivo de tu mundo, con una línea de tiempo debajo, **Mundo y capítulos** a la izquierda y el inspector a la derecha. Los dos paneles se abren y se cierran. En un teléfono se abren como hojas, una a la vez.
 
-<ModulePicture
-  src="https://herbarium.plantasia.space/docs/en/media/worlds/studio/select-audio.jpg"
-  alt="El paso Audio: el buscador con Exraña Señal Luminosa elegido."
-  width={480}
-  dots={[[2, 49.6, 25.6]]}
-/>
+### Mundo y capítulos {#world-and-chapters}
 
-Busca el Audio que suena de fondo en el Clip, o elige uno sugerido. Cuando la sección del Clip tiene voz, la tarjeta **Voz en off** deja que la voz lo lea en el Clip: actívala o desactívala. Un Clip puede tener música, la voz o las dos. Un Clip solo con voz empieza con la duración de la voz.
+Un Clip nuevo se abre con este panel abierto y la línea de tiempo vacía. Desde aquí añades:
 
-Al elegir un Audio pasas al siguiente paso. Qué parte del Audio suena se elige en la línea de tiempo.
+- **Música**: busca el Audio que suena de fondo en el Clip, o elige uno sugerido
+- **Capítulos**: elige uno de los capítulos del mundo y añade su **Voz en off**, sus **Subtítulos**, sus **Imágenes** o su **QR al final** uno por uno. **Añadir el capítulo entero** los añade todos a la vez
 
-## 3. Visuales {#animations}
+Añade tantos capítulos como quepan en el Clip, uno tras otro, o ninguno. Para publicarse, un Clip necesita música o la voz de un capítulo.
 
-<ModulePicture
-  src="https://herbarium.plantasia.space/docs/en/media/worlds/studio/set-animations.jpg"
-  alt="El paso Visuales: el mundo en el lienzo, la barra de elementos y la línea de tiempo con la pista de música, y los ajustes de la escena en el inspector."
-  dots={[['A', 43.9, 58], ['B', 39.8, 28.5], ['C', 44.2, 80], ['D', 84.5, 27.2]]}
-/>
-
-Aquí se hace el Clip: un lienzo en vivo de tu mundo, con una línea de tiempo debajo.
-
-- **A. Elementos**: la barra sobre la línea de tiempo añade un **Texto**, una **Imagen**, un **Video**, un movimiento de cámara del **Mundo** o una **Forma**
-- **B. El lienzo** muestra el Clip mientras suena
-- **C. La línea de tiempo** coloca cada elemento en el tiempo
-- **D. El inspector** ajusta el elemento seleccionado (**Elemento**) o todo el Clip (**Escena**)
+**Cambiar el mundo…** lleva el Clip a otro de tus mundos. Si el Clip ya muestra capítulos de este mundo, Clip Studio pregunta primero y luego los quita; tu música y tus propios elementos se quedan, y puedes deshacerlo. Un Clip publicado conserva su mundo.
 
 ### La línea de tiempo
 
+La barra sobre la línea de tiempo añade un **Texto**, una **Imagen**, un **Video**, un movimiento de cámara del **Mundo** o una **Forma**. Mueve y estira cada elemento para colocarlo en el tiempo.
+
 Las pistas **Música** y **Voz** tienen cada una su **Volumen** y su silencio. Arrastra la música para elegir qué parte del Audio suena; su fundido de entrada y de salida se ajustan en la pista de música.
 
-Los **Subtítulos** de la voz tienen su propia pista. Con **Vincular a la voz** activado, la voz y sus subtítulos se mueven como un solo bloque.
+Los **Subtítulos** de cada voz tienen su propia pista. Con **Vincular a la voz** activado, la voz y sus subtítulos se mueven como un solo bloque.
 
 ### Escena y elementos
 
@@ -88,7 +69,8 @@ Con un plan Bloom o superior, la flor de la cabecera de Clip Studio abre a [Orch
 
 - El aspecto: tema, fuente, tamaño y alineación del texto, y cada cuánto se mueve la cámara
 - Los elementos y la línea de tiempo: añadir o quitar textos, imágenes y movimientos de cámara, cambiar su tiempo y su animación
-- El sonido: activar o desactivar la voz en off y sus subtítulos, ajustar el volumen de cada pista, silenciar una pista
+- El mundo y sus capítulos: añadir la voz, los subtítulos, las imágenes o el QR de un capítulo, o el capítulo entero, y llevar el Clip a otro mundo
+- El sonido: buscar música, ajustar el volumen de cada pista, silenciar una pista
 - Imágenes: coloca imágenes que subiste a este mundo, de la biblioteca compartida o de las láminas de la biblioteca antigua, o crea una imagen cuadrada nueva con IA a partir de una indicación
 - Edición de imágenes: cambia una de esas imágenes con IA a partir de una indicación ("hazla de noche", "quita el fondo y deja solo la flor"). La edición es una imagen nueva y la original se queda. También puede recortar el motivo sobre un fondo transparente
 - Textos escritos con IA a partir de una indicación
@@ -97,14 +79,9 @@ Los textos, las imágenes y las ediciones de imágenes hechos con IA cuestan cr�
 
 Cada petición es un paso en el deshacer de Clip Studio. Para que Orchidea escriba textos y cree imágenes sin preguntar, desactiva **Preguntar antes de usar créditos** en su menú **⋯**; vuelve a preguntar en cada conversación nueva. Orchidea siempre pregunta antes de algo que afecta a otras personas.
 
-## 4. Exportar {#export}
+### Exportar un video {#export}
 
-<ModulePicture
-  src="https://herbarium.plantasia.space/docs/en/media/worlds/studio/export.jpg"
-  alt="Opciones de exportación: Landscape, Square, Vertical y Portrait, la resolución del elegido, Capture video, Release Clip without video y Back to editor."
-  width={520}
-  dots={[[4, 95, 69.4]]}
-/>
+**Exportar**, en la cabecera, graba el Clip como video. Es opcional: sin él, el Clip se publica como animación.
 
 Elige la forma del video:
 
@@ -113,17 +90,17 @@ Elige la forma del video:
 - **Vertical**: Reels / Shorts
 - **Portrait** (retrato): Feed post
 
-Selecciona **Capturar video** para grabarlo. Se abre una ventana de captura: acepta allí el aviso para compartir, y deja las dos ventanas abiertas y sin cambios hasta que termine la grabación. O elige **Publicar Clip sin video** para publicar la animación sin grabarla.
+Selecciona **Capturar video** para grabarlo. Se abre una ventana de captura: acepta allí el aviso para compartir, y deja las dos ventanas abiertas y sin cambios hasta que termine la grabación. La grabación te espera después en **Publicar**. Si vuelves para cambiar el Clip, Clip Studio pregunta antes de descartarla.
 
-La captura funciona en Chrome, Edge y Firefox de escritorio. En Safari y en un teléfono no hay paso Exportar: el Clip se publica sin video.
+La captura funciona en Chrome, Edge y Firefox de escritorio. En Safari y en un teléfono no hay **Exportar**: el Clip se publica sin video.
 
-## 5. Publicar {#release}
+## 3. Publicar {#release}
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/worlds/studio/release-bar.jpg"
   alt="La barra de abajo del paso Publicar: Back, Thumbnail y Release Clip."
   wide
-  dots={[[5, 81.9, 58]]}
+  dots={[[3, 81.9, 58]]}
 />
 
 Revisa tu Clip antes de publicarlo. La barra de abajo tiene:
