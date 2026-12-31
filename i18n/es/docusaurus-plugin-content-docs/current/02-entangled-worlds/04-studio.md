@@ -7,7 +7,7 @@ sidebar_custom_props:
 
 Un **Clip** es un video corto hecho a partir de un Mundo Entrelazado: el mundo en pantalla, con música, con las voces de sus capítulos, o con las dos, y textos, imágenes y movimientos de cámara en una línea de tiempo. Lo haces en **Clip Studio**.
 
-Los Clips publicados aparecen en la página del mundo y de cada capítulo que usan, en la pestaña **Clips** del feed de inicio y en la búsqueda, con el filtro **Clips**. Los tuyos están en **Mis Clips**.
+Los Clips publicados aparecen en la página de cada capítulo que usan (sin capítulos, en la del primero del mundo), en la pestaña **Clips** del feed de inicio y en la búsqueda, con el filtro **Clips**. Los tuyos están en **Mis Clips**.
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/worlds/studio/clips-feed.jpg"
@@ -43,11 +43,11 @@ Aquí se hace el Clip: un lienzo en vivo de tu mundo, con una línea de tiempo d
 Un Clip nuevo se abre con este panel abierto y la línea de tiempo vacía. Desde aquí añades:
 
 - **Música**: busca el Audio que suena de fondo en el Clip, o elige uno sugerido
-- **Capítulos**: elige uno de los capítulos del mundo y añade su **Voz en off**, sus **Subtítulos**, sus **Imágenes** o su **QR al final** uno por uno. **Añadir el capítulo entero** los añade todos a la vez
+- **Capítulos**: elige uno de los capítulos del mundo y añade su **Voz en off**, sus **Subtítulos**, su **QR al final** o cualquiera de sus **Imágenes** uno por uno. La voz trae sus subtítulos. **Añadir el capítulo entero** añade la voz, los subtítulos y el QR a la vez
 
 Añade tantos capítulos como quepan en el Clip, uno tras otro, o ninguno. Para publicarse, un Clip necesita música o la voz de un capítulo.
 
-**Cambiar el mundo…** lleva el Clip a otro de tus mundos. Si el Clip ya muestra capítulos de este mundo, Clip Studio pregunta primero y luego los quita; tu música y tus propios elementos se quedan, y puedes deshacerlo. Un Clip publicado conserva su mundo.
+**Cambiar el mundo…** lleva el Clip a otro de tus mundos. Solo puede hacerlo quien hizo el Clip. Si el Clip ya muestra capítulos de este mundo, Clip Studio pregunta primero y luego los quita; tu música y tus propios elementos se quedan, y puedes deshacerlo. Un Clip publicado conserva su mundo.
 
 ### La línea de tiempo
 
@@ -136,4 +136,6 @@ Desde **Mis Clips** o la página del Clip, puedes:
 - **Archivar** un Clip: se oculta de los feeds y perfiles y queda privado para ti. Los Clips archivados no se pueden editar y no cuentan para los límites de tu plan. Puedes restaurarlos en cualquier momento.
 - **Eliminar** un Clip de forma permanente: sus archivos se borran y los enlaces directos dejan de funcionar. Esto no se puede deshacer.
 
-Cada Clip da crédito al Mundo Entrelazado del que se hizo y al Audio que usa, con la licencia del Audio.
+Cada Clip toma la licencia de su Mundo Entrelazado. Si usa un Audio no comercial de otra persona, el
+Clip también es no comercial. Sus créditos te nombran a ti, al Mundo y a su autor, y al Audio y a sus
+autores, cada uno con su licencia. Mira [Licencias](/docs/plantasia-space/sharing#licences).

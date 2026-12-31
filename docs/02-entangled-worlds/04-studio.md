@@ -7,7 +7,7 @@ sidebar_custom_props:
 
 A **Clip** is a short video made from an Entangled World: the world on screen, with music, the voices of its chapters, or both, and text, pictures and camera moves on a timeline. You make it in **Clip Studio**.
 
-Released Clips show on the page of the world and of every chapter they use, in the **Clips** tab of the home feed, and in search under the **Clips** filter. Your own are under **My Clips**.
+Released Clips show on the page of every chapter they use (with no chapter, on the page of the world's first one), in the **Clips** tab of the home feed, and in search under the **Clips** filter. Your own are under **My Clips**.
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/worlds/studio/clips-feed.jpg"
@@ -41,11 +41,11 @@ This is where the Clip is made: a live canvas of your world, with a timeline und
 A new Clip opens with this panel open and nothing on the timeline yet. From here you add:
 
 - **Music**: search for the Audio that plays under the Clip, or pick a suggested one
-- **Chapters**: choose one of the world's chapters and add its **Voice-over**, its **Subtitles**, its **Pictures** or its **QR at the end** one by one. **Add the whole chapter** adds them all at once
+- **Chapters**: choose one of the world's chapters and add its **Voice-over**, its **Subtitles**, its **QR at the end** or any of its **Pictures** one by one. The voice brings its subtitles with it. **Add the whole chapter** adds the voice, the subtitles and the QR at once
 
 Add as many chapters as fit in the Clip, one after another, or none. To be released, a Clip needs music or a chapter's voice.
 
-**Change the world…** moves the Clip to another of your worlds. If the Clip already shows chapters of this world, Clip Studio asks first and then takes them out; your music and your own elements stay, and you can undo it. A released Clip keeps its world.
+**Change the world…** moves the Clip to another of your worlds. Only the Clip's maker can do it. If the Clip already shows chapters of this world, Clip Studio asks first and then takes them out; your music and your own elements stay, and you can undo it. A released Clip keeps its world.
 
 ### The timeline
 
