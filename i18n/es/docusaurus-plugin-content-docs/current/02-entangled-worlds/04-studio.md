@@ -5,9 +5,9 @@ sidebar_custom_props:
   icon: Clapperboard
 ---
 
-Un **Clip** es un video corto hecho a partir de un Mundo Entrelazado: el mundo en pantalla, con música, con las voces de sus capítulos, o con las dos, y textos, imágenes y movimientos de cámara en una línea de tiempo. Lo haces en **Clip Studio**.
+Un **Clip** es un video corto sobre un Mundo Entrelazado y uno de sus capítulos: el mundo en pantalla, con la voz del capítulo, con música, o con las dos, y textos, imágenes y movimientos de cámara en una línea de tiempo. Lo haces en **Clip Studio**.
 
-Los Clips publicados aparecen en la página de cada capítulo que usan (sin capítulos, en la del primero del mundo), en la pestaña **Clips** del feed de inicio y en la búsqueda, con el filtro **Clips**. Los tuyos están en **Mis Clips**.
+Los Clips publicados aparecen en la página de su capítulo, en la pestaña **Clips** del feed de inicio y en la búsqueda, con el filtro **Clips**. Los tuyos están en **Mis Clips**.
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/worlds/studio/clips-feed.jpg"
@@ -36,18 +36,21 @@ Tu plan marca cuántos Clips puedes tener en cada mundo. Mira [Planes y crédito
 
 ## 2. Crear {#create}
 
-Aquí se hace el Clip: un lienzo en vivo de tu mundo, con una línea de tiempo debajo, **Mundo y capítulos** a la izquierda y el inspector a la derecha. Los dos paneles se abren y se cierran. En un teléfono se abren como hojas, una a la vez.
+Aquí se hace el Clip: un lienzo en vivo de tu mundo, con una línea de tiempo debajo, **Mundo y capítulo** a la izquierda y el inspector a la derecha. Los dos paneles se abren y se cierran. En un teléfono se abren como hojas, una a la vez.
 
-### Mundo y capítulos {#world-and-chapters}
+### Mundo y capítulo {#world-and-chapter}
 
-Un Clip nuevo se abre con este panel abierto y la línea de tiempo vacía. Desde aquí añades:
+Un Clip tiene un mundo, un capítulo y una música. Un Clip nuevo se abre con este panel abierto, en el primer capítulo del mundo, con el título del mundo, los datos del planeta y los créditos ya puestos. En el panel eliges:
 
-- **Música**: busca el Audio que suena de fondo en el Clip, o elige uno sugerido
-- **Capítulos**: elige uno de los capítulos del mundo y añade su **Voz en off**, sus **Subtítulos**, su **QR al final** o cualquiera de sus **Imágenes** uno por uno. La voz trae sus subtítulos. **Añadir el capítulo entero** añade la voz, los subtítulos y el QR a la vez
+- **Mundo**: enciende o apaga su **Título**, sus **Datos del planeta** y los **Créditos**. **Cambiar el mundo…** lleva el Clip a otro de tus mundos
+- **Capítulo**: elige uno de los capítulos del mundo y enciende su **Voz en off**, sus **Subtítulos** y su **QR al final**. Cada uno es un interruptor, y los tres empiezan apagados. Pulsa una de sus **Imágenes** para añadirla donde está el cursor
+- **Música**: busca el Audio que suena de fondo en el Clip, o elige uno sugerido. Su crédito viene con él
 
-Añade tantos capítulos como quepan en el Clip, uno tras otro, o ninguno. Para publicarse, un Clip necesita música o la voz de un capítulo.
+Cuando cambias el mundo, el capítulo o la música, lo que viene de ahí cambia también, en el mismo sitio. Con la voz y los subtítulos encendidos, otro capítulo trae su propia voz y sus propios subtítulos. Los subtítulos que editaste a mano se reemplazan, y un título que escribiste tú se queda. Si un capítulo no tiene voz, texto o QR, el panel lo dice y el interruptor sigue encendido para el próximo capítulo que elijas. Puedes deshacer cualquiera de estos cambios.
 
-**Cambiar el mundo…** lleva el Clip a otro de tus mundos. Solo puede hacerlo quien hizo el Clip. Si el Clip ya muestra capítulos de este mundo, Clip Studio pregunta primero y luego los quita; tu música y tus propios elementos se quedan, y puedes deshacerlo. Un Clip publicado conserva su mundo.
+La voz siempre entra entera, aunque sea más larga que el Clip. La parte que pasa del final no suena: alarga el Clip (hasta 90 segundos) o recorta la voz.
+
+Solo quien hizo el Clip puede cambiar su mundo. Las imágenes del mundo anterior y la miniatura del Clip se quitan; tus propias imágenes y textos se quedan. Un Clip publicado conserva su mundo. Para publicarse, un Clip necesita música o la voz del capítulo.
 
 ### La línea de tiempo
 
@@ -55,7 +58,7 @@ La barra sobre la línea de tiempo añade un **Texto**, una **Imagen**, un **Vid
 
 Las pistas **Música** y **Voz** tienen cada una su **Volumen** y su silencio. Arrastra la música para elegir qué parte del Audio suena; su fundido de entrada y de salida se ajustan en la pista de música.
 
-Los **Subtítulos** de cada voz tienen su propia pista. Con **Vincular a la voz** activado, la voz y sus subtítulos se mueven como un solo bloque.
+Los **Subtítulos** tienen su propia pista. Con **Vincular a la voz** activado, siguen a la voz cuando la mueves o la recortas.
 
 ### Escena y elementos
 
@@ -69,7 +72,7 @@ Con un plan Bloom o superior, la flor de la cabecera de Clip Studio abre a [Orch
 
 - El aspecto: tema, fuente, tamaño y alineación del texto, y cada cuánto se mueve la cámara
 - Los elementos y la línea de tiempo: añadir o quitar textos, imágenes y movimientos de cámara, cambiar su tiempo y su animación
-- El mundo y sus capítulos: añadir la voz, los subtítulos, las imágenes o el QR de un capítulo, o el capítulo entero, y llevar el Clip a otro mundo
+- El mundo y su capítulo: elegir otro capítulo, encender o apagar su voz, sus subtítulos o su QR, añadir sus imágenes, y llevar el Clip a otro mundo
 - El sonido: buscar música, ajustar el volumen de cada pista, silenciar una pista
 - Imágenes: coloca imágenes que subiste a este mundo, de la biblioteca compartida o de las láminas de la biblioteca antigua, o crea una imagen cuadrada nueva con IA a partir de una indicación
 - Edición de imágenes: cambia una de esas imágenes con IA a partir de una indicación ("hazla de noche", "quita el fondo y deja solo la flor"). La edición es una imagen nueva y la original se queda. También puede recortar el motivo sobre un fondo transparente

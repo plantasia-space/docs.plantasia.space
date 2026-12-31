@@ -5,9 +5,9 @@ sidebar_custom_props:
   icon: Clapperboard
 ---
 
-A **Clip** is a short video made from an Entangled World: the world on screen, with music, the voices of its chapters, or both, and text, pictures and camera moves on a timeline. You make it in **Clip Studio**.
+A **Clip** is a short video about one Entangled World and one of its chapters: the world on screen, with the chapter's voice, music, or both, and text, pictures and camera moves on a timeline. You make it in **Clip Studio**.
 
-Released Clips show on the page of every chapter they use (with no chapter, on the page of the world's first one), in the **Clips** tab of the home feed, and in search under the **Clips** filter. Your own are under **My Clips**.
+Released Clips show on the page of their chapter, in the **Clips** tab of the home feed, and in search under the **Clips** filter. Your own are under **My Clips**.
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/worlds/studio/clips-feed.jpg"
@@ -34,18 +34,21 @@ Your plan sets how many Clips you can keep in each world. See [Plans and credits
 
 ## 2. Create {#create}
 
-This is where the Clip is made: a live canvas of your world, with a timeline under it, **World and chapters** on the left and the inspector on the right. Both panels open and close. On a phone, they open as sheets, one at a time.
+This is where the Clip is made: a live canvas of your world, with a timeline under it, **World and chapter** on the left and the inspector on the right. Both panels open and close. On a phone, they open as sheets, one at a time.
 
-### World and chapters {#world-and-chapters}
+### World and chapter {#world-and-chapter}
 
-A new Clip opens with this panel open and nothing on the timeline yet. From here you add:
+A Clip has one world, one chapter and one music. A new Clip opens with this panel open, on the world's first chapter, with the world's title, its planet data and its credits already in place. In the panel you choose:
 
-- **Music**: search for the Audio that plays under the Clip, or pick a suggested one
-- **Chapters**: choose one of the world's chapters and add its **Voice-over**, its **Subtitles**, its **QR at the end** or any of its **Pictures** one by one. The voice brings its subtitles with it. **Add the whole chapter** adds the voice, the subtitles and the QR at once
+- **World**: turn its **Title**, its **Planet data** and the **Credits** on or off. **Change the world…** moves the Clip to another of your worlds
+- **Chapter**: choose one of the world's chapters, then turn on its **Voice-over**, its **Subtitles** and its **QR at the end**. Each is one switch, and all three start off. Press one of its **Pictures** to add it at the playhead
+- **Music**: search for the Audio that plays under the Clip, or pick a suggested one. Its credit comes with it
 
-Add as many chapters as fit in the Clip, one after another, or none. To be released, a Clip needs music or a chapter's voice.
+When you change the world, the chapter or the music, what comes from it changes too, in the same place. With the voice and subtitles on, another chapter brings its own voice and subtitles. Subtitles you edited by hand are replaced, and a title you typed stays. If a chapter has no voice, text or QR, the panel says so and the switch stays on for the next chapter you choose. You can undo any of these changes.
 
-**Change the world…** moves the Clip to another of your worlds. Only the Clip's maker can do it. If the Clip already shows chapters of this world, Clip Studio asks first and then takes them out; your music and your own elements stay, and you can undo it. A released Clip keeps its world.
+A voice always goes in whole, even when it is longer than the Clip. The part past the end is not played: make the Clip longer (up to 90 seconds), or trim the voice.
+
+Only the Clip's maker can change its world. Pictures of the old world and the Clip's thumbnail go; your own pictures and texts stay. A released Clip keeps its world. To be released, a Clip needs music or the chapter's voice.
 
 ### The timeline
 
@@ -53,7 +56,7 @@ The bar above the timeline adds **Text**, an **Image**, a **Video**, a **World**
 
 The **Music** and **Voice** tracks each have their own **Level** and mute. Drag the music to choose which part of the Audio plays; its fade in and fade out are set on the music track.
 
-Each voice's **Subtitles** have their own track. With **Link to voice** on, the voice and its subtitles move as one block.
+The **Subtitles** have their own track. With **Link to voice** on, they stay in time with the voice when you move or trim it.
 
 ### Scene and elements
 
@@ -67,7 +70,7 @@ With a Bloom plan or above, the flower in Clip Studio's header opens [Orchidea](
 
 - The look: theme, font, text size and alignment, and how often the camera moves
 - Elements and the timeline: add or remove text, images and camera moves, change their timing and animation
-- The world and its chapters: add a chapter's voice, subtitles, pictures or QR, or the whole chapter, and move the Clip to another world
+- The world and its chapter: choose another chapter, turn its voice, subtitles or QR on or off, add its pictures, and move the Clip to another world
 - The sound: find music, set each track's level, mute a track
 - Pictures: it places pictures you uploaded to this world, from the shared library or from the old library's plates, or makes a new square picture with AI from a prompt
 - Picture edits: it changes one of those pictures with AI from a prompt ("make it night", "remove the background and leave only the flower"). The edit is a new picture and the original stays. It can also cut out the subject on a transparent background
