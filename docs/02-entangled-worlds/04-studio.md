@@ -106,7 +106,7 @@ Look over your Clip before you release it. The bar at the bottom has:
 - **Thumbnail**: capture a frame or upload an image. A Clip needs one to be released
 - **Release Clip**, to publish it
 
-A Clip not released yet also has **Draft**, to keep it and come back later. With a recording, the bar also has **Download**, and a switch between the **Animation** and the **Recording**.
+In Safari and on a phone the bar also has **Draft**, to keep the Clip and come back later. With a recording, the bar also has **Download**, and a switch between the **Animation** and the **Recording**.
 
 A Clip is never more visible than its world: if the world is private, the Clip stays private too.
 

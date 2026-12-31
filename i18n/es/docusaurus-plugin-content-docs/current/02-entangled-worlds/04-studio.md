@@ -108,7 +108,7 @@ Revisa tu Clip antes de publicarlo. La barra de abajo tiene:
 - **Miniatura**: captura un fotograma o sube una imagen. Un Clip la necesita para publicarse
 - **Publicar Clip**, para publicarlo
 
-Un Clip que todavía no se publicó tiene también **Borrador**, para guardarlo y volver más tarde. Con una grabación, la barra tiene además **Descargar** y un cambio entre la **Animación** y la **Grabación**.
+En Safari y en un teléfono la barra tiene también **Borrador**, para guardar el Clip y volver más tarde. Con una grabación, la barra tiene además **Descargar** y un cambio entre la **Animación** y la **Grabación**.
 
 Un Clip nunca es más visible que su mundo: si el mundo es privado, el Clip también lo es.
 
