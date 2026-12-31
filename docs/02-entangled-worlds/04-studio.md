@@ -5,9 +5,9 @@ sidebar_custom_props:
   icon: Clapperboard
 ---
 
-A **Clip** is a short video made from an Entangled World: the world on screen, with music, the world's voice reading a chapter, or both, and text, pictures and camera moves on a timeline. You make it in **Clip Studio**.
+A **Clip** is a short video about one Entangled World and one of its chapters: the world on screen, with the chapter's voice, music, or both, and text, pictures and camera moves on a timeline. You make it in **Clip Studio**.
 
-Released Clips show on the world's page, in the **Clips** tab of the home feed, and in search under the **Clips** filter. Your own are under **My Clips**.
+Released Clips show on the page of their chapter, in the **Clips** tab of the home feed, and in search under the **Clips** filter. Your own are under **My Clips**.
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/worlds/studio/clips-feed.jpg"
@@ -17,62 +17,48 @@ Released Clips show on the world's page, in the **Clips** tab of the home feed, 
 
 <StepFlow
   groups={[
-    { label: 'Create clip', steps: [{ n: 1, label: 'Choose the world', href: '#start' }] },
+    { label: 'Create', steps: [{ n: 1, label: 'Clip Studio', href: '#start' }] },
     { label: 'Clip Studio', steps: [
-      { n: 2, label: 'Audio', href: '#audio' },
-      { n: 3, label: 'Visuals', href: '#animations' },
-      { n: 4, label: 'Export', href: '#export' },
-      { n: 5, label: 'Release', href: '#release' },
+      { n: 2, label: 'Create', href: '#create' },
+      { n: 3, label: 'Release', href: '#release' },
     ] },
   ]}
 />
 
-## 1. Choose the world {#start}
+## 1. Start a Clip {#start}
 
-Go to **Create → Clip Studio**, or open the **Create** menu on a world's page. In **Create clip**, choose the Entangled World and the **Chapter** the Clip is about, then select **Open Clip Studio**.
+- On a world's page, open the **Create** menu and choose **Clip Studio**: a new Clip of that world opens.
+- From anywhere else, go to **Create → Clip Studio** and choose the Entangled World.
 
-<ModulePicture
-  src="https://herbarium.plantasia.space/docs/en/media/worlds/studio/create-clip.jpg"
-  alt="The Create clip dialog with Flatfish selected among the available worlds, and the button that opens Clip Studio."
-  width={480}
-  dots={[[1, 76.9, 96.3]]}
-/>
+Your plan sets how many Clips you can keep in each world. See [Plans and credits](/docs/plantasia-space/plans-and-credits).
 
-Depending on your plan, you can make a limited number of Clips per world. See [Plans and credits](/docs/plantasia-space/plans-and-credits).
+## 2. Create {#create}
 
-## 2. Audio {#audio}
+This is where the Clip is made: a live canvas of your world, with a timeline under it, **World and chapter** on the left and the inspector on the right. Both panels open and close. On a phone, they open as sheets, one at a time.
 
-<ModulePicture
-  src="https://herbarium.plantasia.space/docs/en/media/worlds/studio/select-audio.jpg"
-  alt="The Audio step: the audio search with Exraña Señal Luminosa chosen."
-  width={480}
-  dots={[[2, 49.6, 25.6]]}
-/>
+### World and chapter {#world-and-chapter}
 
-Search for the Audio that plays under the Clip, or pick a suggested one. When the Clip's section has a voice, the **Voice-over** card lets the voice read it in the Clip: switch it on or off. A Clip can have music, the voice, or both. A Clip with only the voice starts out the same length as the voice.
+A Clip has one world, one chapter and one music. A new Clip opens with this panel open, on the world's first chapter, with the world's title, its planet data and its credits already in place. In the panel you choose:
 
-Picking an Audio takes you to the next step. On the timeline, you choose which part of it plays.
+- **World**: turn its **Title**, its **Planet data** and the **Credits** on or off. **Change the world…** moves the Clip to another of your worlds
+- **Chapter**: choose one of the world's chapters, then turn on its **Voice-over**, its **Subtitles** and its **QR at the end**. Each is one switch, and all three start off. Press one of its **Pictures** to add it at the playhead
+- **Music**: search for the Audio that plays under the Clip, or pick a suggested one. Its credit comes with it
 
-## 3. Visuals {#animations}
+Every switch works the same way: on adds its piece to the timeline, off takes it out, with its track. A track that also holds something else stays.
 
-<ModulePicture
-  src="https://herbarium.plantasia.space/docs/en/media/worlds/studio/set-animations.jpg"
-  alt="The Visuals step: the world on the canvas, the elements bar and the timeline with the Music track below it, and the Scene settings in the inspector."
-  dots={[['A', 43.9, 58], ['B', 39.8, 28.5], ['C', 44.2, 80], ['D', 84.5, 27.2]]}
-/>
+When you change the world, the chapter or the music, what comes from it changes too, in the same place. With the voice and subtitles on, another chapter brings its own voice and subtitles. Subtitles you edited by hand are replaced, and a title you typed stays. If a chapter has no voice, text or QR, the panel says so and the switch stays on for the next chapter you choose. You can undo any of these changes.
 
-This is where the Clip is made: a live canvas of your world, with a timeline under it.
+A voice always goes in whole, even when it is longer than the Clip. The part past the end is not played: make the Clip longer (up to 90 seconds), or trim the voice.
 
-- **A. Elements**: the bar above the timeline adds **Text**, an **Image**, a **Video**, a **World** camera move or a **Shape**
-- **B. The canvas** shows the Clip as it plays
-- **C. The timeline** places each element in time
-- **D. The inspector** sets the selected element (**Element**) or the whole Clip (**Scene**)
+Only the Clip's maker can change its world. Pictures of the old world and the Clip's thumbnail go; your own pictures and texts stay. A released Clip keeps its world. To be released, a Clip needs music or the chapter's voice.
 
 ### The timeline
 
+The bar above the timeline adds **Text**, an **Image**, a **Video**, a **World** camera move or a **Shape**. Move and stretch each element to place it in time.
+
 The **Music** and **Voice** tracks each have their own **Level** and mute. Drag the music to choose which part of the Audio plays; its fade in and fade out are set on the music track.
 
-The voice's **Subtitles** have their own track. With **Link to voice** on, the voice and its subtitles move as one block.
+The **Subtitles** have their own track. With **Link to voice** on, they stay in time with the voice when you move or trim it.
 
 ### Scene and elements
 
@@ -86,7 +72,8 @@ With a Bloom plan or above, the flower in Clip Studio's header opens [Orchidea](
 
 - The look: theme, font, text size and alignment, and how often the camera moves
 - Elements and the timeline: add or remove text, images and camera moves, change their timing and animation
-- The sound: switch the voice-over and its subtitles on or off, set each track's level, mute a track
+- The world and its chapter: choose another chapter, turn its voice, subtitles or QR on or off, add its pictures, and move the Clip to another world
+- The sound: find music, set each track's level, mute a track
 - Pictures: it places pictures you uploaded to this world, from the shared library or from the old library's plates, or makes a new square picture with AI from a prompt
 - Picture edits: it changes one of those pictures with AI from a prompt ("make it night", "remove the background and leave only the flower"). The edit is a new picture and the original stays. It can also cut out the subject on a transparent background
 - Texts written with AI, from a prompt
@@ -95,14 +82,9 @@ Texts, pictures and picture edits made with AI cost credits, depending on the mo
 
 Each request is one step in Clip Studio's undo. To let Orchidea write texts and make pictures without asking, turn off **Ask before using credits** in its **⋯** menu; it asks again in every new conversation. Orchidea always asks before anything that affects other people.
 
-## 4. Export {#export}
+### Export a video {#export}
 
-<ModulePicture
-  src="https://herbarium.plantasia.space/docs/en/media/worlds/studio/export.jpg"
-  alt="Export options: Landscape, Square, Vertical and Portrait, the resolution of the chosen one, Capture video, Release Clip without video and Back to editor."
-  width={520}
-  dots={[[4, 95, 69.4]]}
-/>
+**Export**, in the header, records the Clip as a video. It is optional: without it, the Clip is released as an animation.
 
 Choose the shape of the video:
 
@@ -111,17 +93,17 @@ Choose the shape of the video:
 - **Vertical**: Reels / Shorts
 - **Portrait**: Feed post
 
-Select **Capture video** to record it. A capture window opens: accept the share prompt there, then keep both windows open and unchanged until the recording finishes. Or choose **Release Clip without video** to release the animation without a recording.
+Select **Capture video** to record it. A capture window opens: accept the share prompt there, then keep both windows open and unchanged until the recording finishes. The recording then waits for you in **Release**. If you go back to change the Clip, Clip Studio asks before it discards the recording.
 
-Capturing works in desktop Chrome, Edge and Firefox. In Safari and on a phone there is no Export step: the Clip is released without a video.
+Capturing works in desktop Chrome, Edge and Firefox. In Safari and on a phone there is no **Export**: the Clip is released without a video.
 
-## 5. Release {#release}
+## 3. Release {#release}
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/worlds/studio/release-bar.jpg"
   alt="The bar at the bottom of the Release step: Back, Thumbnail and Release Clip."
   wide
-  dots={[[5, 81.9, 58]]}
+  dots={[[3, 81.9, 58]]}
 />
 
 Look over your Clip before you release it. The bar at the bottom has:
@@ -129,7 +111,7 @@ Look over your Clip before you release it. The bar at the bottom has:
 - **Thumbnail**: capture a frame or upload an image. A Clip needs one to be released
 - **Release Clip**, to publish it
 
-A Clip not released yet also has **Draft**, to keep it and come back later. With a recording, the bar also has **Download**, and a switch between the **Animation** and the **Recording**.
+In Safari and on a phone the bar also has **Draft**, to keep the Clip and come back later. With a recording, the bar also has **Download**, and a switch between the **Animation** and the **Recording**.
 
 A Clip is never more visible than its world: if the world is private, the Clip stays private too.
 
