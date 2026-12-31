@@ -87,7 +87,7 @@ pestaña nueva.
 ## El mando del teléfono
 
 El mando del teléfono está organizado como la pantalla de juego del Orbitador, así que una mano que conoce uno conoce el
-otro. Todo lo que necesitas mientras tocas está abajo, bajo el pulgar. Sus textos están en inglés.
+otro. Todo lo que necesitas mientras tocas está abajo, bajo el pulgar.
 
 <ModulePicture
   src="/img/orbiters/sensors/phone-remote.jpg"
@@ -98,9 +98,9 @@ otro. Todo lo que necesitas mientras tocas está abajo, bajo el pulgar. Sus text
 
 | Control | Qué hace |
 |---|---|
-| <Dot>1</Dot>**Start sensors** | Pone en marcha y detiene los sensores de movimiento del teléfono. Se pulsa una vez, al principio; en un iPhone es cuando pide permiso para el movimiento, y el botón late hasta que lo haces. |
+| <Dot>1</Dot>**Iniciar sensores** | Pone en marcha y detiene los sensores de movimiento del teléfono. Se pulsa una vez, al principio; en un iPhone es cuando pide permiso para el movimiento, y el botón late hasta que lo haces. |
 | <Dot>2</Dot>**Paired** | Verde mientras el teléfono está conectado al ordenador. |
-| <Dot>3</Dot>**Hide controls** | Deja en pantalla solo la inclinación: mira [Solo los sensores](#sensors-only). |
+| <Dot>3</Dot>**Ocultar controles** | Deja en pantalla solo la inclinación: mira [Solo los sensores](#sensors-only). |
 | <Dot>4</Dot>**La inclinación** | Lo que hace el teléfono: la marca roja gira con **X**, la línea verde sube con **Y**, la línea azul discontinua se ladea con **Z**. Un eje con el sensor apagado se atenúa. Los ángulos están escritos debajo. |
 | <Dot>5</Dot>**Las dimensiones** | Las dimensiones del cuerpo que elegiste, como al tocar. Unas marcas de color bajo una dimensión muestran cuáles de sus sensores están encendidos. |
 | <Dot>6</Dot>**Star, Moon, World** | Elige el cuerpo: la Estrella, la Luna o el Mundo. El ordenador va allí también, y cuando el ordenador pasa a un cuerpo, el teléfono lo sigue. Un cuerpo que el Orbitador no tiene se ve en gris. |
@@ -153,6 +153,6 @@ de ese Orbitador en el ordenador lo apaga también en el teléfono; es el mismo 
 
 ## Solo los sensores {#sensors-only}
 
-En el teléfono, **Hide controls** <Dot>3</Dot> quita la barra, los interruptores y los Orbitadores para dejar una
+En el teléfono, **Ocultar controles** <Dot>3</Dot> quita la barra, los interruptores y los Orbitadores para dejar una
 superficie limpia que inclinar. Start y Hide se quedan. El teléfono recuerda esta elección; púlsalo otra vez para
 recuperar los controles. Si no hay ningún Orbitador elegido, los Orbitadores siguen en pantalla para que puedas elegir uno.
