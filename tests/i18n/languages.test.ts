@@ -3,7 +3,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
 import { DEFAULT_LANGUAGE, LANGUAGES } from '../../src/languages';
-import { checkI18n } from './checkI18n';
+import { checkI18n } from 'plantasia.space-design/i18n/check';
 
 test('every language has every text', () => {
   const problems = checkI18n({
