@@ -151,7 +151,7 @@ Set each card by hand, or use **Presets** and **Random** at the top of the page.
   dots={[[5, 95, 90.6]]}
 />
 
-The stage shows the story as the world page will show it, in seven chapters: World Intro, Geography, Flora, Fauna, Society, History and Narrative Coda. Each one becomes a part of the [world page](./index.mdx#the-world-page).
+The stage shows the story as the world page will show it, in seven chapters: Introduction, Geography, Flora, Fauna, Society, History and Coda. Each one becomes a part of the [world page](./index.mdx#the-world-page).
 
 In the inspector, under **Text**, choose the tone, format, point of view and language, and the AI model (its price in credits is beside it). Generate the whole story, or open one chapter to make only that one again. You can also write or change any chapter yourself, up to 2000 characters. A world needs text in all seven chapters to be released.
 
