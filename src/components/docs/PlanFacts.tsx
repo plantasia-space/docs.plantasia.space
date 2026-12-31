@@ -27,19 +27,22 @@ type Summary = {
   orchidea: Array<{ app: string; fromPlan: string; models: Array<{ model: string; creditsPerRequestAtMost: number | null }> }>;
 };
 
-const WORDS = {
-  en: {
-    locale: 'en',
-    plan: 'Plan', monthly: 'Monthly', yearly: 'Yearly', free: 'Free', audioTime: 'Audio time', qualityFallback: 'the quality your plan takes', bits: '-bit', fileSize: 'File size',
-    worlds: 'Entangled Worlds', orbiters: 'Orbiters', aiCredits: 'Credits each month',
-    orchidea: 'Orchidea', studio: 'Orbiter Studio', yes: 'Yes', unlimited: 'Unlimited', pack: 'Pack', credits: 'Credits', price: 'Price',
-    where: 'Where', fromPlan: 'From plan', model: 'Model', perRequest: 'Credits per request, at most',
-    packs: { small: 'Small', medium: 'Medium', large: 'Large' } as Record<string, string>,
-    creditFacts: (months: number) => `Bought credits last ${months} months from the day you buy them; plan credits reset every month.`,
-    apps: { root: 'plantasia.space', docs: 'These docs', orbiters: 'Orbiter Studio', 'entangled-worlds': 'Entangled World Studio' } as Record<string, string>,
-    failed: 'The current figures could not load here. They are on the', pricing: 'pricing page', beforeTax: 'Prices are shown before tax.',
-    noPrices: 'Prices could not load just now. They are on the',
-  },
+const EN = {
+  locale: 'en',
+  plan: 'Plan', monthly: 'Monthly', yearly: 'Yearly', free: 'Free', audioTime: 'Audio time', qualityFallback: 'the quality your plan takes', bits: '-bit', fileSize: 'File size',
+  worlds: 'Entangled Worlds', orbiters: 'Orbiters', aiCredits: 'Credits each month',
+  orchidea: 'Orchidea', studio: 'Orbiter Studio', yes: 'Yes', unlimited: 'Unlimited', pack: 'Pack', credits: 'Credits', price: 'Price',
+  where: 'Where', fromPlan: 'From plan', model: 'Model', perRequest: 'Credits per request, at most',
+  packs: { small: 'Small', medium: 'Medium', large: 'Large' } as Record<string, string>,
+  creditFacts: (months: number) => `Bought credits last ${months} months from the day you buy them; plan credits reset every month.`,
+  apps: { root: 'plantasia.space', docs: 'These docs', orbiters: 'Orbiter Studio', 'entangled-worlds': 'Entangled World Studio' } as Record<string, string>,
+  failed: 'The current figures could not load here. They are on the', pricing: 'pricing page', beforeTax: 'Prices are shown before tax.',
+  noPrices: 'Prices could not load just now. They are on the',
+};
+type Words = typeof EN;
+
+const WORDS: Record<string, Words> = {
+  en: EN,
   es: {
     locale: 'es',
     plan: 'Plan', monthly: 'Mensual', yearly: 'Anual', free: 'Gratis', audioTime: 'Tiempo de audio', qualityFallback: 'la calidad que admite tu plan', bits: ' bits', fileSize: 'Tamaño de archivo',
@@ -53,15 +56,14 @@ const WORDS = {
     noPrices: 'Los precios no se pudieron cargar ahora. Están en la',
   },
 };
-type Words = (typeof WORDS)['en'];
 
 // One request per language, shared by every table; a summary without prices is asked for again next time.
 const loads = new Map<string, Promise<Summary>>();
 
-function useSummary(): { summary: Summary | null; failed: boolean; words: Words; lang: 'en' | 'es'; pricing: string } {
+function useSummary(): { summary: Summary | null; failed: boolean; words: Words; lang: string; pricing: string } {
   const { siteConfig, i18n } = useDocusaurusContext();
   const root = String(siteConfig.customFields?.rootBase ?? '');
-  const lang = i18n.currentLocale === 'es' ? 'es' : 'en';
+  const lang = i18n.currentLocale;
   const [state, setState] = useState<{ summary: Summary | null; failed: boolean }>({ summary: null, failed: false });
   useEffect(() => {
     let live = true;
@@ -81,7 +83,7 @@ function useSummary(): { summary: Summary | null; failed: boolean; words: Words;
       .catch(() => { if (live) setState({ summary: null, failed: true }); });
     return () => { live = false; };
   }, [root, lang]);
-  return { ...state, words: WORDS[lang], lang, pricing: `${root}/${lang}/pricing` };
+  return { ...state, words: WORDS[lang] ?? EN, lang, pricing: `${root}/${lang}/pricing` };
 }
 
 function Status({ failed, words, pricing }: { failed: boolean; words: Words; pricing: string }) {

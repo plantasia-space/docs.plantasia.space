@@ -3,6 +3,7 @@
 // For more information, visit: https://docusaurus.io/docs/configuration
 
 import { themes as prismThemes } from 'prism-react-renderer';
+import { DEFAULT_LANGUAGE, LANGUAGES } from './src/languages';
 
 // Which site a production build is: the public docs (from `main`), or the dev docs (from `dev`,
 // `DOCS_SITE=dev`), each paired with its own root and event stream. A local `docusaurus start`
@@ -99,16 +100,9 @@ export default async function createConfig() {
 
     // Internationalization configuration
     i18n: {
-      defaultLocale: 'en',
-      locales: ['en', 'es'],
-      localeConfigs: {
-        en: {
-          htmlLang: 'en-GB',
-        },
-        es: {
-          htmlLang: 'es-ES',
-        },
-      },
+      defaultLocale: DEFAULT_LANGUAGE,
+      locales: Object.keys(LANGUAGES),
+      localeConfigs: LANGUAGES,
     },
 
     customFields: {
