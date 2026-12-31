@@ -84,7 +84,7 @@ Abre el paso **Historia**. El cajón tiene los elementales del mundo: su geograf
 
 ## 5. Escribe la historia {#text}
 
-En el inspector, en la pestaña **Texto**, deja el tono, el formato y el idioma o cámbialos, y selecciona el botón bajo el modelo de IA. El precio de la historia está junto al modelo. Los siete capítulos aparecen en el escenario. Puedes reescribir cualquiera por tu cuenta.
+En el inspector, en la pestaña **Texto**, deja el tono, el formato y el idioma o cámbialos, y selecciona el botón bajo el modelo de IA. El precio de la historia está junto al modelo. Los siete capítulos aparecen en el escenario. Puedes reescribir cualquiera por tu cuenta. Un mundo necesita texto en los siete para publicarse.
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/worlds/release/story-text.jpg"

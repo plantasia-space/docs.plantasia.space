@@ -32,7 +32,7 @@ Un mundo está hecho para cambiar con el tiempo: reescribe un capítulo, o fija 
 
 Tus cambios se guardan solos en el borrador del mundo. El punto de la barra de arriba muestra si el último cambio está guardado.
 
-Guardar solo actualiza tu borrador. Quienes visitan el mundo siguen viendo la versión que publicaste por última vez, así que puedes probar cosas sin que nadie mire. Cuando quieras que tus cambios lleguen a todas las personas, ve al paso Publicar y selecciona **Publicar cambios**.
+Guardar solo actualiza tu borrador. Quienes visitan el mundo siguen viendo la versión que publicaste por última vez, así que puedes probar cosas sin que nadie mire. Cuando quieras que tus cambios lleguen a todas las personas, ve al paso Publicar y selecciona **Publicar cambios**. Si el mundo se publicó con capítulos vacíos, sigue en línea, y la Preparación del mundo pide su texto antes de volver a publicarlo.
 
 Las imágenes que subes son la excepción: se aplican en cuanto las eliges, no quedan en el borrador.
 

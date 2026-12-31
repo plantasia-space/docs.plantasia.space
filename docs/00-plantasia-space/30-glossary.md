@@ -107,7 +107,7 @@ A session that several people join to play the same Orbiters together, each on t
 ## S
 
 ### Section {#section}
-One of the seven parts of an Entangled World's story: World Intro, Geography, Flora, Fauna, Society, History and Narrative Coda. Each has its own text, and an audio can belong to one of them.
+One of the seven parts of an Entangled World's story: Introduction, Geography, Flora, Fauna, Society, History and Coda. Each has its own text, and an audio can belong to one of them.
 
 ### Sound effect {#sound-effect}
 A kind of audio: short sounds such as hits, foley and signals. See **Music** for the other kinds.
