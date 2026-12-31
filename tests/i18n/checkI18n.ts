@@ -63,15 +63,21 @@ const READ_BY_PEOPLE = new Set([
 const SAYS =
   /(^|\.)(toast(\.\w+)?|setError|show(Chat)?Toast|showError|showStudioStatus|notify|confirm)$/;
 /** Names a translating function goes by where the file does not say which keys it reads. */
-const TRANSLATES = /^(t|tr)$/;
+const TRANSLATES = /^(t|tr|translate)$/;
 
 type Prefix = string | undefined;
+
+/** The names a parameter brings in: `t`, or each one in `{ t, onClose }`. */
+function names(name: ts.BindingName): string[] {
+  if (ts.isIdentifier(name)) return [name.text];
+  return name.elements.flatMap((e) => (ts.isBindingElement(e) ? names(e.name) : []));
+}
 
 /** What a name stands for, from the nearest scope outwards; undefined for a parameter or an import. */
 function valueOf(name: ts.Identifier): ts.Expression | undefined {
   for (let scope: ts.Node = name.parent; scope; scope = scope.parent) {
     if (ts.isFunctionLike(scope)) {
-      if (scope.parameters.some((p) => p.name.getText() === name.text)) return undefined;
+      if (scope.parameters.some((p) => names(p.name).includes(name.text))) return undefined;
     }
     if (!ts.isBlock(scope) && !ts.isSourceFile(scope)) continue;
     for (const statement of scope.statements) {
@@ -91,12 +97,12 @@ function valueOf(name: ts.Identifier): ts.Expression | undefined {
 function prefixOf(called: ts.Expression, depth = 0): Prefix {
   if (depth > 6) return undefined;
   if (ts.isCallExpression(called)) {
-    if (/^(\w+\.)?get\w*T$/.test(called.expression.getText())) {
+    if (/^(\w+\.)?(get\w*T|useTranslations)$/.test(called.expression.getText())) {
       const [group] = called.arguments;
       if (!group) return "";
       return ts.isStringLiteralLike(group) ? `${group.text}.` : undefined;
     }
-    return called.expression.getText() === "useCallback" && called.arguments[0]
+    return /^(React\.)?useCallback$/.test(called.expression.getText()) && called.arguments[0]
       ? prefixOf(called.arguments[0], depth + 1)
       : undefined;
   }
