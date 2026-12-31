@@ -1,5 +1,6 @@
-// The language check. The same file in root, orbiters, entangled-worlds and the docs: change it in all
-// four. Each repo's own test says what to look at. It answers one line per problem, so a language
+// The language check. The same file in root, orbiters, entangled-worlds, the docs and the design
+// library: change it in all five. Each repo's own test says what to look at. It answers one line per
+// problem, so a language
 // just added to the shared list reads as the list of everything still missing for it:
 //
 //   - a catalogue file missing, or in the repo and never loaded;
@@ -58,6 +59,9 @@ const READ_BY_PEOPLE = new Set([
   "cancelLabel",
   "helperText",
   "message",
+  "hint",
+  "data-hint",
+  "sub",
 ]);
 /** Calls that put their words on screen, whatever they are called on (`notifications.showToast(…)`). */
 const SAYS =
