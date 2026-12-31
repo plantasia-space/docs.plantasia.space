@@ -1,6 +1,7 @@
 import React from 'react';
 import clsx from 'clsx';
 import { useThemeConfig } from '@docusaurus/theme-common';
+import { translate } from '@docusaurus/Translate';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Logo from '@theme/Logo';
 import CollapseButton from '@theme/DocSidebar/Desktop/CollapseButton';
@@ -17,7 +18,7 @@ function DocSidebarDesktop({ path, sidebar, onCollapse, isHidden }: Props) {
       sidebar: { hideable },
     },
   } = useThemeConfig();
-  const { siteConfig, i18n } = useDocusaurusContext();
+  const { siteConfig } = useDocusaurusContext();
   // Only where the assistant runs (a build with root behind it).
   const assistant = Boolean(siteConfig.customFields?.rootBase);
   return (
@@ -26,7 +27,7 @@ function DocSidebarDesktop({ path, sidebar, onCollapse, isHidden }: Props) {
       <Content path={path} sidebar={sidebar} />
       {assistant ? (
         <div className="orchidea-docs-home-row">
-          <FloatingDockHome name="docs-orchidea" returnLabel={i18n.currentLocale === 'es' ? 'Traer a Orchidea' : 'Bring Orchidea back'} />
+          <FloatingDockHome name="docs-orchidea" returnLabel={translate({ id: 'orchidea.bringBack', message: 'Bring Orchidea back' })} />
         </div>
       ) : null}
       {hideable && <CollapseButton onClick={onCollapse} />}

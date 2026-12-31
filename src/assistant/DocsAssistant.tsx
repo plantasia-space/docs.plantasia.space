@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import { useHistory, useLocation } from '@docusaurus/router';
+import { translate } from '@docusaurus/Translate';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import { Button, Drawer, DrawerContent, DrawerTitle, FloatingDock, Orchidea, OrchideaChat, OrchideaChatFeed, OrchideaChatWait, OrchideaChatMessage } from 'plantasia.space-design/react';
 import { createAssistant, createEventStream, createRelayRequest, createSiteTransport, createUndoGroups } from 'plantasia.space-orchidea/assistant';
@@ -31,11 +32,10 @@ export default function DocsAssistant({ base }: { base: string }) {
   const location = useLocation();
   const history = useHistory();
   // `siteConfig.url`: the public docs, where a help page's address always points, even locally.
-  const { i18n: { currentLocale: locale }, siteConfig: { url: publicDocs, customFields } } = useDocusaurusContext();
+  const { i18n: { currentLocale: locale, defaultLocale }, siteConfig: { url: publicDocs, customFields } } = useDocusaurusContext();
   const eventsBase = String(customFields?.eventsBase ?? '');
   const current = useRef({ location, locale });
   current.current = { location, locale };
-  const es = locale === 'es';
   const assistant = useMemo(() => {
     let initialConfig = true;
     const fetcher: typeof fetch = async (input, init) => {
@@ -88,7 +88,7 @@ export default function DocsAssistant({ base }: { base: string }) {
       },
       search: async (query) => {
         const { searchByWorker } = await import('@easyops-cn/docusaurus-search-local/dist/client/client/theme/searchByWorker');
-        const prefix = current.current.locale === 'es' ? '/es/' : '/';
+        const prefix = current.current.locale === defaultLocale ? '/' : `/${current.current.locale}/`;
         const results = await searchByWorker(prefix, undefined, query, 8);
         return results.map((hit) => ({ title: hit.page?.t ?? hit.document.t, url: hit.document.u, excerpt: hit.document.t }));
       },
@@ -98,16 +98,22 @@ export default function DocsAssistant({ base }: { base: string }) {
       context: () => ({ page: current.current.location.pathname, title: document.title, locale: current.current.locale }),
       transport,
     });
-  }, [access, base, eventsBase, history, state.account]);
+  }, [access, base, defaultLocale, eventsBase, history, state.account]);
   // Welcome by name (from the config), with one short line picked per panel.
   const name = (state.config as { person?: { name?: string | null } } | null)?.person?.name ?? '';
   const [prompt] = useState(() => Math.floor(Math.random() * 4));
-  const prompts = es
-    ? ['¿Qué estás buscando?', 'Pregúntame sobre la documentación.', '¿En qué te ayudo?', 'Pregúntame lo que quieras.']
-    : ['What are you looking for?', 'Ask me about the docs.', 'What can I help with?', 'Ask me anything.'];
+  const prompts = [
+    translate({ id: 'orchidea.prompt.looking', message: 'What are you looking for?' }),
+    translate({ id: 'orchidea.prompt.docs', message: 'Ask me about the docs.' }),
+    translate({ id: 'orchidea.prompt.help', message: 'What can I help with?' }),
+    translate({ id: 'orchidea.prompt.anything', message: 'Ask me anything.' }),
+  ];
   // The name in bold; its own Markdown characters are dropped so they cannot reshape the line.
   const bold = name.replace(/[*_`[\]]/g, '');
-  const greeting = `${es ? (bold ? `¡Hola, **${bold}**!` : '¡Hola!') : (bold ? `Hi **${bold}**!` : 'Hi!')} ${prompts[prompt]}`;
+  const hello = bold
+    ? translate({ id: 'orchidea.helloName', message: 'Hi {name}!' }, { name: `**${bold}**` })
+    : translate({ id: 'orchidea.hello', message: 'Hi!' });
+  const greeting = `${hello} ${prompts[prompt]}`;
   const labels = useMemo(() => ({ greeting }), [greeting]);
   const returnTo = window.location.href;
   const link = (path: string) => { const url = new URL(`/${locale}/${path}`, base); url.searchParams.set('redirectTo', returnTo); return url.href; };
@@ -115,20 +121,20 @@ export default function DocsAssistant({ base }: { base: string }) {
   const toggle = () => { setOpen(!open); if (!open) void access.load(); };
   const chat = (layout: 'panel' | 'window') => <>
           {state.status === 'unknown' || state.status === 'loading' || state.status === 'failed' ? <OrchideaChat layout={layout}><OrchideaChatFeed>
-            {state.status === 'failed' ? <OrchideaChatMessage from="orchidea">{es ? 'No se pudo cargar Orchidea.' : 'Orchidea could not load.'} <Button variant="link" onClick={() => void access.load()}>{es ? 'Reintentar' : 'Try again'}</Button></OrchideaChatMessage> : <OrchideaChatWait>{es ? 'Cargando Orchidea' : 'Loading Orchidea'}</OrchideaChatWait>}
+            {state.status === 'failed' ? <OrchideaChatMessage from="orchidea">{translate({ id: 'orchidea.failed', message: 'Orchidea could not load.' })} <Button variant="link" onClick={() => void access.load()}>{translate({ id: 'orchidea.retry', message: 'Try again' })}</Button></OrchideaChatMessage> : <OrchideaChatWait>{translate({ id: 'orchidea.loading', message: 'Loading Orchidea' })}</OrchideaChatWait>}
           </OrchideaChatFeed></OrchideaChat> : <AssistantPanel assistant={assistant} account={state.account}
             signInHref={link('auth/login')} pricingHref={new URL(`/${locale}/pricing`, base).href} creditsHref={new URL(`/${locale}/credits`, base).href}
             locale={locale} surface="docs" layout={layout} labels={labels} portalClassName="orchidea-docs-portal" linkOrigins={[window.location.origin, base, new URL(publicDocs).origin]} onClose={() => setOpen(false)}
             style={layout === 'window' ? { width: 'min(380px, calc(100vw - 32px))', height: 'min(620px, calc(100dvh - 160px), var(--floating-dock-room, 100dvh))' } : undefined} />}
-          {appLink && state.account ? <Button asChild><a href={appLink}>{es ? 'Abrir en la aplicación' : 'Open in the app'}</a></Button> : null}
+          {appLink && state.account ? <Button asChild><a href={appLink}>{translate({ id: 'orchidea.openInApp', message: 'Open in the app' })}</a></Button> : null}
         </>;
   return <div className={`orchidea-docs-host ${mode}`}>
     {/* Docked at the foot of the docs sidebar (its home) where there is one; elsewhere and on phones,
         the bottom-left corner is its home. Drag it anywhere; drop it back on the home, or press the
         dot left there, to dock it. On phones the chat opens in a bottom sheet, not by the button. */}
-    <FloatingDock storageKey="docs.orchidea.dock" home="docs-orchidea" defaultCorner="bottom-left" homeLabel={es ? 'Traer a Orchidea' : 'Bring Orchidea back'} placement="free" bottomClearance="8px" topClearance="72px">
+    <FloatingDock storageKey="docs.orchidea.dock" home="docs-orchidea" defaultCorner="bottom-left" homeLabel={translate({ id: 'orchidea.bringBack', message: 'Bring Orchidea back' })} placement="free" bottomClearance="8px" topClearance="72px">
       {(corner) => <div style={{ display: 'flex', flexDirection: corner.startsWith('bottom') ? 'column-reverse' : 'column', alignItems: corner.endsWith('right') ? 'flex-end' : 'flex-start', gap: 8 }}>
-        <Button variant="ghost" size="icon" data-floating-dock-handle aria-label={es ? 'Pregunta a Orchidea' : 'Ask Orchidea'} aria-expanded={open} className="orchidea-docs-dock-button" onClick={toggle}><Orchidea size={24} style={{ width: 24, height: 24 }} /></Button>
+        <Button variant="ghost" size="icon" data-floating-dock-handle aria-label={translate({ id: 'orchidea.ask', message: 'Ask Orchidea' })} aria-expanded={open} className="orchidea-docs-dock-button" onClick={toggle}><Orchidea size={24} style={{ width: 24, height: 24 }} /></Button>
         {open && !phone ? chat('window') : null}
       </div>}
     </FloatingDock>

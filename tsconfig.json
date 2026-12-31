@@ -21,7 +21,10 @@
   "include": [
     "src/assistant/**/*.ts",
     "src/assistant/**/*.tsx",
+    "src/components/docs/PlanFacts.tsx",
+    "src/languages.ts",
     "src/theme/Root.tsx",
-    "tests/assistant/**/*.ts"
+    "tests/assistant/**/*.ts",
+    "tests/i18n/**/*.ts"
   ]
 }

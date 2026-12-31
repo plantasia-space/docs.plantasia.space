@@ -153,9 +153,9 @@ Ajusta cada tarjeta a mano, o usa **Presets** y **Aleatorio**, arriba en la pág
   dots={[[5, 95, 90.6]]}
 />
 
-El escenario muestra la historia como la mostrará la página del mundo, en siete capítulos: Introducción, Geografía, Flora, Fauna, Sociedad, Historia y Coda Narrativa. Cada uno se convierte en una parte de la [página del mundo](./index.mdx#la-página-del-mundo).
+El escenario muestra la historia como la mostrará la página del mundo, en siete capítulos: Introducción, Geografía, Flora, Fauna, Sociedad, Historia y Coda. Cada uno se convierte en una parte de la [página del mundo](./index.mdx#la-página-del-mundo).
 
-En el inspector, en **Texto**, elige el tono, el formato, el punto de vista y el idioma, y el modelo de IA (su precio en créditos está junto a él). Genera toda la historia, o abre un capítulo para rehacer solo ese. También puedes escribir o cambiar cualquier capítulo por tu cuenta, hasta 2000 caracteres.
+En el inspector, en **Texto**, elige el tono, el formato, el punto de vista y el idioma, y el modelo de IA (su precio en créditos está junto a él). Genera toda la historia, o abre un capítulo para rehacer solo ese. También puedes escribir o cambiar cualquier capítulo por tu cuenta, hasta 2000 caracteres. Un mundo necesita texto en los siete capítulos para publicarse.
 
 ### 6. Dale una voz {#voice}
 
@@ -280,11 +280,14 @@ La lista muestra lo que le falta al mundo. Un paso al que le falta algo tiene su
 Para publicarse, un mundo necesita:
 
 - Un **Exoplaneta** real y un **Nombre** (Origen)
+- La **Historia**: texto en los siete capítulos, escrito por ti o creado con Orchidea (Historia)
 - Una **Textura seleccionada** (Paisaje)
 - **Sin trabajos de IA en curso**
 - **Permiso**: solo quien es titular del mundo y quienes tienen el rol Publicar pueden publicarlo
 
-Los **Elementales**, una **Historia** y una **Portada** se recomiendan, pero no son obligatorios.
+Si un capítulo no tiene texto, la lista lo nombra, e **Ir a Historia** lo abre. Un borrador puede tener capítulos vacíos todo el tiempo que quieras.
+
+Los **Elementales** y una **Portada** se recomiendan, pero no son obligatorios.
 
 ### 13. Publicar {#release}
 

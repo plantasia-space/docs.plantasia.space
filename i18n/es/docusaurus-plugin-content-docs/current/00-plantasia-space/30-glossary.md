@@ -117,7 +117,7 @@ La rejilla que esperan los inicios, saltos y cambios de un Orbiter para caer en 
 Una sesión a la que varias personas se unen para tocar juntas los mismos Orbiters, cada una en su dispositivo. Todas comparten un tempo y escuchan las mismas notas. [Sync](/docs/orbiters/sync)
 
 ### Sección {#section}
-Una de las siete partes de la historia de un Mundo Entrelazado: Introducción, Geografía, Flora, Fauna, Sociedad, Historia y Coda Narrativa. Cada una tiene su texto, y un audio puede pertenecer a una de ellas.
+Una de las siete partes de la historia de un Mundo Entrelazado: Introducción, Geografía, Flora, Fauna, Sociedad, Historia y Coda. Cada una tiene su texto, y un audio puede pertenecer a una de ellas.
 
 ### Superficie de juego {#play-surface}
 El lugar donde se toca a mano un Orbiter de notas, en el panel Playback: el piano roll y una pestaña por cada generador de la cadena (las teclas del Arpegiador, los pasos del Secuenciador de pasos, los pads del Secuenciador de batería). Sigue la dimensión en foco.
