@@ -33,10 +33,10 @@ de alrededor siguen a la función: una acción que ahí no haría nada queda en 
 
 | Función | Los pads… | También disponible |
 |---|---|---|
-| **Beats** | eligen el ritmo que suena | Beat roll, Bank B, Copiar/Pegar/Borrar el ritmo entero, Length |
+| **Beats** | eligen el ritmo que suena | Beat roll, Bank B, Copiar/Pegar/Borrar el ritmo entero, Duración |
 | **Mutes** | silencian o activan cada voz | Beat roll, Bank B, Activar todas |
 | **Sound** | tocan cada voz de la batería (banco A, o banco B con **Bank B**) y la eligen | Roll, Accent, Rec, Generar, Copiar/Pegar/Borrar |
-| **Steps** | ponen los pasos de la voz elegida; mantén un pad para editar ese paso con las perillas | Roll, Accent, Page, Generar, Copiar/Pegar/Borrar la fila de la voz |
+| **Steps** | ponen los pasos de la voz elegida; mantén un pad para editar ese paso con las perillas | Roll, Accent, Página, Generar, Copiar/Pegar/Borrar la fila de la voz |
 | **Tunings** | tocan la voz elegida más aguda o más grave: el mismo sonido con un tono distinto en cada pad | Roll, Accent, Rec |
 
 Las cuatro perillas de debajo de la pantalla también cambian con la función.
@@ -94,10 +94,10 @@ superficies de juego del Orbitador.
 |---|---|---|
 | **Beats** | cambia en la cuadrícula de lanzamiento | cambia enseguida |
 | **Mutes** | silencia o activa en la cuadrícula de lanzamiento | silencia o activa enseguida |
-| **Sound** | toca la voz y la elige (con Audition encendido) | la elige sin que suene |
+| **Sound** | toca la voz y la elige (con Escucha previa encendida) | la elige sin que suene |
 
 Con la cuadrícula de lanzamiento apagada, Shift espera al compás. El extremo derecho de la línea de estado dice siempre
-qué hace ahora un toque.
+qué hace ahora un toque, por ejemplo «Tocar lanza: en 1 compás».
 
 ## Grabar
 
@@ -124,7 +124,7 @@ abre **Steps** para editarlos, o **Deshacer** para quitar un golpe. Pulsa **Rec*
 - **Euclid** toca la fila de la voz como un ritmo uniforme, en vivo: **Hits** por compás, girados con **Rotate**,
   con una probabilidad (**Chance**) por golpe. **Mutate** mueve golpes y añade notas fantasma nuevas en cada compás. No se escribe
   nada mientras suena.
-- **Apply** escribe el ritmo en la fila y apaga Euclid.
+- **Aplicar** escribe el ritmo en la fila y apaga Euclid.
 - **Mutate** (el botón) varía una vez la fila escrita, según la cantidad de Mutate.
 
 ## Editar
@@ -152,7 +152,7 @@ velocidad, la probabilidad, el ratchet y el desplazamiento, usa **Steps**.
 
 ## Pruébalo
 
-- **Hi-hats sin dibujarlos.** Elige el hi-hat cerrado, abre **Generar**, enciende **Euclid** y pon **Hits** en 11: suena un patrón uniforme al momento. **Apply** lo escribe en la fila.
+- **Hi-hats sin dibujarlos.** Elige el hi-hat cerrado, abre **Generar**, enciende **Euclid** y pon **Hits** en 11: suena un patrón uniforme al momento. **Aplicar** lo escribe en la fila.
 - **Una caja por todos los pads.** Toca la caja en **Sound** y abre **Tunings**: los dieciséis pads tocan la misma caja con dieciséis tonos, en la tonalidad del Orbitador. Pulsa **Rec** y toca un relleno.
 - **Un segundo ritmo para el estribillo.** En **Beats**, **Copiar** el ritmo 1, toca el pad 2 y **Pegar**, y después cámbialo. Mientras suena, un toque en cualquiera de los dos cambia en el compás siguiente.
 

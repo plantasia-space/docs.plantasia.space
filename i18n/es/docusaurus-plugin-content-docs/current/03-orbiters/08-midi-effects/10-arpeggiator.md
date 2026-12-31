@@ -72,7 +72,7 @@ un paso.
 
 | Control | Qué hace |
 |---|---|
-| **Restart every** | Dónde vuelve la línea a su primera nota: cada **tiempo**, **compás**, **2**, **4** u **8 compases**. **Off** (al cargar), sigue corriendo sin más. |
+| **Restart every** | Dónde vuelve la línea a su primera nota: cada tiempo (**1 beat**), cada compás (**1 bar**) o cada 2, 4 u 8 compases (**2 bars**, **4 bars**, **8 bars**). **Off** (al cargar), sigue corriendo sin más. |
 | **Repeats** | Con un reinicio: cuántas veces suena la figura antes de descansar hasta el siguiente. **∞** (al cargar) no descansa nunca. |
 | **Crescendo** | Se suma a la velocidad cada vez que suena la figura desde el reinicio: una línea que crece, o que se apaga con un valor negativo. |
 

@@ -154,5 +154,5 @@ de ese Orbitador en el ordenador lo apaga también en el teléfono; es el mismo 
 ## Solo los sensores {#sensors-only}
 
 En el teléfono, **Ocultar controles** <Dot>3</Dot> quita la barra, los interruptores y los Orbitadores para dejar una
-superficie limpia que inclinar. Start y Hide se quedan. El teléfono recuerda esta elección; púlsalo otra vez para
+superficie limpia que inclinar. Los botones de sensores y de controles se quedan. El teléfono recuerda esta elección; púlsalo otra vez para
 recuperar los controles. Si no hay ningún Orbitador elegido, los Orbitadores siguen en pantalla para que puedas elegir uno.
