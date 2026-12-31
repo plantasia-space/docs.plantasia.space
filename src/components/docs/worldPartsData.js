@@ -1,19 +1,19 @@
 // The seven story chapters of an Entangled World (World Studio › Story) and the part of the
 // world page each one becomes, in each docs language. Read by the WorldParts diagram and by
 // the raw-Markdown view (src/plugins/raw-markdown), so the two never disagree.
-// Labels are the apps' own: entangled-worlds world.json (chapters) and
+// Labels are the apps' own: the shared package's `audios/chapters` (chapters) and
 // plantasia.space-root entangledWorldRelease.json (part headings).
 export const WORLD_PARTS = {
   en: {
     labels: { chapter: 'Story chapter in World Studio', part: 'Part of the world page' },
     rows: [
-      ['World Intro', 'World Introduction'],
+      ['Introduction', 'World Introduction'],
       ['Geography', 'Geography DNA'],
       ['Flora', 'Flora DNA'],
       ['Fauna', 'Fauna DNA'],
       ['Society', 'Society DNA'],
       ['History', 'History DNA'],
-      ['Narrative Coda', 'Narrative Coda'],
+      ['Coda', 'Narrative Coda'],
     ],
   },
   es: {
@@ -25,7 +25,7 @@ export const WORLD_PARTS = {
       ['Fauna', 'ADN de fauna'],
       ['Sociedad', 'ADN de sociedad'],
       ['Historia', 'ADN de historia'],
-      ['Coda Narrativa', 'Coda narrativa'],
+      ['Coda', 'Coda narrativa'],
     ],
   },
 };
