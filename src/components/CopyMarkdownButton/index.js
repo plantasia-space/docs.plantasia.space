@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { useDoc } from '@docusaurus/plugin-content-docs/client';
 import useBaseUrl from '@docusaurus/useBaseUrl';
+import { translate } from '@docusaurus/Translate';
 import { Copy, Check, AlertCircle } from 'lucide-react';
 
 function stripFrontmatter(text) {
@@ -56,9 +57,9 @@ export default function CopyMarkdownButton() {
   }
 
   const label =
-    status === 'copied' ? 'Copied!' :
-    status === 'error'  ? 'Failed'  :
-    'Copy as Markdown';
+    status === 'copied' ? translate({ id: 'copyMarkdown.copied', message: 'Copied!' }) :
+    status === 'error'  ? translate({ id: 'copyMarkdown.failed', message: 'Failed' }) :
+    translate({ id: 'copyMarkdown.copy', message: 'Copy as Markdown' });
 
   const Icon =
     status === 'copied' ? Check :

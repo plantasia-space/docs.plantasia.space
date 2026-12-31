@@ -159,4 +159,6 @@ Desde **Mis Clips** o la página del Clip, puedes:
 - **Archivar** un Clip: se oculta de los feeds y perfiles y queda privado para ti. Los Clips archivados no se pueden editar y no cuentan para los límites de tu plan. Puedes restaurarlos en cualquier momento.
 - **Eliminar** un Clip de forma permanente: sus archivos se borran y los enlaces directos dejan de funcionar. Esto no se puede deshacer.
 
-Cada Clip da crédito al Mundo Entrelazado del que se hizo y al Audio que usa, con la licencia del Audio.
+Cada Clip toma la licencia de su Mundo Entrelazado. Si usa un Audio no comercial de otra persona,
+el Clip también es no comercial. Sus créditos te nombran a ti, al Mundo y a quien lo hizo, y al Audio y a
+quienes lo hicieron, cada uno con su licencia. Mira [Licencias](/docs/plantasia-space/sharing#licences).

@@ -69,13 +69,13 @@ Orbitador cuando no. Con Warp desactivado, el Orbitador suena a su velocidad nat
   />
 </figure>
 
-## Rejilla de lanzamiento: arranca y salta en el compás
+## Cuadrícula de lanzamiento: arranca y salta en el compás
 
-Junto a SYNC, cada Orbitador tiene un selector de **rejilla de lanzamiento** (**Ninguna** por defecto). Elige una rejilla (1 compás, 4 compases…) y los arranques y saltos de ese reproductor caen **en el pulso**:
+Junto a SYNC, cada Orbitador tiene un selector de **cuadrícula de lanzamiento** (**Ninguna** por defecto). Elige una cuadrícula (1 compás, 4 compases…) y los arranques y saltos de ese reproductor caen **en el pulso**:
 
 - **Play** entra en una línea de compás: un reproductor **sincronizado** espera al siguiente compás compartido (ves la cuenta atrás); uno **sin sincronizar** (con Warp activado) arranca justo en la línea de compás propia más cercana.
 - **Mover el cabezal mientras suena** no salta de inmediato: espera y aterriza en el siguiente compás, para que el groove nunca tropiece. La cuenta atrás muestra cuándo.
-- La rejilla es **por reproductor**: cada Orbitador conserva la suya. Para ajustar varias a la vez, **selecciónalos juntos** y elige una rejilla: todos los reproductores enfocados la adoptan.
+- La cuadrícula es **por reproductor**: cada Orbitador conserva la suya. Para ajustar varias a la vez, **selecciónalos juntos** y elige una cuadrícula: todos los reproductores enfocados la adoptan.
 - Ponla en **Ninguna** y todo vuelve a ser inmediato.
 
 ## Velocidad vs tono

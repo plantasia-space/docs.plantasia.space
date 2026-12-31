@@ -20,8 +20,8 @@ Un Orbitador tiene tres cuerpos, cada uno un grupo de hasta tres pistas: sus dim
 | **<Term id="moon">Luna</Term>** | pistas de retorno: los efectos a los que envía el Mundo |
 | una **dimensión de la Luna** | una pista de retorno, alimentada por un envío desde cada dimensión del Mundo |
 | **<Term id="star">Estrella</Term>** | el bus principal: donde todo se junta antes de que lo oigas |
-| una **dimensión de la Estrella** | procesamiento en el bus principal, después de su mezclador |
-| la **Mezcla principal**, en Estrella I | el mezclador del bus principal: un nivel, un Mute y un Solo para el Mundo y para la Luna |
+| la **Mezcla principal** | el mezclador del bus principal: un nivel, un Mute y un Solo para el Mundo y para la Luna. Es del propio Orbitador: está ahí con o sin Estrella |
+| una **dimensión de la Estrella** | procesamiento en el bus principal, después de la Mezcla principal |
 | un **[Canal](/docs/orbiters/audio-effects/channel)** | el fader de una pista, su Solo, su Mute y sus envíos |
 
 ## El Mundo: una pista de audio, o pistas MIDI
@@ -37,7 +37,7 @@ El Canal de cada dimensión del Mundo tiene un envío a cada dimensión de la Lu
 
 ## La Estrella: el bus principal
 
-El Mundo y el retorno de la Luna se juntan en la **Mezcla principal** de la Estrella. Los efectos propios de la Estrella suenan sobre todo lo que viene después, como inserciones en el bus principal.
+El Mundo y el retorno de la Luna se juntan en la **Mezcla principal**, de camino a la salida: **Mundo + Luna → Mezcla principal → Estrella → Salida**. La Mezcla principal pertenece al Orbitador, así que está ahí antes de que añadas una Estrella, y añadir o quitar la Estrella conserva sus niveles. Los efectos propios de la Estrella suenan sobre todo lo que viene después, como inserciones en el bus principal.
 
 ## Cada dimensión es un rack con tres macros
 

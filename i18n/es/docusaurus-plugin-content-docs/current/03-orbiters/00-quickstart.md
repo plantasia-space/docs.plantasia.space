@@ -10,7 +10,7 @@ sidebar_custom_props:
 
 En cinco minutos vas a construir un pequeño Orbitador de Audio: un reproductor para un audio que eliges, una reverb y un <Term id="axis">eje</Term> que sube la reverb al moverlo. Después lo tocas y lo publicas. Necesitas haber iniciado sesión en Plantasia Space.
 
-Algunos nombres del Studio (módulos, **Map**, **Mappings**) aparecen en inglés en la aplicación; aquí se escriben igual que en pantalla.
+Los nombres de los módulos y de sus controles están en inglés en la aplicación; aquí se escriben igual que en pantalla.
 
 <StepFlow
   groups={[
@@ -42,13 +42,13 @@ Un Orbitador nuevo empieza solo con el **Mundo**: todo lo de este inicio rápido
 
 ## 2. Elige qué toca {#instrument}
 
-El rack vacío pregunta **¿Qué toca este Orbiter?** Elige **Audio**: el Orbitador toca un audio que eliges.
+El rack vacío pregunta **¿Qué toca este Orbitador?** Elige **Audio**: el Orbitador toca un audio que eliges.
 
-![¿Qué toca este Orbiter? Audio o Notas.](/img/orbiters/quickstart/choose-audio-or-notes.jpg)
+![¿Qué toca este Orbitador? Audio o Notas.](/img/orbiters/quickstart/choose-audio-or-notes.jpg)
 
-Pulsa el hueco vacío **Instrument** y elige el **Audio player**.
+Pulsa el hueco vacío **Instrumento** y elige el **Audio player**.
 
-![El hueco Instrument vacío del Mundo I, con Audio player y Granular en Modules that fit here.](/img/orbiters/quickstart/instrument-picker.jpg)
+![El hueco Instrumento vacío del Mundo I, con Audio player y Granular en Módulos que caben aquí.](/img/orbiters/quickstart/instrument-picker.jpg)
 
 El Audio player empieza con el audio que el Studio ya está tocando. Para construir con otro, pulsa **Audio de vista previa** en la cabecera del Audio player (o el botón de audio junto a **Más** del Orbitador) y elige uno. Es solo lo que escuchas mientras construyes: más adelante el Orbitador puede tocar cualquier audio.
 
@@ -60,27 +60,27 @@ El Audio player empieza con el audio que el Studio ya está tocando. Para constr
 
 ## 3. Añade un efecto {#effect}
 
-Pulsa el hueco **Audio effect** después del Audio player. En **One — one-knob modules**, elige **Reverb**: la One Reverb, una reverb entera en una sola perilla, **Amount**. Va en el Mundo I, después del reproductor.
+Pulsa el hueco **Efecto de audio** después del Audio player. En **One — módulos de un solo control**, elige **Reverb**: la One Reverb, una reverb entera en una sola perilla, **Amount**. Va en el Mundo I, después del reproductor.
 
-![El rack del Mundo I: Mappings, el Audio player y después la One Reverb.](/img/orbiters/quickstart/rack-with-effect.jpg)
+![El rack del Mundo I: Mapeos, el Audio player y después la One Reverb.](/img/orbiters/quickstart/rack-with-effect.jpg)
 
 Se carga con Amount en 0 %, así que todavía no oyes ningún cambio: mira [Efectos de audio](/docs/orbiters/audio-effects).
 
 ## 4. Mapéalo a un eje {#map}
 
-1. Pulsa **Map** en la columna **Mappings**. El eje **X** del escenario se pone rojo: es el eje que estás mapeando. Toca **Y** o **Z** en el escenario para mapear uno de esos.
-2. Cada control del rack muestra ahora una etiqueta **map**. Pulsa la de **Amount** de la One Reverb.
+1. Pulsa **Mapear** en la columna **Mapeos**. El eje **X** del escenario se pone rojo: es el eje que estás mapeando. Toca **Y** o **Z** en el escenario para mapear uno de esos.
+2. Cada control del rack muestra ahora una etiqueta **mapear**. Pulsa la de **Amount** de la One Reverb.
 
 El mapeo aparece en la columna como **X · Amount**, con tres valores: **min** (−70 %), **<Term id="equilibrium">equil</Term>** (0 %) y **max** (70 %). Con el eje en reposo, Amount queda en su equilibrio, 0 %: sin reverb. Al mover X hacia un lado entra la sala de la One Reverb; hacia el otro, su placa.
 
-![Modo Map: el eje X en rojo en el escenario, X · Amount en la columna Mappings con min, equil y max, y el Amount de la One Reverb mapeado a X.](/img/orbiters/quickstart/map-to-x.jpg)
+![Modo Mapear: el eje X en rojo en el escenario, X · Amount en la columna Mapeos con min, equil y max, y el Amount de la One Reverb mapeado a X.](/img/orbiters/quickstart/map-to-x.jpg)
 
-Pulsa **Mapping…** para salir del modo Map.
+Pulsa **Mapeando…** para salir del modo Mapear.
 
 <LoopVideo
   src="https://herbarium.plantasia.space/docs/en/media/orbiters/quickstart/map-to-y"
-  caption="Map y después Y en el escenario: Y se pone rojo y el Amount de la One Reverb va a Y. Al mover Y se mueve Amount."
-  label="Modo Map activado, se toca el eje Y en el escenario y se pone rojo, después el Amount de la One Reverb: aparece Y · Amount en la columna Mappings. Al salir del modo Map se mueve Y arriba y abajo y el knob de Amount lo sigue."
+  caption="Mapear y después Y en el escenario: Y se pone rojo y el Amount de la One Reverb va a Y. Al mover Y se mueve Amount."
+  label="Modo Mapear activado, se toca el eje Y en el escenario y se pone rojo, después el Amount de la One Reverb: aparece Y · Amount en la columna Mapeos. Al salir del modo Mapear se mueve Y arriba y abajo y la perilla de Amount lo sigue."
 />
 
 ## 5. Tócalo {#play}
@@ -93,17 +93,17 @@ Pulsa **Reproducir** arriba del escenario y arrastra el eje **X** hacia arriba. 
 
 Abre el paso **Visuales**. Todo tiene ya un aspecto diseñado, así que puedes dejarlo como está y seguir, o cambiarlo:
 
-- **Panel** (2D): los controles del Orbitador en pantalla. Elige un **Theme**, o sus propias fuentes y colores.
+- **Panel** (2D): los controles del Orbitador en pantalla. Elige un **Tema**, o sus propias fuentes y colores.
 - **Ring** (3D): el anillo alrededor del Orbitador, su color y su forma (**Amplitude**, **Radius**, **Tilt**).
-- **Devices**: lo que muestra cada módulo en el panel, su **Screen**, o su **Mapping** mientras un eje lo mueve.
+- **Módulos**: lo que muestra cada módulo en el monitor mientras tocas, su **Pantalla** o su **Mapeo**. El monitor muestra los que están encendidos, en el orden en que los dejas aquí (**Mover antes**, **Mover después**): fila a fila, tres a lo ancho y dos a lo alto. Se ven seis como máximo: apaga uno para mostrar otro.
 
-El Panel y el Ring empiezan **Tied · all bodies**: un mismo aspecto para todo el Orbitador.
+El Panel y el Ring empiezan **Unido · todos los cuerpos**: un mismo aspecto para todo el Orbitador.
 
-![El paso Visuales: el tema, las fuentes y los colores del Panel, el color y la forma del Ring, y el Audio player en Devices.](/img/orbiters/quickstart/visual-step.jpg)
+![El paso Visuales: el tema, las fuentes y los colores del Panel, el color y la forma del Ring, y el Audio player en Módulos.](/img/orbiters/quickstart/visual-step.jpg)
 
 ## 7. Publícalo {#release}
 
-Abre el paso **Publicar**: dale al Orbitador una portada y un **Nombre del Orbiter**, elige quién puede verlo y pulsa **Publicar Orbiter**. Hasta entonces, tu trabajo se guarda solo como borrador. Mira [Publicar](/docs/orbiters/release) y [Editar](/docs/orbiters/edit).
+Abre el paso **Publicar**: dale al Orbitador una portada y un **Nombre del Orbitador**, elige quién puede verlo y pulsa **Publicar Orbitador**. Hasta entonces, tu trabajo se guarda solo como borrador. Mira [Publicar](/docs/orbiters/release) y [Editar](/docs/orbiters/edit).
 
 </Walkthrough>
 
@@ -112,4 +112,6 @@ Abre el paso **Publicar**: dale al Orbitador una portada y un **Nombre del Orbit
 - **Más instrumentos**: el [Sampler](/docs/orbiters/instruments/sampler), o un Orbitador de Notas con [hasta tres instrumentos](/docs/orbiters/instruments/multiple-midi-instruments).
 - **Más efectos**: dónde puede ir un efecto, una dimensión del Mundo (una pista), una Luna (pistas de retorno) o la Estrella (el bus principal), cuando las añades, en [Efectos de audio](/docs/orbiters/audio-effects).
 - **¿Conoces un DAW?** El Mundo, la Luna y la Estrella como pistas, pistas de retorno y el bus principal, en [Orbitadores para quien usa un DAW](/docs/orbiters/for-daw-users).
+- **Tócalo**: cómo abrir y tocar un Orbitador publicado, en [Interactuar](/docs/orbiters/interact).
+- **Haz que toque notas**: secuenciadores, arpegios y acordes antes del instrumento, en [Efectos MIDI](/docs/orbiters/midi-effects).
 - **Más formas de tocar**: [sincroniza](/docs/orbiters/sync) varios Orbitadores con un mismo tempo, o inclina un teléfono con los [Sensores](/docs/orbiters/sensors).

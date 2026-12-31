@@ -216,7 +216,6 @@ export default async function createConfig() {
               sidebarId: 'docsSidebar',
               position: 'left',
               label: 'xPlorer Guide',
-              'aria-label': 'xPlorer Guide',
               className: 'nav-xplorer',
             },
             {
@@ -229,7 +228,6 @@ export default async function createConfig() {
               to: '/whats-new',
               label: "What's new",
               position: 'left',
-              'aria-label': "What's new",
               className: 'nav-whats-new',
             },
             {

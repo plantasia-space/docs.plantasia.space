@@ -45,7 +45,7 @@ Bajo **Lista de audios** hay cinco botones, de izquierda a derecha:
 
 1. **Detallado**: cada audio como una tarjeta completa.
 2. **Compacto**: los audios como mini tarjetas.
-3. **Estudio**: abre la colección en la vista multi-Orbitador (antes te lo pregunta).
+3. **Studio**: abre la colección en la vista multi-Orbitador (antes te lo pregunta).
 4. **Descargar para usar sin conexión**: guarda los audios para tocarlos sin conexión, en MP3
    comprimido (320 kbps) o WAV sin pérdida (16 bits, 44,1 kHz). Solo aparece si la colección permite
    descargas.
@@ -70,7 +70,7 @@ botones **Detallado** y **Compacto**.
 ## Colecciones Mixtas: la vista multi-Orbitador {#mixed}
 
 Una colección Mixta se abre directamente en la vista multi-Orbitador, y una colección de Audios llega
-ahí con su botón **Estudio**. Cada escenario es un Orbitador que toca una carta de la colección.
+ahí con su botón **Studio**. Cada escenario es un Orbitador que toca una carta de la colección.
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/collections/interact/multi-orbiter-view.jpg"

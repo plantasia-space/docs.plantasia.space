@@ -31,8 +31,8 @@ import PlantasiaSymbol from '@site/static/img/sidebar-icons/plantasia-logo.svg';
     </div>
     <div className="col col--4 margin-bottom--lg">
       <a className="card padding--lg cardContainer_node_modules-@docusaurus-theme-classic-lib-theme-DocCard-styles-module" href={useBaseUrl('/docs/orbiters')} style={{ height: '100%', textAlign: 'center', display: 'block' }}>
-        <img src="https://herbarium.plantasia.space/assets/symbols/current/orbiter.svg" className="invert-on-dark" alt="Orbiters" width="100" height="100" />
-        <h3 className="text--center">Orbiters</h3>
+        <img src="https://herbarium.plantasia.space/assets/symbols/current/orbiter.svg" className="invert-on-dark" alt="Orbitadores" width="100" height="100" />
+        <h3 className="text--center">Orbitadores</h3>
       </a>
     </div>
     <div className="col col--4 margin-bottom--lg">

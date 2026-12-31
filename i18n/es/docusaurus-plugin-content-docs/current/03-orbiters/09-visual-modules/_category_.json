@@ -1,0 +1,11 @@
+{
+  "label": "Módulos visuales",
+  "position": 10,
+  "link": {
+    "type": "doc",
+    "id": "index"
+  },
+  "customProps": {
+    "icon": "Palette"
+  }
+}

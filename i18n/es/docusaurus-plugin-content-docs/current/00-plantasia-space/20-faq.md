@@ -23,7 +23,7 @@ sidebar_custom_props:
 
 <details>
   <summary>¿Qué puedo hacer sin cuenta?</summary>
-  <div>Explorar audios, Orbiters y mundos destacados por un tiempo. Para tocarlos o publicar, creá una cuenta gratis.</div>
+  <div>Explorar audios, Orbitadores y mundos destacados por un tiempo. Para tocarlos o publicar, creá una cuenta gratis.</div>
 </details>
 
 <details>
@@ -33,22 +33,22 @@ sidebar_custom_props:
 
 <details>
   <summary>¿Qué puedo publicar?</summary>
-  <div>Audios, Entangled Worlds, Orbiters y Colecciones.</div>
+  <div>Audios, Mundos Entrelazados, Orbitadores y Colecciones.</div>
 </details>
 
 <details>
-  <summary>¿Qué es un Entangled World?</summary>
-  <div>Un mundo de historia, imágenes y datos científicos. La música vive dentro de él, y lo visitás con Orbiters.</div>
+  <summary>¿Qué es un Mundo Entrelazado?</summary>
+  <div>Un mundo de historia, imágenes y datos científicos. La música vive dentro de él, y lo visitás con Orbitadores.</div>
 </details>
 
 <details>
-  <summary>¿Qué es un Orbiter?</summary>
+  <summary>¿Qué es un Orbitador?</summary>
   <div>Una nave espacial que también es un instrumento musical. La armás con módulos, la compartís y tocás música a través de ella.</div>
 </details>
 
 <details>
   <summary>¿Cómo tocan lxs oyentes una publicación?</summary>
-  <div>Dentro de un Orbiter: con los controles en pantalla, inclinando el teléfono, con un controlador MIDI o con datos del exoplaneta del mundo.</div>
+  <div>Dentro de un Orbitador: con los controles en pantalla, inclinando el teléfono, con un controlador MIDI o con datos del exoplaneta del mundo.</div>
 </details>
 
 <details>

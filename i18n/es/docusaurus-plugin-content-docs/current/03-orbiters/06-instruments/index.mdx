@@ -1,0 +1,209 @@
+---
+title: Instrumentos
+sidebar_label: Resumen
+description: "Los instrumentos que hacen el sonido de un Orbitador: reproductores de audio e instrumentos de notas."
+sidebar_position: 0
+sidebar_custom_props:
+  icon: EyeIcon
+---
+
+import { NavigationGrid, NavigationCard } from '@site/src/components/dashboard/NavigationGrid';
+import SignalChain from '@site/src/components/docs/SignalChain';
+import { Layers, CassetteTape, AudioWaveform, Drum, Bell, Atom, Cable, AudioLines, Wheat, Sparkles, Gamepad2 } from 'lucide-react';
+
+Un **instrumento** hace el sonido. Va a la cabeza de la cadena de una <Term id="world-dimension">dimensión del Mundo</Term>: lo que viene
+después (los efectos de audio, el mezclador de la <Term id="star">Estrella</Term>, una <Term id="moon">Luna</Term>) lo oye, y lo que viene antes (un
+generador, los efectos MIDI) le dice qué notas tocar.
+
+<IsoFigure name="orbiters/instruments" label="Un tramo del rack del Orbitador con dos instrumentos: uno con dos carretes, que toca un audio, y otro con un teclado, que toca notas. Solo suena uno de los dos a la vez.">
+  Pasa por encima del rack: la mitad izquierda toca el audio, la derecha toca las notas.
+</IsoFigure>
+
+| En el rack | En un Orbitador |
+|---|---|
+| **La caja con dos carretes** | un instrumento de Audio: toca el audio que eliges |
+| **La caja con un teclado** | un instrumento de Notas: toca las notas que le llegan |
+| **La pantallita** de cada tapa | la pantalla que todo instrumento tiene en su panel |
+| **La caja encendida** | la que suena. Un Orbitador es de Audio o de Notas, nunca de los dos |
+
+<SignalChain
+  highlight={['instrument']}
+  caption="Una dimensión del Mundo. El instrumento convierte en sonido las notas, o el audio que eliges."
+/>
+
+## Audio o Notas {#audio-or-notes}
+
+Lo que tiene el Mundo **I** decide qué tipo de Orbitador estás construyendo:
+
+| | El Mundo I toca… | Mundo II y III | Instrumentos |
+|---|---|---|---|
+| **Orbitador de Audio** | el audio que eliges, en el **Audio player** o en **Granular** | efectos de audio que le dan forma | uno |
+| **Orbitador de Notas** | un instrumento de notas, como el **Sampler**, el **Subtractive synth** o el **FM synth** | un instrumento de notas más en cada uno, si quieres | hasta tres |
+
+:::note[Audio o Notas, nunca los dos]
+
+Un Orbitador es de un tipo o del otro. Reemplazar el instrumento del Mundo I por uno del otro tipo cambia el Orbitador, y el Studio pregunta antes. Mira [Varios instrumentos MIDI](/docs/orbiters/instruments/multiple-midi-instruments) para saber cómo un Orbitador de Notas toca dos o tres instrumentos a la vez.
+
+:::
+
+<LoopVideo
+  src="https://herbarium.plantasia.space/docs/en/media/orbiters/instruments/switch-to-notes"
+  caption="Reemplazar por → Sampler en el Audio player del Mundo I. El Studio pregunta antes; Cambiar a Notas pone el Sampler en su lugar, con un hueco de entrada MIDI delante."
+  label="Se abre el menú del módulo Audio player, se elige Reemplazar por y después Sampler, aparece la pregunta ¿Cambiar a Notas? y se pulsa Cambiar a Notas; el Sampler carga en el Mundo I en lugar del Audio player."
+/>
+
+## Lo que comparten todos los instrumentos
+
+- **Se construye en el Studio.** Elígelo en el paso **Audio**, o en el selector de módulos de una
+  dimensión del Mundo.
+- **Sus perillas se mapean al Orbitador.** Cualquier perilla o interruptor puede seguir a un <Term id="axis">eje</Term> (X, Y, Z) o a un botón de encendido, con
+  su propio mínimo, <Term id="equilibrium">equilibrio</Term> y máximo. Mira [Editar](/docs/orbiters/edit).
+- **Muestra su sonido en una pantalla.** Cada instrumento tiene una pantallita en su panel; lo que dibuja
+  se explica en la página del instrumento.
+- **Un instrumento de notas toca las notas que le llegan**, sean de las teclas, de MIDI, del piano roll o de un
+  secuenciador. En la cadena va después del generador y de los efectos MIDI, y antes de los efectos de audio.
+
+### Envolventes {#envelopes}
+
+Una envolvente se dibuja encima de sus perillas: **Attack**, **Decay**, **Sustain** y **Release**. Arrastra un
+punto, o escribe un valor debajo. Attack, Decay y Release se pueden **curvar** por separado: el pequeño tirador
+hueco en el centro de un tramo inclinado es su curva. Arrástralo a través del tramo, de **−100 %** a
+**+100 %**: **+** es rápido al principio (una subida rápida, una caída rápida y una cola larga), **−** es lento (un
+crecimiento, una caída que aguanta antes de irse). Haz doble clic en un tirador para enderezarlo. Una curva se
+puede mapear a un eje como cualquier otro control.
+
+### LFO y Voice {#lfo-and-voice}
+
+La mayoría de los instrumentos de notas tienen estos dos grupos, plegados al principio:
+
+- **LFO**: una onda lenta que mueve cosas por sí sola, uno de los
+  [LFO](/docs/orbiters/interact#an-lfo-in-a-module) del Orbitador. El menú de la pestaña elige cuál (el
+  X de la dimensión del instrumento al cargar; un segundo LFO, el Y), y el hexágono de la pestaña lo enciende
+  y lo apaga. **Rate in** (Hz, Beats o un valor del Mundo), **Rate**, **Shape** y **Depth** son de ese
+  LFO: gíralos y todo lo que lo lee cambia también, incluido un eje. **Amount** es del
+  instrumento: cuánto de él pasa. Lo que mueve se decide en la [Matrix](#the-matrix).
+- **Voice**: **Voices** (cuántas notas suenan a la vez, 1 … 16), **Mono** (una nota cada vez) y
+  **Legato** (con Mono, una nota tocada sobre otra retenida se desliza hasta ella sin un nuevo ataque, durante
+  **Glide**).
+
+### En una sala
+
+Todos en una sala oyen las mismas notas y el mismo sonido, incluidos los LFO: son del
+Orbitador, en la misma fase para todos. Solo el ruido puede variar un poco entre jugadores. El pitch bend, la
+presión y la rueda de modulación se quedan en el dispositivo que los toca.
+
+## Todos los instrumentos
+
+<NavigationGrid>
+  <NavigationCard
+    href="/docs/orbiters/instruments/multiple-midi-instruments"
+    label="Varios instrumentos MIDI"
+    icon={<Layers />}
+    description="Audio o Notas, y hasta tres instrumentos de notas en un Orbitador."
+  />
+  <NavigationCard
+    href="/docs/orbiters/instruments/audio-player"
+    label="Audio player"
+    icon={<CassetteTape />}
+    description="Toca el audio que eliges. Velocidad, tono y carácter, todo mapeable."
+  />
+  <NavigationCard
+    href="/docs/orbiters/instruments/sampler"
+    label="Sampler"
+    icon={<AudioWaveform />}
+    description="Instrumentos reales grabados bajo las teclas: piano, marimba, percusión."
+  />
+  <NavigationCard
+    href="/docs/orbiters/instruments/hybrid-drum-synth"
+    label="Hybrid drum synth"
+    icon={<Drum />}
+    description="Una batería sintetizada: dieciséis pads de once tipos, que se intercambian en la pantalla del kit."
+  />
+  <NavigationCard
+    href="/docs/orbiters/instruments/pitched-percussion"
+    label="Pitched percussion"
+    icon={<Bell />}
+    description="Una baqueta que golpea un cuerpo: marimba, vibráfono, glockenspiel, kalimba, campanas tubulares, cuenco."
+  />
+  <NavigationCard
+    href="/docs/orbiters/instruments/fm-synth"
+    label="FM synth"
+    icon={<Atom />}
+    description="Cuatro operadores y ocho algoritmos: pianos eléctricos, campanas, bajos, órganos."
+  />
+  <NavigationCard
+    href="/docs/orbiters/instruments/analog-synth"
+    label="Analog synth"
+    icon={<Cable />}
+    description="Dos caminos completos en una voz: sync, ring y AM, dos filtros en serie o en paralelo."
+  />
+  <NavigationCard
+    href="/docs/orbiters/instruments/analog-drum-synth"
+    label="Analog drum synth"
+    icon={<AudioLines />}
+    description="Una caja de ritmos cuyos dieciséis pads son cada uno un pequeño sinte; ponles nombre y tócalos desde un Drum sequencer."
+  />
+  <NavigationCard
+    href="/docs/orbiters/instruments/subtractive-synth"
+    label="Subtractive synth"
+    icon={<Wheat />}
+    description="Un oscilador, un sub y ruido hacia un filtro pasa-bajos: el camino más corto a un bajo, un lead o un pad."
+  />
+  <NavigationCard
+    href="/docs/orbiters/instruments/8-bit-synth"
+    label="8-bit synth"
+    icon={<Gamepad2 />}
+    description="El chip de sonido del Commodore 64: leads de pulso, acordes de chip, sync y ring, baterías de ruido, un filtro y un realce analógico."
+  />
+  <NavigationCard
+    href="/docs/orbiters/instruments/granular"
+    label="Granular"
+    icon={<Sparkles />}
+    description="Tu audio como una nube de granos: momentos congelados, destellos, loops dispersos."
+  />
+</NavigationGrid>
+
+## La Matrix {#the-matrix}
+
+La **Matrix** es donde dices qué mueve una perilla: la velocity, la rueda de modulación, un LFO. La comparten el Sampler, el
+Subtractive synth, el FM synth, el Analog synth, el Wavetable synth y Pitched percussion:
+es un grupo del panel que empieza plegado. Es una cuadrícula: arriba, lo que mueve; a un lado, lo que se
+mueve; en cada celda, una cantidad.
+
+Tiene dos pestañas:
+
+- **Modulation**: arriba, los LFO y las envolventes propias del instrumento. Un instrumento que no tiene ninguno
+  (Pitched percussion) no tiene esta pestaña.
+- **MIDI**: lo que tocas, las mismas seis columnas en todos los instrumentos.
+
+| Columna | Qué lee |
+|---|---|
+| **Vel** | La velocity de la nota. |
+| **Key** | Dónde está la nota en el teclado, alrededor de C3. |
+| **PB** | La rueda de pitch bend. |
+| **Press** | La presión del teclado (aftertouch de canal). |
+| **Mod** | La rueda de modulación. |
+| **Rand** | Un valor sacado al azar una vez para cada nota. |
+
+**Una celda.** Un punto significa que no hay nada conectado. Arrastra una celda a la izquierda o a la derecha para poner una cantidad de
+**−100 %** a **+100 %** (mantén Mayús para pasos más finos), o usa las flechas; un doble clic la devuelve
+a su sitio. La flecha de la celda apunta hacia donde va la cantidad. **Key › Cutoff** al 100 % sigue el
+teclado exactamente. Todas las celdas de una fila se suman a su perilla, y el resultado nunca sale del rango de la perilla.
+
+**Las filas.** Una pestaña se abre corta: las pocas filas principales del instrumento, y toda fila que tenga una cantidad.
+Gira una perilla del instrumento con la Matrix abierta y aparece su fila, si la tiene. Una
+fila que dejas vacía ya no está la próxima vez que abres el Orbitador. La etiqueta de una fila se rellena hasta donde está su
+perilla, así que puedes leer el punto de partida junto a las cantidades.
+
+Hay tres tipos de fila que solo están en la pestaña MIDI (el Wavetable synth no tiene fila Vibrato ni Level: ese trabajo lo hacen sus LFO y sus filas Gain):
+
+- **Pitch** guarda el pitch bend: **PB › Pitch** descansa en **16.7 %**, dos semitonos. Ponlo a 0 y
+  la rueda deja de doblar el tono; otra celda de PB hace que mueva otra cosa.
+- **Vibrato** es el vibrato propio del instrumento, fijo a 5.5 Hz. **Mod › Vibrato** descansa en 50 %, así que
+  la rueda de modulación hace algo en un instrumento recién puesto. **Level** es el nivel de la nota.
+- **LFO** (o **LFO 1** y **LFO 2**) es la perilla **Amount** de ese LFO, que escala todo lo que el LFO
+  mueve. Con Amount al 0 % y **Mod › LFO** al 100 %, la rueda hace entrar al LFO. Solo PB, Press
+  y Mod llegan a una fila LFO.
+
+Como cualquier número, una celda puede ir en un <Term id="axis">eje</Term> en el modo **Mapear** del Studio: entonces el eje decide *cuánto*
+mueve la fuente su fila.

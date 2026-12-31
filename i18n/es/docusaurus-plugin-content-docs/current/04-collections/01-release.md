@@ -59,7 +59,13 @@ en listados ni en búsquedas.
   a todo el mundo, con el rol que elijas (al principio, Visualizar). Entonces también puede aparecer
   en listados públicos y en búsquedas. Solo quien es dueñx puede cambiar el Acceso general.
 
-### 6. Publicar
+### 6. Licencia
+
+Elige **Creative Commons BY 4.0** o, con **No Comercial** activado, **BY-NC 4.0**. La licencia cubre
+tu curaduría: el título, la portada, el texto y el orden. Cada elemento conserva su propia licencia. Solo quien es
+dueñx puede cambiarla. Mira [Licencias](/docs/plantasia-space/sharing#licences).
+
+### 7. Publicar
 
 Pulsa **Publicar** cuando esté lista. Una vez publicada, la colección ya no se guarda sola: publica
 tus cambios con el mismo botón, **Publicar**.

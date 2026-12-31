@@ -1,0 +1,67 @@
+---
+title: Efectos MIDI
+sidebar_label: Resumen
+description: Los módulos que crean y transforman las notas antes de que lleguen al instrumento de un Orbitador.
+sidebar_position: 0
+sidebar_custom_props:
+  icon: EyeIcon
+---
+
+import { NavigationGrid, NavigationCard } from '@site/src/components/dashboard/NavigationGrid';
+import SignalChain from '@site/src/components/docs/SignalChain';
+import { Activity, Dices, Grid3x3, Piano, Repeat, Ruler, Signal, KeyboardMusic, MoveVertical, ListMusic, Footprints, Move3d, Sparkles } from 'lucide-react';
+
+Los **efectos MIDI** trabajan con notas, no con sonido. Van **antes** del instrumento, así que deciden qué
+toca: qué notas, cuándo y con cuánta fuerza. Pertenecen a un Orbitador de Notas (un Orbitador que toca notas con un sinte o el Sampler, no un
+audio).
+
+<IsoFigure name="orbiters/midi-effects" label="Un tramo del rack del Orbitador con un tambor de púas, una caja con una cuadrícula de notas y una caja con un teclado. Una nota sale del tambor, pasa a otra fila de la cuadrícula y una tecla la toca.">
+  Pasa por encima del rack para seguir una nota.
+</IsoFigure>
+
+| En el rack | En un Orbitador |
+|---|---|
+| **El tambor de púas**, que gira solo | un generador: crea notas por su cuenta, así que va el primero de la cadena |
+| **La caja con la cuadrícula** | un efecto MIDI: la nota entra en una fila y sale en otra |
+| **La caja con un teclado** | el instrumento, que toca lo que le llega |
+
+<SignalChain
+  highlight={['generator', 'midi']}
+  caption="Los generadores crean notas; los efectos MIDI las transforman; el instrumento toca el resultado."
+/>
+
+## Generadores y efectos MIDI
+
+Hay dos clases, y el orden es siempre el mismo:
+
+1. **Un generador** crea notas por su cuenta, así que va el primero de la cadena: el **Drum sequencer**, el
+   **Arpeggiator**, el **Step sequencer**, **Axis notes**. Una dimensión tiene como máximo uno.
+2. **Los efectos MIDI** transforman las notas que les llegan, de un generador, de las teclas, de un equipo MIDI o
+   del piano roll: **Note echo**, **Velocity**, **Note length**, **Random**, **Chord**, **Scale**, **Pitch**. El **MIDI
+   monitor** no cambia nada: muestra lo que le llega.
+
+Los ecos y las repeticiones caen exactamente en el pulso.
+
+:::tip[Los efectos MIDI cargan neutros]
+
+Añadir uno no cambia nada hasta que mueves algo: súbelo mientras tocas. Scale sujeta las notas a la tonalidad del Orbitador en cuanto tiene una. Los generadores son la excepción: el Step sequencer suena en cuanto lo añades, y el Arpeggiator en cuanto mantienes una tecla.
+
+:::
+
+## Todos los efectos MIDI
+
+<NavigationGrid>
+  <NavigationCard href="/docs/orbiters/midi-effects/drum-sequencer" label="Drum sequencer" icon={<Grid3x3 />} description="Un controlador de pads para patrones de batería: hasta 32 ritmos y FX en tiempo real." />
+  <NavigationCard href="/docs/orbiters/midi-effects/arpeggiator" label="Arpeggiator" icon={<ListMusic />} description="Las notas que mantienes, una tras otra a tiempo: trece órdenes, octavas, una cuadrícula de ritmo." />
+  <NavigationCard href="/docs/orbiters/midi-effects/step-sequencer" label="Step sequencer" icon={<Footprints />} description="Dibuja una línea de hasta 32 pasos y suena a tiempo: 16 patrones, probabilidad, ritmos uniformes." />
+  <NavigationCard href="/docs/orbiters/midi-effects/axis-notes" label="Axis notes" icon={<Move3d />} description="Toca melodías moviéndote: un eje recorre un rango de la tonalidad y cada nota nueva cae en el pulso." />
+  <NavigationCard href="/docs/orbiters/midi-effects/latent-space" label="Latent space" icon={<Sparkles />} description="Toca loops creados por modelos entrenados: una batería o una melodía que se transforman al mover los ejes." />
+  <NavigationCard href="/docs/orbiters/midi-effects/note-echo" label="Note echo" icon={<Repeat />} description="Cada nota otra vez después de un tiempo, más floja o más fuerte, subiendo o bajando." />
+  <NavigationCard href="/docs/orbiters/midi-effects/velocity" label="Velocity" icon={<Signal />} description="Cambia con cuánta fuerza suena cada nota: curva, suelo, azar." />
+  <NavigationCard href="/docs/orbiters/midi-effects/note-length" label="Note length" icon={<Ruler />} description="Una duración nueva para cada nota, notas al soltar la tecla o un acorde que se mantiene hasta el siguiente." />
+  <NavigationCard href="/docs/orbiters/midi-effects/random" label="Random" icon={<Dices />} description="Mueve notas arriba o abajo al azar, por octavas o dentro de la tonalidad." />
+  <NavigationCard href="/docs/orbiters/midi-effects/chord" label="Chord" icon={<Piano />} description="Cada nota se convierte en un acorde: un juego con uno para cada nota de la octava, o construido en la tonalidad." />
+  <NavigationCard href="/docs/orbiters/midi-effects/scale" label="Scale" icon={<KeyboardMusic />} description="Mantén las notas en una tonalidad: las de fuera pasan a la escala, o no suenan." />
+  <NavigationCard href="/docs/orbiters/midi-effects/pitch" label="Pitch" icon={<MoveVertical />} description="Transpón en semitonos o en grados de la tonalidad, y mantén las notas dentro de un rango." />
+  <NavigationCard href="/docs/orbiters/midi-effects/midi-monitor" label="MIDI monitor" icon={<Activity />} description="Mira las notas, el acorde, el bend y cada mensaje que llega a este punto; dos de ellos muestran el antes y el después." />
+</NavigationGrid>

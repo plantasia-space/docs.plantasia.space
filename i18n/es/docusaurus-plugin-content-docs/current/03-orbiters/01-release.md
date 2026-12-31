@@ -23,7 +23,7 @@ Orbitador nuevo es qué toca: un **Audio** o **Notas**.
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/orbiters/release/new-orbiter-what-does-it-play.jpg"
-  alt="Un Orbitador nuevo en el Studio, en el paso Audio: el Orbitador en su escenario y, debajo, la pregunta ¿Qué toca este Orbiter?, con Audio y Notas."
+  alt="Un Orbitador nuevo en el Studio, en el paso Audio: el Orbitador en su escenario y, debajo, la pregunta ¿Qué toca este Orbitador?, con Audio y Notas."
   width={640}
 />
 
@@ -35,7 +35,7 @@ construyes es solo para escuchar: no vincula el Orbitador a ese audio.
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/orbiters/release/release-step.jpg"
-  alt="El paso Publicar del Orbitador Willow: la portada en su hexágono, el Nombre del Orbiter, la Descripción, Colaboración con Agregar xPlorers y Acceso general, y el botón Publicar Orbiter."
+  alt="El paso Publicar del Orbitador Willow: la portada en su hexágono, el Nombre del Orbitador, la Descripción, Colaboración con Agregar xPlorers y Acceso general, y el botón Publicar Orbitador."
   width={420}
   dots={[[1, 16, 11.7], [2, 24.5, 44.5], [3, 21.5, 51.1], [4, 32.5, 70], [5, 67, 96.1]]}
 />
@@ -46,7 +46,7 @@ Sube una imagen que identifique a tu Orbitador, o pulsa el botón de regenerar, 
 del hexágono, para obtener una imagen de dominio público. Las portadas de los Orbitadores se
 muestran en un **marco hexagonal**.
 
-### 2. Nombre del Orbiter
+### 2. Nombre del Orbitador
 
 Un nombre único para tu Orbitador en Plantasia Space. Si te hace falta un punto de partida, el menú
 y el botón justo encima del nombre sacan uno de una planta, un animal o un hongo (**Plantae**,
@@ -68,7 +68,13 @@ en listados ni en búsquedas.
   Orbitador a todo el mundo, con el rol que elijas (al principio, Visualizar). Entonces también puede
   aparecer en listados públicos y en búsquedas. Solo quien es dueñx puede cambiar el Acceso general.
 
-### 5. Publicar Orbiter
+### 5. Licencia
 
-Pulsa **Publicar Orbiter** cuando esté listo. Una vez publicado, puedes tocar el Orbitador con
+Un Orbitador se publica con **Creative Commons BY 4.0**: otras personas pueden usarlo y adaptarlo si te
+dan crédito. Activa **No Comercial** para que sea **BY-NC 4.0**, que además excluye el uso comercial.
+Solo quien es dueñx puede cambiarla. Mira [Licencias](/docs/plantasia-space/sharing#licences).
+
+### 6. Publicar Orbitador
+
+Pulsa **Publicar Orbitador** cuando esté listo. Una vez publicado, puedes tocar el Orbitador con
 distintos audios y Mundos Entrelazados. Los cambios posteriores se publican con **Publicar Cambios**.

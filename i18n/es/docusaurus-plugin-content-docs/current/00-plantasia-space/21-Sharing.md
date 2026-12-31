@@ -9,7 +9,7 @@ sidebar_custom_props:
 (v1.0)
 
 :::info
-El audio publico puede usar Mundos, Orbiters y Colecciones privadas o compartidas.
+El audio publico puede usar Mundos, Orbitadores y Colecciones privadas o compartidas.
 La visibilidad del audio es la regla principal para compartir.
 :::
 
@@ -18,7 +18,7 @@ La visibilidad del audio es la regla principal para compartir.
 plantasia space usa dos modelos simples para controlar el acceso y la colaboracion:
 
 - **El audio usa un modelo de visibilidad (audiencia)**: enfocado en escucha y permisos de publicacion
-- **Los Mundos, Orbiters y Colecciones usan un modelo de privacidad de colaboracion**: enfocado en edicion, publicacion y trabajo en equipo
+- **Los Mundos, Orbitadores y Colecciones usan un modelo de privacidad de colaboracion**: enfocado en edicion, publicacion y trabajo en equipo
 
 ## Visibilidad del audio (audiencia)
 
@@ -30,7 +30,7 @@ Cuando publicas audio, eliges quien puede reproducirlo y descubrirlo:
 
 Esto controla la reproduccion y distribucion.
 
-## Permisos de Mundo Entrelazado, Orbiter y Coleccion
+## Permisos de Mundo Entrelazado, Orbitador y Coleccion
 
 Estos usan un modelo de colaboracion para definir:
 
@@ -70,7 +70,7 @@ Este modelo esta optimizado para colaboracion, aportes y creacion compartida.
 
 ## Comportamiento importante
 
-- El audio publico puede usar Mundos, Orbiters y Colecciones privadas o compartidas
+- El audio publico puede usar Mundos, Orbitadores y Colecciones privadas o compartidas
 - La visibilidad del audio controla quien puede escucharlo y descubrirlo
 - La privacidad de la entidad controla los derechos de colaboracion y acceso directo
 
@@ -87,7 +87,7 @@ Otras personas no podran abrir, editar ni publicar dentro de ese Mundo a menos q
 ### Regla simple para recordar
 
 **El audio controla quien escucha.**  
-**Mundos, Orbiters y Colecciones controlan quien colabora y publica.**
+**Mundos, Orbitadores y Colecciones controlan quien colabora y publica.**
 
 :::info
 Audio = switch maestro de visibilidad
@@ -102,7 +102,7 @@ visita desde la historia y otra desde el enlace copiado se cuentan por separado.
 
 - Un enlace corto es solo una puerta. La página conserva su dirección y sus permisos: quien lo abre
   ve únicamente lo que le permiten la [visibilidad del audio](#visibilidad-del-audio-audiencia) o los
-  [permisos de la entidad](#permisos-de-mundo-entrelazado-orbiter-y-coleccion).
+  [permisos de la entidad](#permisos-de-mundo-entrelazado-orbitador-y-coleccion).
 - La página se abre en el idioma de cada persona, así que el mismo enlace sirve para todo el mundo.
 - Si la obra ya no existe o el código está mal escrito, se abre la página de inicio.
 - Si no se puede crear el enlace corto (la obra todavía no está publicada, o no tienes conexión),

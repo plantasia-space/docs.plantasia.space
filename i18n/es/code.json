@@ -458,6 +458,23 @@
     "message": "Pausar video",
     "description": "Button on a short looping docs video that pauses it"
   },
+  "copyMarkdown.copy": {
+    "message": "Copiar como Markdown"
+  },
+  "copyMarkdown.copied": {
+    "message": "Copiado"
+  },
+  "copyMarkdown.failed": {
+    "message": "No se pudo copiar"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(se abre en una pestaña nueva)",
+    "description": "The ARIA label for the external link icon"
+  },
+  "theme.blog.post.imageSource": {
+    "message": "Fuente",
+    "description": "The link to where a post's cover image comes from"
+  },
   "orchidea.prompt.looking": {
     "message": "¿Qué estás buscando?"
   },

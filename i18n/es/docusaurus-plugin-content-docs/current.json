@@ -3,28 +3,32 @@
     "message": "Next",
     "description": "The label for version current"
   },
-  "sidebar.xplorerGuidesSidebar.category.Orbiters": {
-    "message": "Orbiters",
-    "description": "The label for category Orbiters in sidebar xplorerGuidesSidebar"
+  "sidebar.docsSidebar.category.Entangled Worlds": {
+    "message": "Mundos Entrelazados",
+    "description": "The label for category Entangled Worlds in sidebar docsSidebar"
   },
-  "sidebar.xplorerGuidesSidebar.category.Orbiters.link.generated-index.description": {
-    "message": "Learn more about Orbiters.",
-    "description": "The generated-index page description for category Orbiters in sidebar xplorerGuidesSidebar"
+  "sidebar.docsSidebar.category.Orbiters": {
+    "message": "Orbitadores",
+    "description": "The label for category Orbiters in sidebar docsSidebar"
   },
-  "sidebar.xplorerGuidesSidebar.category.Ent Cards": {
-    "message": "Ent Cards",
-    "description": "The label for category Ent Cards in sidebar xplorerGuidesSidebar"
+  "sidebar.docsSidebar.category.Collections": {
+    "message": "Colecciones",
+    "description": "The label for category Collections in sidebar docsSidebar"
   },
-  "sidebar.xplorerGuidesSidebar.category.Ent Cards.link.generated-index.description": {
-    "message": "Learn more about ENT Cards.",
-    "description": "The generated-index page description for category Ent Cards in sidebar xplorerGuidesSidebar"
+  "sidebar.docsSidebar.category.Instruments": {
+    "message": "Instrumentos",
+    "description": "The label for category Instruments in sidebar docsSidebar"
   },
-  "sidebar.xplorerGuidesSidebar.category.plantasia.space": {
-    "message": "Plantasia Space",
-    "description": "The label for category Plantasia Space in sidebar xplorerGuidesSidebar"
+  "sidebar.docsSidebar.category.Audio effects": {
+    "message": "Efectos de audio",
+    "description": "The label for category Audio effects in sidebar docsSidebar"
   },
-  "sidebar.xplorerGuidesSidebar.category.plantasia.space.link.generated-index.description": {
-    "message": "Learn more.",
-    "description": "The generated-index page description for category plantasia.space in sidebar xplorerGuidesSidebar"
+  "sidebar.docsSidebar.category.MIDI effects": {
+    "message": "Efectos MIDI",
+    "description": "The label for category MIDI effects in sidebar docsSidebar"
+  },
+  "sidebar.docsSidebar.category.Visual modules": {
+    "message": "Módulos visuales",
+    "description": "The label for category Visual modules in sidebar docsSidebar"
   }
 }

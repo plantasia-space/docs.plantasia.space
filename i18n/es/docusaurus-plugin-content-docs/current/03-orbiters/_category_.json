@@ -1,1 +1,11 @@
-{"label": "Orbiters", "position": 4, "link": {"type": "generated-index", "description": "Roles and community."}, "customProps": {"icon": "OrbiterIcon"}}
+{
+  "label": "Orbitadores",
+  "position": 4,
+  "link": {
+    "type": "doc",
+    "id": "index"
+  },
+  "customProps": {
+    "icon": "OrbiterIcon"
+  }
+}

@@ -273,7 +273,13 @@ En **Acceso general**, deja el mundo **Restringido** o ábrelo a **Cualquiera co
 
 Debajo de Colaboración, **Publicar la historia como audio** une los capítulos con voz en un Audio. Mira [La historia como audio](./05-story-audio.md).
 
-### 12. Preparación del mundo {#readiness}
+### 12. Licencia {#licence}
+
+Un Mundo se publica con **Creative Commons BY 4.0**: otras personas pueden usarlo y adaptarlo si te dan
+crédito. Activa **No Comercial** para que sea **BY-NC 4.0**, que además excluye el uso comercial. Los Clips
+hechos a partir del Mundo toman su licencia. Solo quien es titular del mundo puede cambiarla. Mira [Licencias](/docs/plantasia-space/sharing#licences).
+
+### 13. Preparación del mundo {#readiness}
 
 La lista muestra lo que le falta al mundo. Un paso al que le falta algo tiene su propio botón **Ir a**.
 
@@ -289,6 +295,6 @@ Si un capítulo no tiene texto, la lista lo nombra, e **Ir a Historia** lo abre.
 
 Los **Elementales** y una **Portada** se recomiendan, pero no son obligatorios.
 
-### 13. Publicar {#release}
+### 14. Publicar {#release}
 
 Selecciona **Publicar Mundo Entrelazado** cuando quieras que otras personas exploren y usen el mundo. Después, el botón dice **Publicar cambios**: mira [Editar](./02-edit.md).

@@ -11,7 +11,7 @@ Las palabras que usamos en Plantasia Space, de la A a la Z.
 ## A
 
 ### Afinación {#tuning}
-Lo que decide cómo de aguda suena cada tecla de un Orbiter de notas. [Afinaciones](/docs/orbiters/tunings)
+Lo que decide cómo de aguda suena cada tecla de un Orbitador de notas. [Afinaciones](/docs/orbiters/tunings)
 
 ### Archivo {#file}
 El archivo de sonido del borrador de un audio o de una de sus versiones: el que subiste, y el WAV y el MP3 que se hacen a partir de él para reproducirlo. [Publicar un audio](/docs/audios/release)
@@ -41,13 +41,16 @@ Las especies de un lugar que producen sonido y forman juntas la parte viva de su
 ### Comunidad aural {#aural-community}
 Una comunidad con quien escucha en el centro, como creador: música y sonido que cambian siempre, hechos entre artistas, oyentes y la plataforma, para que cada escucha sea única. Fuente: <a href="https://archive.org/details/comunidad-aural-independent-v-1/mode/2up" target="_blank" rel="noopener noreferrer">Comunidad Aural, Maar</a>.
 
+### Cuadrícula de lanzamiento {#launch-grid}
+La cuadrícula que esperan los inicios, saltos y cambios de un Orbitador para caer en una línea de compás. Se elige junto a SYNC: **Ninguna**, 1 compás, 4 compases, etc. [Sincronización](/docs/orbiters/sync)
+
 ### Cuerpo {#body}
-Una de las tres partes de un Orbiter: el **Mundo**, la **Estrella** y la **Luna**. Cada una tiene su propio rack de módulos, en hasta tres dimensiones.
+Una de las tres partes de un Orbitador: el **Mundo**, la **Estrella** y la **Luna**. Cada una tiene su propio rack de módulos, en hasta tres dimensiones.
 
 ## D
 
 ### Dimensión de Mundo {#world-dimension}
-Una de las tres cadenas de Mundo de un Orbiter, **I**, **II** y **III**, cada una con sus propios módulos y su manera de mapear X, Y y Z. Lo que toca el Mundo I (un audio o notas) decide si el Orbiter es de Audio o de Notas. [Audio o Notas](/docs/orbiters/instruments)
+Una de las tres cadenas de Mundo de un Orbitador, **I**, **II** y **III**, cada una con sus propios módulos y su manera de mapear X, Y y Z. Lo que toca el Mundo I (un audio o notas) decide si el Orbitador es de Audio o de Notas. [Audio o Notas](/docs/orbiters/instruments)
 
 ## E
 
@@ -55,7 +58,7 @@ Una de las tres cadenas de Mundo de un Orbiter, **I**, **II** y **III**, cada un
 Un tipo de audio: sonidos breves como golpes, foley y señales. Mira **Música** para los demás tipos.
 
 ### Eje {#axis}
-Uno de los tres controles de interpretación de un Orbiter: **X**, **Y** y **Z**. Al mover un eje se mueven todos los controles mapeados a él, cada uno entre su propio mínimo, equilibrio y máximo. Se mueven en pantalla, inclinando un teléfono o con un LFO. [Mapear un control a un eje](/docs/orbiters/quickstart#map)
+Uno de los tres controles de interpretación de un Orbitador: **X**, **Y** y **Z**. Al mover un eje se mueven todos los controles mapeados a él, cada uno entre su propio mínimo, equilibrio y máximo. Se mueven en pantalla, inclinando un teléfono o con un LFO. [Mapear un control a un eje](/docs/orbiters/quickstart#map)
 
 ### ENT (Entangled Token) {#ent}
 Un objeto que es físico y digital a la vez: una pieza física única y un registro digital único (un NFT), unidos por un certificado de autenticidad. Cada ENT apoya un proyecto hermano que ayuda a la biodiversidad o al bienestar de quienes habitan la Tierra.
@@ -64,15 +67,15 @@ Un objeto que es físico y digital a la vez: una pieza física única y un regis
 El valor que toma un control mapeado mientras su eje descansa en el centro, entre su **mínimo** y su **máximo**. Ponlo en el valor neutro del módulo (Dry/wet 0 %, Amount 0) y un eje en reposo no cambia nada.
 
 ### Estrella {#star}
-El cuerpo del Orbiter en el bus principal: después de que el **Main mix** combina el Mundo y el retorno de la Luna, los efectos de la Estrella suenan sobre todo. [Tres lugares para un efecto](/docs/orbiters/audio-effects)
+El cuerpo del Orbitador en el bus principal: después de que la **Mezcla principal** combina el Mundo y el retorno de la Luna, los efectos de la Estrella suenan sobre todo. [Tres lugares para un efecto](/docs/orbiters/audio-effects)
 
 ## L
 
 ### LFO {#lfo}
-Una de las ondas lentas de un Orbiter que mueven cosas por sí solas, tres por dimensión (1cX … 3cZ). Los ejes y los módulos las comparten: un LFO ajustado una vez mueve todo lo que lo lee. [El Cosmic LFO](/docs/orbiters/interact#cosmic-lfo)
+Una de las ondas lentas de un Orbitador que mueven cosas por sí solas, tres por dimensión (1cX … 3cZ). Los ejes y los módulos las comparten: un LFO ajustado una vez mueve todo lo que lo lee. [El Cosmic LFO](/docs/orbiters/interact#cosmic-lfo)
 
 ### Luna {#moon}
-Un cuerpo del Orbiter que funciona como **envío y retorno**: el Mundo se envía a ella y solo devuelve su efecto, que el Main mix suma al sonido seco. Aquí vive una reverb o un delay compartido por todo el Orbiter. [Tres lugares para un efecto](/docs/orbiters/audio-effects)
+Un cuerpo del Orbitador que funciona como **envío y retorno**: el Mundo se envía a ella y solo devuelve su efecto, que la Mezcla principal suma al sonido seco. Aquí vive una reverb o un delay compartido por todo el Orbitador. [Tres lugares para un efecto](/docs/orbiters/audio-effects)
 
 ## M
 
@@ -92,8 +95,8 @@ Una conexión inalámbrica de corto alcance entre dispositivos. Las Cartas ENT l
 
 ## O
 
-### Orbiter {#orbiter}
-Una nave espacial que también es un instrumento musical: toca un audio o notas a través de sus módulos, y la tocas con sus ejes, tu teléfono o un controlador MIDI. [Orbiters](/docs/orbiters)
+### Orbitador {#orbiter}
+Una nave espacial que también es un instrumento musical: toca un audio o notas a través de sus módulos, y la tocas con sus ejes, tu teléfono o un controlador MIDI. [Orbitadores](/docs/orbiters)
 
 ## P
 
@@ -104,23 +107,18 @@ La palabra que usamos en lugar de «naturaleza». En muchas culturas, naturaleza
 El sonido de un lugar tal como las personas lo escuchan y lo entienden. Puede ser un lugar real o uno imaginado, como una composición. Fuente: <a href="https://www.sfu.ca/sonic-studio-webdav/handbook/Soundscape.html" target="_blank" rel="noopener noreferrer">Truax, Handbook for Acoustic Ecology</a>. En Plantasia Space también es un tipo de audio, junto a **Música**, **Efecto de sonido** y **Palabra hablada**: una grabación del sonido de un lugar.
 
 ### Plantasia Space {#plantasia-space}
-Una plataforma de música regenerativa. Publicas audios, los colocas en Mundos Entrelazados y los tocas con Orbiters para explorarlos y rehacerlos.
-
-## R
-
-### Rejilla de lanzamiento {#launch-grid}
-La rejilla que esperan los inicios, saltos y cambios de un Orbiter para caer en una línea de compás. Se elige junto a SYNC: **Ninguna**, 1 compás, 4 compases, etc. [Sync](/docs/orbiters/sync)
+Una plataforma de música regenerativa. Publicas audios, los colocas en Mundos Entrelazados y los tocas con Orbitadores para explorarlos y rehacerlos.
 
 ## S
 
 ### Sala {#room}
-Una sesión a la que varias personas se unen para tocar juntas los mismos Orbiters, cada una en su dispositivo. Todas comparten un tempo y escuchan las mismas notas. [Sync](/docs/orbiters/sync)
+Una sesión a la que varias personas se unen para tocar juntas los mismos Orbitadores, cada una en su dispositivo. Todas comparten un tempo y escuchan las mismas notas. [Sincronización](/docs/orbiters/sync)
 
 ### Sección {#section}
 Una de las siete partes de la historia de un Mundo Entrelazado: Introducción, Geografía, Flora, Fauna, Sociedad, Historia y Coda. Cada una tiene su texto, y un audio puede pertenecer a una de ellas.
 
 ### Superficie de juego {#play-surface}
-El lugar donde se toca a mano un Orbiter de notas, en el panel Playback: el piano roll y una pestaña por cada generador de la cadena (las teclas del Arpegiador, los pasos del Secuenciador de pasos, los pads del Secuenciador de batería). Sigue la dimensión en foco.
+El lugar donde se toca a mano un Orbitador de notas, en el panel **Reproducción**: el piano roll y una pestaña por cada generador de la cadena (las teclas del Arpeggiator, los pasos del Step sequencer, los pads del Drum sequencer). Sigue la dimensión en foco.
 
 ## V
 

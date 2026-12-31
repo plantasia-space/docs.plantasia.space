@@ -1,0 +1,47 @@
+---
+title: Módulos visuales
+sidebar_label: Resumen
+description: Los módulos que cambian el aspecto de un Orbitador en 3D, que se añaden y se mapean como los módulos de sonido.
+sidebar_position: 0
+sidebar_custom_props:
+  icon: EyeIcon
+---
+
+import { NavigationGrid, NavigationCard } from '@site/src/components/dashboard/NavigationGrid';
+import { Aperture, Wind } from 'lucide-react';
+
+Los **módulos visuales** cambian el aspecto del Orbitador en su escena 3D. Viven en el paso
+**Visuales** del Studio, un rack por <Term id="world-dimension">dimensión</Term>, junto al rack de sonido. Los
+añades, los quitas y los mapeas como módulos de sonido, y ninguno está atado a un módulo de sonido.
+
+## Añadir uno
+
+En el paso **Visuales**, elige un <Term id="body">cuerpo</Term> (el Mundo, la Estrella o la Luna) y una dimensión, pulsa **Módulo visual +** y elige un módulo.
+Una dimensión tiene hasta tres. Un Orbitador nuevo empieza sin ninguno.
+
+## Los controles que tiene todo módulo visual
+
+| Control | Qué hace |
+|---|---|
+| **Encendido** | Apagado, el módulo no se dibuja y no cuesta nada. |
+| **Entrada de sonido** | El sonido que escucha: **Ninguna**, **Mundo**, **Luna** o **Estrella**. |
+| **Sensibilidad** | Cuánto mueve el nivel de ese sonido lo que se ve. Al 0 % se ve según su Amount, suene lo que suene; al 100 % se ve solo tanto como suena. |
+| **En pausa** | **Solo al sonar**: se ve mientras el Orbitador suena. **Siempre**: se ve también cuando está parado. |
+| **Amount** | Cuánto efecto hay. Al 0 % no se ve nada. |
+
+Debajo de estos, cada módulo tiene sus propias perillas. Todas se pueden mapear a los
+<Term id="axis">ejes</Term> de la dimensión, igual que las de un módulo de sonido: mira [Editar](/docs/orbiters/edit).
+
+## Visuales automáticos
+
+Cada dimensión tiene un interruptor **Visuales automáticos** en el paso Visuales, encendido de entrada. Con él encendido, al
+añadir un módulo de sonido que tiene un visual a juego se añade también ese módulo visual a la misma dimensión: una
+**Reverb** o una **One Reverb** trae un **Blur**. Es solo una sugerencia de ese momento: el
+módulo visual es tuyo a partir de ahí, y quitar uno de los dos deja el otro en su sitio.
+
+## Los módulos visuales
+
+<NavigationGrid>
+  <NavigationCard href="/docs/orbiters/visual-modules/blur" label="Blur" icon={<Wind />} description="El cielo alrededor del cuerpo se desenfoca con el sonido; el cuerpo sigue nítido." />
+  <NavigationCard href="/docs/orbiters/visual-modules/lens" label="Lens" icon={<Aperture />} description="La vista se abre, se cierra y se desliza hacia un lado." />
+</NavigationGrid>

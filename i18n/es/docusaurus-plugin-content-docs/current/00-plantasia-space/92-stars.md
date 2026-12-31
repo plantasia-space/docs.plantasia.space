@@ -1,6 +1,6 @@
 ---
 title: Estrellas
-description: Guarda audios, mundos, Orbiters y colecciones, y encuéntralos en Mis Estrellas.
+description: Guarda audios, mundos, Orbitadores y colecciones, y encuéntralos en Mis Estrellas.
 sidebar_position: 92
 sidebar_custom_props:
   icon: Star
@@ -8,7 +8,7 @@ sidebar_custom_props:
 
 ## Guardar algo
 
-Pulsa **Guardar** (la estrella) en un audio, un Entangled World, un Orbiter o una colección. El botón pasa a **Guardada**; púlsalo otra vez para quitar la estrella.
+Pulsa **Guardar** (la estrella) en un audio, un Mundo Entrelazado, un Orbitador o una colección. El botón pasa a **Guardada**; púlsalo otra vez para quitar la estrella.
 
 ## Mis Estrellas
 
@@ -43,4 +43,4 @@ Tus estrellas son privadas salvo que actives **Mostrar mis Estrellas públicamen
 
 ## Archivar y restaurar
 
-En tus propios elementos, **Archivar** los saca de la vista sin borrarlos, y **Restaurar** los devuelve. Un elemento por encima del límite de tu plan solo se puede restaurar tras mejorar el plan.
+En tus propios elementos, **Archivar** los saca de la vista sin borrarlos, y **Restaurar** los devuelve. Un elemento por encima del límite de tu plan solo se puede restaurar tras mejorar el plan (mira [Planes y créditos](/docs/plantasia-space/plans-and-credits)).

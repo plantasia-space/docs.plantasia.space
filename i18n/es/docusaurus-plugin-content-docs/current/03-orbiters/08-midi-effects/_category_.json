@@ -1,0 +1,11 @@
+{
+  "label": "Efectos MIDI",
+  "position": 9,
+  "link": {
+    "type": "doc",
+    "id": "index"
+  },
+  "customProps": {
+    "icon": "KeyboardMusic"
+  }
+}

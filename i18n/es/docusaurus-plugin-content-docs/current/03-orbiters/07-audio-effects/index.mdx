@@ -1,0 +1,123 @@
+---
+title: Efectos de audio
+sidebar_label: Resumen
+description: "Los efectos que dan forma al sonido de un Orbitador: dónde van y cómo se comportan."
+sidebar_position: 0
+sidebar_custom_props:
+  icon: EyeIcon
+---
+
+import { NavigationGrid, NavigationCard } from '@site/src/components/dashboard/NavigationGrid';
+import SignalChain from '@site/src/components/docs/SignalChain';
+import { Waves, Timer, Wind, AudioLines, Orbit, MoveHorizontal, ArrowUpDown, Sprout, Activity, AudioWaveform, MoonStar, UnfoldHorizontal, SlidersHorizontal, SlidersVertical, Funnel, Blend, ChartSpline, Gauge, ArrowUpToLine, Flame, Binary } from 'lucide-react';
+
+Un **efecto de audio** cambia un sonido que ya está ahí: lo pone en una sala, lo repite, lo hace
+silbar o lo ensancha. Los efectos de audio van después del instrumento, y pueden ir en tres
+sitios.
+
+<IsoFigure name="orbiters/audio-effects" label="Un tramo del rack del Orbitador con tres efectos de audio en fila y una línea a lo largo de su borde. El sonido recorre la línea de izquierda a derecha y pasa por cada efecto, recogiendo un anillo de cada uno.">
+  Pasa por encima del rack para enviar el sonido por los efectos.
+</IsoFigure>
+
+| En el rack | En un Orbitador |
+|---|---|
+| **Las tres cajas** | los efectos de audio de un sitio: hasta tres, en orden de izquierda a derecha |
+| **El punto** de la línea | el sonido, de camino |
+| **Un anillo alrededor del punto** | un efecto por el que ha pasado: cada efecto cambia lo que oye el siguiente |
+
+<SignalChain
+  highlight={['audio', 'star', 'moon']}
+  caption="Los efectos de audio van después del instrumento en una dimensión del Mundo, en la Estrella o en una Luna."
+/>
+
+## Tres sitios para un efecto
+
+| Sitio | Qué oye | Va bien para |
+|---|---|---|
+| **Inserción en una <Term id="world-dimension">dimensión del Mundo</Term>** | solo el sonido de esa dimensión | dar color a una parte: un chorus en el pad, un flanger en la batería |
+| **Inserción en la <Term id="star">Estrella</Term>** | todo, después del mezclador | un efecto sobre el Orbitador entero |
+| **En una <Term id="moon">Luna</Term>** | lo que le envía el Mundo; devuelve solo el efecto | una reverb o un delay compartidos, mezclados con el nivel de la Luna |
+
+<LoopVideo
+  src="https://herbarium.plantasia.space/docs/en/media/orbiters/audio-effects/add-a-module"
+  caption="Pulsa un hueco vacío de Efecto de audio: Módulos que caben aquí muestra todos los efectos, con las versiones One más abajo. La One Reverb entra como inserción en el Mundo I."
+  label="Se pulsa el hueco vacío de Efecto de audio después del Audio player, se abre la lista Módulos que caben aquí y baja hasta las versiones One, y se elige Reverb One; la One Reverb aparece en el rack."
+/>
+
+:::note[En una Luna, Dry/wet empieza en 100 %]
+
+Una Luna es un **envío y retorno**: suma su efecto al sonido seco en lugar de reemplazarlo, y por eso la Reverb y el Delay se sienten ahí como en casa. Un efecto añadido a una Luna devuelve solo el efecto: empieza con **Dry/wet al 100 %**, y cuánto oyes lo deciden los [Canales](/docs/orbiters/audio-effects/channel): los envíos de los canales del Mundo, el Level de cada dimensión de la Luna y el nivel de la Luna en la Mezcla principal.
+
+:::
+
+:::note[Hasta tres efectos en cada sitio]
+
+Cada sitio admite **hasta tres** efectos de audio, en orden de izquierda a derecha.
+
+:::
+
+## Dos versiones de cada efecto
+
+La mayoría de los efectos vienen en pareja:
+
+- **El módulo completo**, con todos los controles a mano, para cuando quieres darle forma.
+- **La versión One**, una sola perilla **Amount** que lo hace todo, a menudo en dos direcciones (un vaivén lento hacia un
+  lado, un destello rápido hacia el otro). Rápida de usar y la más fácil de mapear a un <Term id="axis">eje</Term>.
+
+| Efecto | Completo | One | Donde mejor está |
+|---|---|---|---|
+| [Reverb](/docs/orbiters/audio-effects/reverb) | Reverb | One Reverb | Luna (Reverb), inserción (One Reverb) |
+| [Delay](/docs/orbiters/audio-effects/delay) | Delay | One Echo | Luna (Delay), inserción (One Echo) |
+| [Flanger](/docs/orbiters/audio-effects/flanger) | Flanger | One Flanger | inserción |
+| [Chorus](/docs/orbiters/audio-effects/chorus) | Chorus | One Chorus | inserción, también Luna |
+| [Frequency shifter](/docs/orbiters/audio-effects/frequency-shifter) | Frequency shifter | no tiene | inserción, también Luna |
+| [Auto-panner](/docs/orbiters/audio-effects/auto-panner) | Auto-panner | One Auto-panner | inserción |
+| [Pitch shifter](/docs/orbiters/audio-effects/pitch-shifter) | Pitch shifter | no tiene | inserción, también Luna |
+| [Waveshaper](/docs/orbiters/audio-effects/waveshaper) | Waveshaper | no tiene | inserción, también Luna |
+| [Tremolo](/docs/orbiters/audio-effects/tremolo) | Tremolo | no tiene | inserción |
+| [Phaser](/docs/orbiters/audio-effects/phaser) | Phaser | One Phaser | inserción |
+| [Vibrato](/docs/orbiters/audio-effects/vibrato) | Vibrato | no tiene | inserción, también Luna |
+| [Stereo widener](/docs/orbiters/audio-effects/stereo-widener) | Stereo widener | no tiene | inserción, también Luna |
+| [Utility](/docs/orbiters/audio-effects/utility) | Utility | no tiene | inserción |
+| [Filters](/docs/orbiters/audio-effects/filters) | Filters | no tiene | inserción |
+| [Multimode filter](/docs/orbiters/audio-effects/multimode-filter) | Multimode filter | no tiene | inserción |
+| [Parametric EQ](/docs/orbiters/audio-effects/parametric-eq) | Parametric EQ | no tiene | inserción |
+| [Compressor](/docs/orbiters/audio-effects/compressor) | Compressor | One Compressor | inserción |
+| [Limiter](/docs/orbiters/audio-effects/limiter) | Limiter | One Limiter | inserción; no en una Luna |
+| [Saturator](/docs/orbiters/audio-effects/saturator) | Saturator | One Saturator | inserción |
+| [Bitcrusher](/docs/orbiters/audio-effects/bitcrusher) | Bitcrusher | no tiene | inserción |
+| [Canal](/docs/orbiters/audio-effects/channel) | World channel, Moon channel | no tiene | siempre al final de cada dimensión del Mundo y de la Luna |
+
+:::tip[Cómo cargan los efectos]
+
+- La Reverb, el Delay, el Chorus, el Flanger, el Phaser y el Frequency shifter cargan con Dry/wet al 50 % en un Mundo, al 0 % en la Estrella y al 100 % en una Luna.
+- Todos los demás efectos cargan sin hacer nada, salvo el Multimode filter, que filtra en cuanto lo añades.
+- El consejo de cada página dice qué girar primero. Así puedes añadir uno mientras tocas y hacerlo entrar de oído, o mapearlo a un eje que descansa en su <Term id="equilibrium">equilibrio</Term>.
+
+:::
+
+## Todos los efectos de audio
+
+<NavigationGrid>
+  <NavigationCard href="/docs/orbiters/audio-effects/reverb" label="Reverb" icon={<Waves />} description="Pon un sonido en un espacio, de una sala pequeña a un gran salón." />
+  <NavigationCard href="/docs/orbiters/audio-effects/delay" label="Delay" icon={<Timer />} description="Repite un sonido en el tiempo: ecos sincronizados, dub, slapback." />
+  <NavigationCard href="/docs/orbiters/audio-effects/flanger" label="Flanger" icon={<Wind />} description="El silbido de avión, lento o rápido, incluido el through-zero." />
+  <NavigationCard href="/docs/orbiters/audio-effects/chorus" label="Chorus" icon={<AudioLines />} description="Más ancho y más denso, sin sonar más fuerte, más oscuro ni desafinado." />
+  <NavigationCard href="/docs/orbiters/audio-effects/frequency-shifter" label="Frequency shifter" icon={<Orbit />} description="Todas las frecuencias movidas los mismos Hz: batidos, metal, una escalera sin fin." />
+  <NavigationCard href="/docs/orbiters/audio-effects/auto-panner" label="Auto-panner" icon={<MoveHorizontal />} description="Mueve un sonido de lado a lado a un nivel constante: deriva, barrido o cortes a tiempo." />
+  <NavigationCard href="/docs/orbiters/audio-effects/pitch-shifter" label="Pitch shifter" icon={<ArrowUpDown />} description="Una copia movida un intervalo: armonías, suboctavas, doblajes, shimmer." />
+  <NavigationCard href="/docs/orbiters/audio-effects/waveshaper" label="Waveshaper" icon={<Sprout />} description="Añade los armónicos que elijas, del 2.º al 8.º: octavas cálidas, quintas huecas, un agudo brillante." />
+  <NavigationCard href="/docs/orbiters/audio-effects/tremolo" label="Tremolo" icon={<Activity />} description="El nivel sube y baja: un crecimiento lento, el trémolo de amplificador o un corte a tiempo." />
+  <NavigationCard href="/docs/orbiters/audio-effects/phaser" label="Phaser" icon={<MoonStar />} description="El remolino clásico, o un latido rápido." />
+  <NavigationCard href="/docs/orbiters/audio-effects/vibrato" label="Vibrato" icon={<AudioWaveform />} description="El tono oscila por encima y por debajo de la nota: el vibrato de un cantante, un gorjeo, el vaivén de una cinta." />
+  <NavigationCard href="/docs/orbiters/audio-effects/stereo-widener" label="Stereo widener" icon={<UnfoldHorizontal />} description="Más ancho o más estrecho con la misma intensidad, un sonido mono abierto a estéreo, los graves en el centro." />
+  <NavigationCard href="/docs/orbiters/audio-effects/utility" label="Utility" icon={<SlidersHorizontal />} description="Las tareas de un canal estéreo: mono, anchura, ganancia, balance, silencio." />
+  <NavigationCard href="/docs/orbiters/audio-effects/filters" label="Filters" icon={<Funnel />} description="Una perilla: un pasa-bajos hacia un lado, un pasa-altos hacia el otro, el sonido seco en el centro." />
+  <NavigationCard href="/docs/orbiters/audio-effects/multimode-filter" label="Multimode filter" icon={<Blend />} description="El filtro de un sinte para cualquier sonido: cuatro tipos, un modelo ladder, movido por un ciclo constante o por el nivel del propio sonido." />
+  <NavigationCard href="/docs/orbiters/audio-effects/parametric-eq" label="Parametric EQ" icon={<ChartSpline />} description="Ocho bandas para dar forma al timbre: cortes, shelves, campanas y notches." />
+  <NavigationCard href="/docs/orbiters/audio-effects/compressor" label="Compressor" icon={<Gauge />} description="Iguala el nivel: pegada en la batería, cohesión en una mezcla, compresión en paralelo." />
+  <NavigationCard href="/docs/orbiters/audio-effects/limiter" label="Limiter" icon={<ArrowUpToLine />} description="Más fuerte, con los picos sujetos bajo un techo: Threshold y Ceiling, como un limitador de masterización." />
+  <NavigationCard href="/docs/orbiters/audio-effects/saturator" label="Saturator" icon={<Flame />} description="Calidez, y después suciedad: tres curvas, con el nivel sujeto." />
+  <NavigationCard href="/docs/orbiters/audio-effects/bitcrusher" label="Bitcrusher" icon={<Binary />} description="Menos bits y menos muestras, con un techo que recorta, pliega o da la vuelta." />
+  <NavigationCard href="/docs/orbiters/audio-effects/channel" label="Canal" icon={<SlidersVertical />} description="El nivel, el solo y los envíos a la Luna de cada dimensión (World channel), o el nivel, el pan y el solo (Moon channel), y la Mezcla principal." />
+</NavigationGrid>

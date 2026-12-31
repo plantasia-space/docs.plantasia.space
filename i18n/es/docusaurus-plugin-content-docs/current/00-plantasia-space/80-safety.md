@@ -13,7 +13,7 @@ Plantasia Space ofrece varias herramientas distintas para gestionar tu experienc
 
 ## Comentarios y reacciones
 
-El contenido público de Plantasia Space — audios, Mundos Entrelazados, Orbiters, colecciones y Clips — puede recibir comentarios y reacciones.
+El contenido público de Plantasia Space — audios, Mundos Entrelazados, Orbitadores, colecciones y Clips — puede recibir comentarios y reacciones.
 
 - **Comentar** — abre la página del contenido y usa el campo **Añade un comentario…**. Necesitas haber iniciado sesión para comentar. Puedes responder a otros comentarios, y en los audios un comentario puede llevar una marca de tiempo (**Marcar**) que lo vincula a un momento específico de la pista.
 - **Editar y eliminar** — usa **Editar** en tu propio comentario para cambiarlo (mostrará la marca *editado*), o **Eliminar** para quitarlo de forma permanente.

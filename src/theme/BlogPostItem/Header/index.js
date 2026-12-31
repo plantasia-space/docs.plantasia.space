@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from '@docusaurus/Link';
+import {translate} from '@docusaurus/Translate';
 import {useBlogPost} from '@docusaurus/plugin-content-blog/client';
 import BlogPostItemHeaderTitle from '@theme/BlogPostItem/Header/Title';
 import BlogPostItemHeaderInfo from '@theme/BlogPostItem/Header/Info';
@@ -20,7 +21,9 @@ function CreditCaption({credit}) {
   return (
     <figcaption className={styles.credit}>
       {text}{' '}
-      <Link to={url}>Source</Link>
+      <Link to={url}>
+        {translate({id: 'theme.blog.post.imageSource', message: 'Source'})}
+      </Link>
     </figcaption>
   );
 }

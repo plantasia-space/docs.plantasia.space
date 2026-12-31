@@ -99,11 +99,11 @@ El modo Jam es la forma principal de interacción.
 - **X** y **Y** se controlan moviéndote por la pantalla
 - **Z** responde a gestos de zoom o controles dedicados
 
-También puedes manipular los knobs directamente.
+También puedes usar las perillas directamente, o inclinar un teléfono: mira [Sensores](./sensors).
 
 ### Volver al equilibrio
 
-- Haz doble clic / doble toque en un knob para reiniciar un eje
+- Haz doble clic / doble toque en una perilla para reiniciar un eje
 - Haz doble clic / doble toque en la pantalla para reiniciar X, Y y Z al mismo tiempo
 
 El equilibrio suele representar un estado neutro o bypass.
@@ -126,16 +126,60 @@ El equilibrio suele representar un estado neutro o bypass.
 ## Tocar notas
 
 Un Orbitador de notas se toca desde la <Term id="play-surface">superficie de juego</Term>, en el panel
-**Playback**:
+**Reproducción**:
 
 - **El piano roll** va primero: toca el instrumento de la dimensión en foco.
 - **Una pestaña por cada generador** de la cadena de esa dimensión: las teclas del Arpeggiator, los pasos
   del Step sequencer, los pads del Drum sequencer.
-- **El selector de <Term id="launch-grid">rejilla de lanzamiento</Term>**, junto a SYNC, hace que los
+- **El selector de <Term id="launch-grid">cuadrícula de lanzamiento</Term>**, junto a SYNC, hace que los
   arranques y los cambios caigan en una línea de compás.
 
 Mira [Efectos MIDI](/docs/orbiters/midi-effects) para los generadores y
-[Sincronización](/docs/orbiters/sync) para la rejilla de lanzamiento.
+[Sincronización](/docs/orbiters/sync) para la cuadrícula de lanzamiento.
+
+## Controladores MIDI {#midi-controllers}
+
+Conecta un controlador MIDI y mapea sus perillas, faders y pads a cualquier control del Orbitador. El MIDI funciona
+en Chrome, Edge y Firefox en un ordenador; Safari no tiene MIDI. La primera vez, el navegador pregunta si la
+página puede usar dispositivos MIDI.
+
+1. Pulsa **M** (o **MIDI** en el menú **⋯**) para abrir el aprendizaje MIDI. Aparece una cabecera arriba de la página,
+   y cada control que puedes mapear recibe una insignia.
+2. Haz clic en un control y mueve la perilla o pulsa el pad que quieras para él. La insignia muestra lo que mapeaste:
+   **CH 1 / CC 74**.
+3. Pulsa **M** otra vez, o **Salir**, para tocar.
+
+Haz clic en un control ya mapeado para **Aprender** otra vez o **Eliminar** su mapeo. Los mapeos se guardan
+en tu cuenta con el Orbitador (en una colección, donde diga **Guardar en**). **Cargar mapeos** copia en este
+los mapeos de otro Orbitador.
+
+### Control fino {#fine-control}
+
+Una perilla que envía más de 128 pasos se usa a su resolución completa, hasta 16 384 pasos: controladores
+que envían valores de 14 bits (la insignia muestra **CC14**) o NRPN (**NRPN**). Gira la perilla un momento mientras
+aprende, no solo un toque, para que el Orbitador oiga lo que envía.
+
+Los **encoders sin fin** (perillas que giran sin tope) también se reconocen: gira uno unos cuantos clics mientras
+aprende, hacia los dos lados si puedes. Mueve su control desde donde está, en pasos finos, y nunca lo hace
+saltar. Mapea los encoders a perillas y faders: en un interruptor, un menú o un fader del mezclador, un encoder actúa como una
+perilla normal.
+
+### Ajustes del aprendizaje MIDI {#midi-learn-settings}
+
+- **Entrada** y **Canal**: de dónde toma sus notas la dimensión en foco. Mira
+  [Varios instrumentos MIDI](/docs/orbiters/instruments/multiple-midi-instruments).
+- **Toma de control**: qué hace un fader cuando lo tocas y su valor ya no está donde el fader lo dejó:
+  lo movió otra cosa (la pantalla, un preset, otro control, un Cosmic LFO), o el fader apunta ahora
+  a otro parámetro (otro Orbitador cargado, otra dimensión). **Desactivado** salta a la posición
+  del fader, **Recogida** espera a que el fader pase por el valor, **Escalado de valor** acerca el valor
+  al fader hasta que se encuentran. Una vez juntos, el valor sigue al fader hasta que otra cosa lo mueva
+  de nuevo. Un ajuste nuevo se aplica la próxima vez que tocas un fader.
+- **Autoenfoque**: mover un control mapeado pasa a su dimensión.
+- **Guardar en** (en una colección): dónde se guardan los mapeos de los puestos. **Colección** los deja con
+  el puesto, cargues lo que cargues en él. **Orbitador** los deja con el Orbitador, así que van adonde se
+  cargue. Las insignias muestran cuál: azul para la colección, verde para el Orbitador.
+
+Un controlador con luces o faders motorizados sigue por sí solo los valores de la pantalla.
 
 ## Cosmic LFO
 
@@ -154,15 +198,15 @@ El panel Cosmic LFO muestra el LFO propio de cada eje, una columna por eje. Una 
 en la dimensión I es 1cX, Y en la dimensión II es 2cY. Un eje no elige otro LFO; solo un módulo lo hace
 (abajo).
 
-- **Profundidad**: cuánto oscila el LFO. Es del LFO, así que es la misma para todo lo que lo lee.
-- **Desplazamiento**: el valor alrededor del cual oscila este eje. En el centro mueve el eje por igual
+- **Depth**: cuánto oscila el LFO. Es del LFO, así que es la misma para todo lo que lo lee.
+- **Offset**: el valor alrededor del cual oscila este eje. En el centro mueve el eje por igual
   arriba y abajo; bájalo para mover los valores bajos, súbelo para los altos. Los extremos del eje
-  recortan la oscilación. El desplazamiento es del eje.
+  recortan la oscilación. El Offset es del eje.
 - **Forma**: una sola perilla que va de senoidal a triangular, rampa ascendente, cuadrada, rampa
   descendente y aleatoria, fundiendo cada forma con la siguiente; su etiqueta nombra la forma cuando
   está en una. La cuadrada y las rampas tienen bordes suaves de 4 ms, así que ninguna forma produce
   clics. La pantalla de arriba dibuja la onda que estás creando.
-- **Ritmo desde**: de dónde viene el ritmo: una frecuencia que eliges (**Hz**), el tempo (**Beats**: de 8
+- **Rate in**: de dónde viene el ritmo: una frecuencia que eliges (**Hz**), el tempo (**Pulsos**: de 8
   compases a 1/32, con puntillos y tresillos) o un valor del exoplaneta del Mundo Entrelazado (Cosmic
   LFO, Luminosidad estelar, Frecuencia, Masa). Un valor del mundo solo aparece si el mundo lo tiene; con
   uno elegido, las dos flechas bajan o suben su ritmo una octava (×½, ×2). **ƒ** muestra el ritmo al
@@ -193,10 +237,10 @@ un Chorus, **leen uno de los LFO del Orbitador**. Su pestaña muestra:
 - **La pestaña y su hexágono**: la pestaña nombra el hueco del módulo y luego el LFO conectado en él
   (**LFO 1 · 1cX**, **LFO 2 · 2cY**; **LFO · 1cX** en un módulo con uno); el hexágono
   enciende y apaga la conexión de este módulo. El LFO sigue corriendo para lo demás que lo lea.
-- **Ritmo desde, Ritmo, Forma y Profundidad**: los del LFO, mostrados ahí mismo. Girarlos cambia ese LFO
+- **Rate in, Rate, Shape y Depth**: los del LFO, mostrados ahí mismo. Girarlos cambia ese LFO
   en todas partes, también en el panel Cosmic LFO.
-- **Cantidad** (o la Profundidad propia del módulo) y sus extras (**Spread**, **Fase**, **Spin**): del
-  módulo. La Cantidad va después de la Profundidad del LFO.
+- **Amount** (o el Depth propio del módulo) y sus extras (**Spread**, **Phase**, **Spin**): del
+  módulo. Amount va después del Depth del LFO.
 
 Los LFO y cuál lee cada eje y cada módulo se guardan con el Orbitador. Todos en una
 <Term id="room">sala</Term> ven y oyen los mismos LFO en la misma fase, y el LFO de un efecto nunca

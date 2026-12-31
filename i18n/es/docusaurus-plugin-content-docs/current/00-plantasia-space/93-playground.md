@@ -9,7 +9,7 @@ sidebar_custom_props:
 ## El playground
 
 El [playground](https://plantasia.space/es/playground) es donde tocas en directo con otras personas,
-cada una con su Orbiter, en una sala. Necesitas haber iniciado sesión. Arriba eliges **Jam pública**
+cada una con su Orbitador, en una sala. Necesitas haber iniciado sesión. Arriba eliges **Jam pública**
 para unirte a alguien, o **Crear una jam** para abrir tu propia sala.
 
 ## Unirte a una jam pública
@@ -62,7 +62,7 @@ una jam** con esa colección ya elegida.
 
 ## Salas
 
-- Una sala tiene unos pocos puestos para Orbiters y xPlorers; cuando están ocupados, otras personas pueden escuchar.
+- Una sala tiene unos pocos puestos para Orbitadores y xPlorers; cuando están ocupados, otras personas pueden escuchar.
 - Todos en una sala ven lo mismo: lo que puede ver quien la creó.
 - En la sala de espera, invita con el código, el enlace o compartiendo la sala. Quien la creó pulsa **empezar** cuando todos están.
 - Para entrar con un código, abre el playground, elige **Introducir código** y escríbelo (por ejemplo `bee-orchid-4821`).

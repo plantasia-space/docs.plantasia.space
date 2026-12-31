@@ -1,1 +1,11 @@
-{"label": "Audios", "position": 2, "link": {"type": "generated-index", "description": "How sounds are created, refined, and used."}, "customProps": {"icon": "AudioIcon"}}
+{
+  "label": "Audios",
+  "position": 2,
+  "link": {
+    "type": "doc",
+    "id": "index"
+  },
+  "customProps": {
+    "icon": "AudioIcon"
+  }
+}
