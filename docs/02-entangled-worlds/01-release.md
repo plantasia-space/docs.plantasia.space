@@ -153,7 +153,7 @@ Set each card by hand, or use **Presets** and **Random** at the top of the page.
 
 The stage shows the story as the world page will show it, in seven chapters: World Intro, Geography, Flora, Fauna, Society, History and Narrative Coda. Each one becomes a part of the [world page](./index.mdx#the-world-page).
 
-In the inspector, under **Text**, choose the tone, format, point of view and language, and the AI model (its price in credits is beside it). Generate the whole story, or open one chapter to make only that one again. You can also write or change any chapter yourself, up to 2000 characters.
+In the inspector, under **Text**, choose the tone, format, point of view and language, and the AI model (its price in credits is beside it). Generate the whole story, or open one chapter to make only that one again. You can also write or change any chapter yourself, up to 2000 characters. A world needs text in all seven chapters to be released.
 
 ### 6. Give it a voice {#voice}
 
@@ -284,11 +284,14 @@ The checklist shows what the world still needs. A step with something missing ha
 To be released, a world needs:
 
 - A real **Exoplanet** and a **Name** (Origin)
+- The **Story**: text in all seven chapters, written by you or made with Orchidea (Story)
 - A **Texture selected** (Landscape)
 - **No AI job running**
 - **Permission**: only the owner and publishers can release a world
 
-**Elementals**, a **Story** and a **Cover** are recommended, not required.
+If a chapter has no text, the checklist names it, and **Go to Story** opens it. A draft can keep empty chapters for as long as you like.
+
+**Elementals** and a **Cover** are recommended, not required.
 
 ### 14. Release {#release}
 

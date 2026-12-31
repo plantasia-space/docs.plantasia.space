@@ -82,7 +82,7 @@ Open the **Story** step. The drawer holds the world's elementals: its geography,
 
 ## 5. Write the story {#text}
 
-In the inspector, on the **Text** tab, keep the tone, format and language or change them, then select the button under the AI model. The price of the story is beside the model. The seven chapters appear on the stage. You can rewrite any of them yourself.
+In the inspector, on the **Text** tab, keep the tone, format and language or change them, then select the button under the AI model. The price of the story is beside the model. The seven chapters appear on the stage. You can rewrite any of them yourself. A world needs text in all seven to be released.
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/worlds/release/story-text.jpg"

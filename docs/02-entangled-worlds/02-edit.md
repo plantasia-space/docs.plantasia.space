@@ -30,7 +30,7 @@ A world is made to change over time: rewrite a chapter, or pin another picture. 
 
 Your changes save themselves into the world's draft. The dot at the top of the page shows whether the last change is saved.
 
-Saving only updates your draft. Visitors keep seeing the version you last released, so you can try things without anyone watching. When you want your changes to reach everyone, go to the Release step and select **Release Changes**.
+Saving only updates your draft. Visitors keep seeing the version you last released, so you can try things without anyone watching. When you want your changes to reach everyone, go to the Release step and select **Release Changes**. If the world was released with empty chapters, it stays online, and World Readiness asks for their text before you release it again.
 
 Images you upload are the exception: they are applied as soon as you choose them, not kept in the draft.
 
