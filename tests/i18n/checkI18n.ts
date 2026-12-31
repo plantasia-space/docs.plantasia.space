@@ -377,7 +377,7 @@ export function checkI18n(check: I18nCheck): string[] {
         if (isLanguage(node.left) || isLanguage(node.right)) choice(node);
       } else if (ts.isCallExpression(node)) {
         const called = node.expression.getText();
-        const [first, second] = node.arguments;
+        const [first] = node.arguments;
         if (SAYS.test(called)) {
           for (const argument of node.arguments) {
             read(argument);
