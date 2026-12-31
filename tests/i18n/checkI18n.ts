@@ -24,6 +24,8 @@ export interface I18nCheck {
   source: string;
   /** The catalogues: `{language}` in the path, `*` for any name. `loadedBy`: the files that import them. */
   catalogues?: ReadonlyArray<{ files: string; loadedBy: readonly string[] }>;
+  /** Keys the shared package brings, by the group the app loads them under. */
+  packageKeys?: Readonly<Record<string, unknown>>;
   /** Pages written once per language: the source's folder, and where a translation of each goes. */
   pages?: ReadonlyArray<{ from: string; to: string }>;
   /** Docusaurus' folder of one language: `{language}` in the path. Its `code.json` holds the ids in the code. */
@@ -57,8 +59,80 @@ const READ_BY_PEOPLE = new Set([
   "helperText",
   "message",
 ]);
-const SAYS = /^(toast|toast\.\w+|setError|showToast|showError|notify)$/;
-const TRANSLATES = /^(t|tr|s|say|translate|i18next\.t|get\w*T\(.*\))$/;
+/** Calls that put their words on screen, whatever they are called on (`notifications.showToast(…)`). */
+const SAYS =
+  /(^|\.)(toast(\.\w+)?|setError|show(Chat)?Toast|showError|showStudioStatus|notify|confirm)$/;
+/** Names a translating function goes by where the file does not say which keys it reads. */
+const TRANSLATES = /^(t|tr)$/;
+
+type Prefix = string | undefined;
+
+/** What a name stands for, from the nearest scope outwards; undefined for a parameter or an import. */
+function valueOf(name: ts.Identifier): ts.Expression | undefined {
+  for (let scope: ts.Node = name.parent; scope; scope = scope.parent) {
+    if (ts.isFunctionLike(scope)) {
+      if (scope.parameters.some((p) => p.name.getText() === name.text)) return undefined;
+    }
+    if (!ts.isBlock(scope) && !ts.isSourceFile(scope)) continue;
+    for (const statement of scope.statements) {
+      if (!ts.isVariableStatement(statement)) continue;
+      for (const declared of statement.declarationList.declarations) {
+        if (declared.name.getText() === name.text) return declared.initializer;
+      }
+    }
+  }
+  return undefined;
+}
+
+/**
+ * What a translating function puts before a key: `''` for `getT()`, `'studio.modules.'` for
+ * ``(key) => getT()(`studio.modules.${key}`)``. Undefined where the file does not say.
+ */
+function prefixOf(called: ts.Expression, depth = 0): Prefix {
+  if (depth > 6) return undefined;
+  if (ts.isCallExpression(called)) {
+    if (/^(\w+\.)?get\w*T$/.test(called.expression.getText())) {
+      const [group] = called.arguments;
+      if (!group) return "";
+      return ts.isStringLiteralLike(group) ? `${group.text}.` : undefined;
+    }
+    return called.expression.getText() === "useCallback" && called.arguments[0]
+      ? prefixOf(called.arguments[0], depth + 1)
+      : undefined;
+  }
+  if (called.getText() === "i18next.t") return "";
+  if (ts.isIdentifier(called)) {
+    const value = valueOf(called);
+    return value && prefixOf(value, depth + 1);
+  }
+  if (!ts.isArrowFunction(called) && !ts.isFunctionExpression(called)) return undefined;
+  const key = called.parameters[0]?.name.getText();
+  let found: Prefix;
+  const look = (node: ts.Node): void => {
+    if (found !== undefined) return;
+    if (key && ts.isCallExpression(node)) {
+      const [first] = node.arguments;
+      const head =
+        first && ts.isIdentifier(first) && first.text === key
+          ? ""
+          : first &&
+              ts.isTemplateExpression(first) &&
+              first.templateSpans.length === 1 &&
+              first.templateSpans[0].expression.getText() === key &&
+              !first.templateSpans[0].literal.text
+            ? first.head.text
+            : undefined;
+      const before = head === undefined ? undefined : prefixOf(node.expression, depth + 1);
+      if (before !== undefined) {
+        found = before + head;
+        return;
+      }
+    }
+    ts.forEachChild(node, look);
+  };
+  look(called.body);
+  return found;
+}
 
 const posix = (file: string) => file.split(path.sep).join("/");
 
@@ -109,7 +183,11 @@ export function checkI18n(check: I18nCheck): string[] {
   const readJson = (file: string): unknown => JSON.parse(fs.readFileSync(at(file), "utf8"));
 
   // Catalogues -------------------------------------------------------------------------------------
-  const sourceKeys = new Set<string>();
+  const sourceKeys = new Set(
+    Object.entries(check.packageKeys ?? {}).flatMap(([group, words]) =>
+      keysOf(words).flatMap((key) => [key, `${group}.${key}`])
+    )
+  );
   for (const { files, loadedBy } of check.catalogues ?? []) {
     const namesOf = (language: string) => {
       const pattern = files.replaceAll("{language}", language);
@@ -160,7 +238,9 @@ export function checkI18n(check: I18nCheck): string[] {
     }
     for (const file of sources) {
       const keys = new Set(keysOf(readJson(file)));
-      keys.forEach((key) => sourceKeys.add(key));
+      // A catalogue's file name may lead its keys: `t('forms.title')` for `title` in forms.json.
+      const catalogue = path.posix.basename(file, ".json");
+      for (const key of keys) sourceKeys.add(key).add(`${catalogue}.${key}`);
       // A key with plural forms: `_other` in the source, or the plain key beside its `_one`.
       const plurals = new Set(
         [...keys]
@@ -214,6 +294,13 @@ export function checkI18n(check: I18nCheck): string[] {
     !(check.skip ?? []).some((part) => posix(path.relative(root, file)).includes(part));
   const codeIds = new Set<string>();
   const literals = new Set<string>();
+  // A key by its whole name, its plural forms as one, and the groups that hold keys.
+  const fullKeys = new Set(
+    [...sourceKeys].flatMap((key) => {
+      const parts = key.replace(PLURAL, "").split(".");
+      return [...parts.map((_, i) => parts.slice(0, i + 1).join(".")), key];
+    })
+  );
   const endings = new Set(
     [...sourceKeys].flatMap((key) => {
       const parts = key.replace(PLURAL, "").split(".");
@@ -301,15 +388,17 @@ export function checkI18n(check: I18nCheck): string[] {
             }
           }
         } else if (called.endsWith(".startsWith") && isLanguage(first)) choice(node);
-        else if (check.catalogues && TRANSLATES.test(called) && literal(first)) {
-          // `tr('save', 'Save')`: with no such key anywhere, every language reads the English beside it.
-          const beside =
-            second &&
-            (literal(second) ||
-              (ts.isObjectLiteralExpression(second) &&
-                second.properties.some((p) => p.name?.getText() === "defaultValue")));
-          const key = first.text.replace(/^\w+:/, "");
-          if (beside && !endings.has(key)) note("keys no catalogue has", `${name}: ${key}`);
+        else if (check.catalogues && literal(first)) {
+          // With no such key anywhere, every language reads the English beside it, or the key itself.
+          const before = prefixOf(node.expression);
+          const key = (before ?? "") + first.text.replace(/^\w+:/, "");
+          const exists = before === undefined ? endings.has(key) : fullKeys.has(key);
+          if (
+            (before !== undefined || TRANSLATES.test(called)) &&
+            /^[\w-]+(\.[\w-]+)*$/.test(key) &&
+            !exists
+          )
+            note("keys no catalogue has", `${name}: ${key}`);
         }
         if (called === "translate" && first && ts.isObjectLiteralExpression(first)) {
           for (const p of first.properties)
