@@ -14,7 +14,8 @@
     "write-translations": "docusaurus write-translations",
     "write-heading-ids": "docusaurus write-heading-ids",
     "type-check": "tsc --noEmit",
-    "test": "node --test --import jiti/register tests/*.test.ts tests/assistant/*.test.ts",
+    "test": "node --test --import jiti/register tests/*.test.ts tests/assistant/*.test.ts tests/i18n/*.test.ts",
+    "check:i18n": "node --test --import jiti/register tests/i18n/*.test.ts",
     "test:assistant": "node --test --import jiti/register tests/assistant/*.test.ts",
     "assistant:catalog": "jiti scripts/assistant-catalog.ts"
   },

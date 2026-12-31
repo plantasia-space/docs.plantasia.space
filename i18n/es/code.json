@@ -5,42 +5,6 @@
   "blog.hero.subtitle": {
     "message": "Noticias, novedades e historias de la comunidad aural regenerativa."
   },
-  "cookie.line1": {
-    "message": "¿Sabes las similitudes entre un jardín perfecto y una selva? Bueno, ahora piensa que Plantasia Space es un software orgánico que crece en el medio."
-  },
-  "cookie.moreInfo": {
-    "message": "Más información"
-  },
-  "cookie.line3Start": {
-    "message": "Envíanos "
-  },
-  "cookie.feedbackInfo": {
-    "message": "Feedback"
-  },
-  "cookie.line3End": {
-    "message": " Sobre cómo podemos mejorar."
-  },
-  "cookie.dismiss": {
-    "message": "Ok"
-  },
-  "cookie.dialog.title": {
-    "message": "Preferencias de cookies"
-  },
-  "cookie.dialog.description": {
-    "message": "Este sitio solo utiliza cookies necesarias para mantenerse funcionando."
-  },
-  "cookie.dialog.necessaryTitle": {
-    "message": "Necesarias"
-  },
-  "cookie.dialog.necessaryDesc": {
-    "message": "Inicio de sesión/sesión y seguridad del sitio, más el checkout y la facturación de Stripe para procesar pagos y ayudar a prevenir fraude. Siempre activadas."
-  },
-  "cookie.dialog.save": {
-    "message": "Ok"
-  },
-  "cookie.saved": {
-    "message": "¡Preferencias guardadas!"
-  },
   "theme.ErrorPageContent.title": {
     "message": "Esta página ha fallado.",
     "description": "The title of the fallback page when the page crashed"
@@ -395,10 +359,6 @@
     "message": "Música regenerativa",
     "description": "Button on the home page that opens plantasia.space"
   },
-  "cookie.dialog.necessaryToggleLabel": {
-    "message": "Cookies necesarias (siempre activadas)",
-    "description": "Accessible name for the always-on necessary cookies toggle"
-  },
   "homepage.description": {
     "message": "Guías",
     "description": "The description of the site"
@@ -497,5 +457,41 @@
   "docs.loopVideo.pause": {
     "message": "Pausar video",
     "description": "Button on a short looping docs video that pauses it"
+  },
+  "orchidea.prompt.looking": {
+    "message": "¿Qué estás buscando?"
+  },
+  "orchidea.prompt.docs": {
+    "message": "Pregúntame sobre la documentación."
+  },
+  "orchidea.prompt.help": {
+    "message": "¿En qué te ayudo?"
+  },
+  "orchidea.prompt.anything": {
+    "message": "Pregúntame lo que quieras."
+  },
+  "orchidea.hello": {
+    "message": "¡Hola!"
+  },
+  "orchidea.helloName": {
+    "message": "¡Hola, {name}!"
+  },
+  "orchidea.failed": {
+    "message": "No se pudo cargar Orchidea."
+  },
+  "orchidea.retry": {
+    "message": "Reintentar"
+  },
+  "orchidea.loading": {
+    "message": "Cargando Orchidea"
+  },
+  "orchidea.openInApp": {
+    "message": "Abrir en la aplicación"
+  },
+  "orchidea.bringBack": {
+    "message": "Traer a Orchidea"
+  },
+  "orchidea.ask": {
+    "message": "Pregunta a Orchidea"
   }
 }

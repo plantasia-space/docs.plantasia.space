@@ -27,7 +27,7 @@ type Summary = {
   orchidea: Array<{ app: string; fromPlan: string; models: Array<{ model: string; creditsPerRequestAtMost: number | null }> }>;
 };
 
-const WORDS = {
+const WORDS: Record<string, Words> & { en: Words } = {
   en: {
     locale: 'en',
     plan: 'Plan', monthly: 'Monthly', yearly: 'Yearly', free: 'Free', audioTime: 'Audio time', qualityFallback: 'the quality your plan takes', bits: '-bit', fileSize: 'File size',
@@ -53,15 +53,14 @@ const WORDS = {
     noPrices: 'Los precios no se pudieron cargar ahora. Están en la',
   },
 };
-type Words = (typeof WORDS)['en'];
 
 // One request per language, shared by every table; a summary without prices is asked for again next time.
 const loads = new Map<string, Promise<Summary>>();
 
-function useSummary(): { summary: Summary | null; failed: boolean; words: Words; lang: 'en' | 'es'; pricing: string } {
+function useSummary(): { summary: Summary | null; failed: boolean; words: Words; lang: string; pricing: string } {
   const { siteConfig, i18n } = useDocusaurusContext();
   const root = String(siteConfig.customFields?.rootBase ?? '');
-  const lang = i18n.currentLocale === 'es' ? 'es' : 'en';
+  const lang = i18n.currentLocale;
   const [state, setState] = useState<{ summary: Summary | null; failed: boolean }>({ summary: null, failed: false });
   useEffect(() => {
     let live = true;
@@ -81,7 +80,7 @@ function useSummary(): { summary: Summary | null; failed: boolean; words: Words;
       .catch(() => { if (live) setState({ summary: null, failed: true }); });
     return () => { live = false; };
   }, [root, lang]);
-  return { ...state, words: WORDS[lang], lang, pricing: `${root}/${lang}/pricing` };
+  return { ...state, words: WORDS[lang] ?? WORDS.en, lang, pricing: `${root}/${lang}/pricing` };
 }
 
 function Status({ failed, words, pricing }: { failed: boolean; words: Words; pricing: string }) {
