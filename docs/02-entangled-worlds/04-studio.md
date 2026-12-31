@@ -44,6 +44,8 @@ A Clip has one world, one chapter and one music. A new Clip opens with this pane
 - **Chapter**: choose one of the world's chapters, then turn on its **Voice-over**, its **Subtitles** and its **QR at the end**. Each is one switch, and all three start off. Press one of its **Pictures** to add it at the playhead
 - **Music**: search for the Audio that plays under the Clip, or pick a suggested one. Its credit comes with it
 
+Every switch works the same way: on adds its piece to the timeline, off takes it out, with its track. A track that also holds something else stays.
+
 When you change the world, the chapter or the music, what comes from it changes too, in the same place. With the voice and subtitles on, another chapter brings its own voice and subtitles. Subtitles you edited by hand are replaced, and a title you typed stays. If a chapter has no voice, text or QR, the panel says so and the switch stays on for the next chapter you choose. You can undo any of these changes.
 
 A voice always goes in whole, even when it is longer than the Clip. The part past the end is not played: make the Clip longer (up to 90 seconds), or trim the voice.
