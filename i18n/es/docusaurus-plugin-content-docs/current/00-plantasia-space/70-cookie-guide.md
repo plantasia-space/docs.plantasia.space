@@ -1,6 +1,6 @@
 ---
 title: Guía de Cookies
-sidebar_position: 7
+sidebar_position: 70
 sidebar_custom_props:
   icon: Cookie
 ---

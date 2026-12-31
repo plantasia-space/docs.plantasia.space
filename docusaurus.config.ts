@@ -294,10 +294,10 @@ export default async function createConfig() {
           docsRouteBasePath: '/docs', // The route base path for docs
           indexDocs: true, // Index docs (default: true)
           indexPages: true, // Index pages other than docs (default: false)
-          language: ['en', 'es'], // Specify the language(s) to be indexed
+          language: Object.keys(LANGUAGES), // Specify the language(s) to be indexed
           highlightSearchTermsOnTargetPage: true, // Highlight search terms on the target page
           explicitSearchResultPath: true, // Explicitly define search result paths
-          ignoreFiles: ['/deck', '/es/deck', 'en/*'],
+          ignoreFiles: [...Object.keys(LANGUAGES).map((code) => (code === DEFAULT_LANGUAGE ? '/deck' : `/${code}/deck`)), 'en/*'],
         },
       ],
     ],

@@ -46,7 +46,7 @@ const WORDS: Record<string, Words> = {
   es: {
     locale: 'es',
     plan: 'Plan', monthly: 'Mensual', yearly: 'Anual', free: 'Gratis', audioTime: 'Tiempo de audio', qualityFallback: 'la calidad que admite tu plan', bits: ' bits', fileSize: 'Tamaño de archivo',
-    worlds: 'Entangled Worlds', orbiters: 'Orbiters', aiCredits: 'Créditos al mes',
+    worlds: 'Mundos Entrelazados', orbiters: 'Orbitadores', aiCredits: 'Créditos al mes',
     orchidea: 'Orchidea', studio: 'Orbiter Studio', yes: 'Sí', unlimited: 'Ilimitado', pack: 'Paquete', credits: 'Créditos', price: 'Precio',
     where: 'Dónde', fromPlan: 'Desde el plan', model: 'Modelo', perRequest: 'Créditos por petición, como máximo',
     packs: { small: 'Pequeño', medium: 'Mediano', large: 'Grande' } as Record<string, string>,

@@ -5,6 +5,10 @@ sidebar_custom_props:
   icon: Power
 ---
 
+:::warning En desarrollo
+Esta página describe funciones que todavía están en desarrollo y estarán disponibles pronto. Los detalles pueden cambiar mientras seguimos construyendo Plantasia Space.
+:::
+
 ## Interactuar con Audios
 
 Puedes escuchar los Audios directamente en el reproductor normal ![Reproducir audio](https://herbarium.plantasia.space/docs/en/media/audios/play.png)

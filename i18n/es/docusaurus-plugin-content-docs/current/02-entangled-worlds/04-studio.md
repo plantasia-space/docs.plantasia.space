@@ -31,11 +31,11 @@ Las imágenes muestran la app en inglés; el texto nombra los botones como se ve
 
 ## 1. Elige el mundo {#start}
 
-Ve a **Crear → Clip Studio**, o abre el menú **Crear** en la página de un mundo. En **Create clip** (el diálogo todavía está en inglés), elige el Mundo Entrelazado y su **Section** (el capítulo del que trata el Clip), y selecciona **Open clip studio**.
+Ve a **Crear → Clip Studio**, o abre el menú **Crear** en la página de un mundo. En **Crear clip**, elige el Mundo Entrelazado y el **Capítulo** del que trata el Clip, y selecciona **Abrir el Clip Studio**.
 
 <ModulePicture
   src="https://herbarium.plantasia.space/docs/en/media/worlds/studio/create-clip.jpg"
-  alt="El diálogo Create clip con Flatfish seleccionado entre los mundos disponibles, y Open clip studio."
+  alt="El diálogo Crear clip con Flatfish seleccionado entre los mundos disponibles, y el botón que abre Clip Studio."
   width={480}
   dots={[[1, 76.9, 96.3]]}
 />
