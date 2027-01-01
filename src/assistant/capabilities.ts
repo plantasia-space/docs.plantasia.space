@@ -1,4 +1,4 @@
-import { itemPagePath, platformCapabilities, studioCapabilities, type PlatformHost, type PlatformUndo, type StudioOpenHost } from 'plantasia.space-orchidea/assistant';
+import { itemPagePath, platformCapabilities, studioCapabilities, type PlatformHost, type StudioOpenHost, type UndoGroups } from 'plantasia.space-orchidea/assistant';
 import { createCapabilityRegistry } from 'plantasia.space-orchidea/capabilities';
 
 export interface DocsHost {
@@ -40,7 +40,7 @@ export function itemLink(rootOrigin: string, kind: string, id: string): string |
  * library, stars, collections, archive, notifications, plan), then the docs' own page tools. Each
  * platform write adds its reverse to `undo`.
  */
-export function createDocsRegistry(host: DocsHost, undo: PlatformUndo) {
+export function createDocsRegistry(host: DocsHost, undo: UndoGroups) {
   const registry = createCapabilityRegistry();
   const platform = platformCapabilities(
     { request: host.request, link: (kind, id) => itemLink(host.rootOrigin, kind, id), app: 'docs', locale: host.locale },
